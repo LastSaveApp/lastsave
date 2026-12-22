@@ -34,6 +34,8 @@
     "contact": "Contacto (opcional)",
     "contactPlaceholder": "Usuario de Discord o correo, si quieres respuesta",
     "contactHint": "Se usa para responderte. Las ideas pueden publicarse en #ideas de Discord para que otros voten.",
+    "useDiscord": "Usar mi Discord · {{name}}",
+    "useProfileName": "Usar mi nombre de LastSave · {{name}}",
     "errorTitle": "Fallo: {{error}}",
     "uncleanExitTitle": "LastSave se cerró de forma inesperada",
     "windowReloadedTitle": "La ventana falló y se recargó"

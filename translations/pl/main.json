@@ -2,7 +2,8 @@
   "signIn": {
     "steam": "Połącz ze Steam",
     "epic": "Połącz z Epic",
-    "xbox": "Połącz z Xbox"
+    "xbox": "Połącz z Xbox",
+    "gog": "Połącz z GOG"
   },
   "uninstall": {
     "title": "Odinstaluj LastSave",
@@ -12,9 +13,109 @@
     "delete": "Usuń wszystko"
   },
   "databaseTooNew": {
-    "title": "Zaktualizuj LastSave, aby otworzyć tę bibliotekę."
+    "title": "Zaktualizuj LastSave, aby otworzyć tę bibliotekę.",
+    "message": "Biblioteka została otwarta w nowszej wersji LastSave. Starsze wersje programu nie mogą jej odczytać. Zainstaluj najnowszą wersję i spróbuj ponownie. Twoje dane pozostaną bez zmian.\n\n(Format biblioteki: {{databaseVersion}}; obecna wersja obsługuje formaty do {{supportedVersion}}.)"
   },
   "scanRoots": {
-    "startMenu": "Programy w menu Start"
+    "desktop": "Pulpit",
+    "oneDriveDesktop": "Pulpit OneDrive",
+    "publicDesktop": "Pulpit publiczny",
+    "startMenu": "Programy w menu Start",
+    "commonStartMenu": "Wspólne programy menu Start",
+    "epicManifests": "Manifest Epic Games"
+  },
+  "discord": {
+    "playing": {
+      "headline": "LastSave | {{title}}",
+      "hours": "{{hours}} godz.",
+      "justStarted": "Właśnie rozpoczął",
+      "rating": "⭐ {{rating}} /10",
+      "reactions": {
+        "garbage": "💩 Szrot",
+        "bad": "👎 Zła",
+        "ok": "👍 Dobra",
+        "great": "❤️ Świetna",
+        "masterpiece": "💎 Arcydzieło"
+      },
+      "achievements": "🏆 {{unlocked}} / {{total}} osiągnięcia",
+      "milestones_one": "🚩 {{count}} wydarzenie",
+      "milestones_few": "🚩 {{count}} wydarzenia",
+      "milestones_many": "🚩 {{count}} wydarzeń",
+      "milestones_other": "🚩 {{count}} wydarzenia",
+      "journals_one": "📝 {{count}} wpis w dzienniku",
+      "journals_few": "📝 {{count}} wpisy w dzienniku",
+      "journals_many": "📝 {{count}} wpisów w dzienniku",
+      "journals_other": "📝 {{count}} wpisu w dzienniku",
+      "sessions_one": "⏱️ {{count}} sesja",
+      "sessions_few": "⏱️ {{count}} sesje",
+      "sessions_many": "⏱️ {{count}} sesji",
+      "sessions_other": "⏱️ {{count}} sesji",
+      "paused": "Zatrzymana",
+      "badge": "Śledzenie z LastSave"
+    },
+    "idle": {
+      "name": "LastSave | {{line}}",
+      "moods": {
+        "picking": "Następna gra? 🎲",
+        "warmup": "Rozgrzewam się 🔥",
+        "journal": "Prowadzę dziennik 📝",
+        "chilling": "Relaksuję się 🎧",
+        "adventure": "Na wyprawie 🐉",
+        "collection": "W bibliotece 📚",
+        "nap": "Regeneruję siły 💤",
+        "oneMore": "Jeszcze raz? 🎮",
+        "grinding": "Farmię ✨",
+        "trophies": "Zdobywam trofea 🏆",
+        "memories": "Cofam czas 💭",
+        "backlog": "Nadrabiam zaległości 📋",
+        "saving": "Zapisuję 💾",
+        "respawn": "Odradzam się ⏳"
+      },
+      "stats": {
+        "games_one": "🎮 {{value}} gra",
+        "games_few": "🎮 {{value}} gry",
+        "games_many": "🎮 {{value}} gier",
+        "games_other": "🎮 {{value}} gry",
+        "hours_one": "⏱️ {{hours}} godzina gry",
+        "hours_few": "⏱️ {{hours}} godziny gry",
+        "hours_many": "⏱️ {{hours}} godzin gry",
+        "hours_other": "⏱️ {{hours}} godziny gry",
+        "completed_one": "✅ {{value}} gra ukończona",
+        "completed_few": "✅ {{value}} gry ukończone",
+        "completed_many": "✅ {{value}} gier ukończonych",
+        "completed_other": "✅ {{value}} gry ukończonej",
+        "playing_one": "🕹️ {{value}} gra",
+        "playing_few": "🕹️ {{value}} gra",
+        "playing_many": "🕹️ {{value}} gra",
+        "playing_other": "🕹️ {{value}} gra",
+        "backlog_one": "🎯 {{value}} do ogarnia",
+        "backlog_few": "🎯 {{value}} do ogarnia",
+        "backlog_many": "🎯 {{value}} do ogarnia",
+        "backlog_other": "🎯 {{value}} do ogarnia",
+        "logs_one": "📖 {{value}} wpis",
+        "logs_few": "📖 {{value}} wpisy",
+        "logs_many": "📖 {{value}} wpisów",
+        "logs_other": "📖 {{value}} wpisu",
+        "journals_one": "📝 {{value}} dziennik",
+        "journals_few": "📝 {{value}} dzienniki",
+        "journals_many": "📝 {{value}} dzienników",
+        "journals_other": "📝 {{value}} dziennika",
+        "milestones_one": "🚩 {{value}} wydarzenie",
+        "milestones_few": "🚩 {{value}} wydarzenia",
+        "milestones_many": "🚩 {{value}} wydarzeń",
+        "milestones_other": "🚩 {{value}} wydarzenia"
+      },
+      "avatar": "lastsave.app"
+    },
+    "buttons": {
+      "getLastSave": "💾 Pobierz LastSave!"
+    }
+  },
+  "achievements": {
+    "localFile": {
+      "title": "Wybierz plik osiągnięć",
+      "filter": "Pliki osiągnięć",
+      "all": "Wszystkie pliki"
+    }
   }
 }

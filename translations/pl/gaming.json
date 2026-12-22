@@ -68,6 +68,8 @@
     "noShelf": "Bez półki",
     "empty": {
       "search": {
+        "title": "Brak gier pasujących do  \"{{query}}\"",
+        "description": "Spróbuj użyć innego słowa lub wyczyść wyszukiwanie, aby wyświetlić całą bibliotekę.",
         "again": "Wyszukaj ponownie"
       },
       "shelf": {
@@ -136,7 +138,7 @@
     "clearAll": "Wyczyść wszystko",
     "clear": "Wyczyść",
     "toggle": "Wybierz",
-    "clearSearch": "Wyczyść szukanie",
+    "clearSearch": "Wyczyść wyszukiwanie",
     "search": "Wyszukaj",
     "filters": "Filtry",
     "clearFilters": "Wyczyść filtry",
@@ -151,10 +153,14 @@
     "settings": "Ustawienia",
     "fullscreen": "Pełny ekran",
     "exit": "Wyjdź z trybu kanapowego",
-    "quit": "Zamknij LastSave"
+    "quit": "Zamknij LastSave",
+    "localUser": "Profil lokalny"
   },
   "splash": {
-    "launching": "Uruchamianie..."
+    "launching": "Uruchamianie...",
+    "starting": "Uruchamianie sesji...",
+    "pressToCancel": "Anuluj",
+    "clipsUnavailable": "Klipy nie są ustawione. Zamiast nich zostanie zrobiony zrzut ekranu."
   },
   "settingsPage": {
     "title": "Ustawienia",
@@ -162,7 +168,7 @@
     "off": "Wył.",
     "fullscreenDescription": "Tryb kanapowy otwiera się tak jak go pozostawiono. Klawiszem F11 możesz włączać/wyłączać pełny ekran.",
     "controllerShortcuts": "Skróty kontrolera",
-    "controllerShortcutsNote": "Przytrzymaj przycisk podglądu podczas gry. Gra nadal reaguje na oba przyciski: kombinacja Podgląd + RB otwiera ekran przypisany do Podglądu (najczęściej mapę), a następnie naciska RB na tym ekranie.",
+    "controllerShortcutsNote": "Przytrzymaj przycisk podglądu podczas gry. Gra nadal reaguje na oba przyciski: kombinacja [Podgląd + RB] otwiera ekran przypisany do [Podgląd]u (najczęściej mapę), a następnie naciska [RB] na tym ekranie.",
     "notSet": "Brak",
     "captures": "Materiały",
     "clipsTitle": "Rejestrowanie klipów",
@@ -172,7 +178,14 @@
   "keyboard": {
     "delete": "Delete",
     "space": "Spacja",
+    "done": "Gotowe",
+    "clear": "Wyczyść",
+    "shift": "Shift",
     "save": "Zapisz"
+  },
+  "notices": {
+    "updated": "Wersja {{version}} LastSave jest zainstalowana",
+    "updatedDescription": "Zapoznaj się ze zmianami gdy powrócisz do trybu komputerowego."
   },
   "shelves": {
     "count_one": "{{count}} gra",
@@ -182,7 +195,8 @@
     "more": "+ {{count}}",
     "nothingToPlay": "Niczego nie ma na tej półce",
     "empty": {
-      "title": "Brak półek"
+      "title": "Brak półek",
+      "description": "Tutaj zobaczysz półki utworzone w trybie komputerowym, z których możesz uruchamiać gry."
     },
     "manageGames": "Gry",
     "addGames": "Dodaj gry"
@@ -190,12 +204,16 @@
   "hub": {
     "sessions": "Sesje",
     "journals": "Dziennik",
-    "achievements": "Osiągnięcia",
+    "achievements": "Wydarzenia",
     "shelves": "Półki",
     "journeys": "Szlaki",
     "achievementCount": "{{type}} · {{count}}",
     "noneYet": "Brak",
     "journeyPosition": "{{position}} z {{total}}",
+    "moreJourneys_one": "i {{count}} szlak więcej",
+    "moreJourneys_few": "i {{count}} szlaki więcej",
+    "moreJourneys_many": "i {{count}} szlaków więcej",
+    "moreJourneys_other": "i {{count}} szlaku więcej",
     "none": "—",
     "never": "Nigdy",
     "stats": {
@@ -208,10 +226,11 @@
     },
     "tabs": {
       "all": "Wszystko",
-      "achievements": "Osiągnięcia",
+      "achievements": "Wydarzenia",
       "journals": "Dziennik",
       "status": "Status",
-      "sessions": "Sesje"
+      "sessions": "Sesje",
+      "platform": "Osiągnięcia"
     },
     "scopes": {
       "all": "Wszystkie",
@@ -228,10 +247,11 @@
     },
     "actions": {
       "status": "Status",
-      "note": "Dziennik",
+      "note": "Wpis",
       "shelves": "Półki",
       "more": "Więcej"
-    }
+    },
+    "platformAchievements": "Osiągnięcia"
   },
   "padStatus": {
     "none": "Nie podłączono kontrolera"
@@ -245,27 +265,43 @@
     "optional": "Opcjonalnie",
     "commentPlaceholder": "Co się zmieniło?",
     "save": "Zapisz",
-    "discardTitle": "Zniszczyć wprowadzone zmiany?"
+    "clearImpression": "Wyczyść wrażenie",
+    "saved": "Ustawiono status {{status}}",
+    "failed": "Nie udało się zapisać statusu",
+    "discardTitle": "Odrzucić wprowadzone zmiany?"
   },
   "shelvesSheet": {
-    "toggle": "Dodaj lub usuń"
+    "toggle": "Dodaj lub usuń",
+    "count_one": "Na {{on}} z {{count}} półki",
+    "count_few": "Na {{on}} z {{count}} półek",
+    "count_many": "Na {{on}} z {{count}} półek",
+    "count_other": "Na {{on}} z {{count}} półek",
+    "empty": "Nie masz jeszcze żadnych półek. Utwórz je w trybie komputerowym, a pojawią się tutaj."
   },
   "journeysSheet": {
     "toggle": "Dodaj lub usuń",
+    "count_one": "Na {{on}} z {{count}} szlaku",
+    "count_few": "Na {{on}} z {{count}} szlaków",
+    "count_many": "Na {{on}} z {{count}} szlaków",
+    "count_other": "Na {{on}} z {{count}} szlaków",
     "games_one": "{{count}} gra",
     "games_few": "{{count}} gry",
     "games_many": "{{count}} gier",
-    "games_other": "{{count}} gry"
+    "games_other": "{{count}} gry",
+    "empty": "Nie masz jeszcze żadnych szlaków. Utwórz je w trybie komputerowym, a pojawią się tutaj.",
+    "failed": "Nie udało się zapisać szlaku"
   },
   "editor": {
-    "discardTitle": "Zniszczyć to co napisałeś?",
-    "discard": "Zniszcz",
+    "discardTitle": "Odrzucić to co napisałeś?",
+    "discard": "Odrzuć",
     "keepEditing": "Kontynuuj"
   },
   "note": {
     "title": "Nowy wpis w dzienniku",
     "context": "{{game}} | Dzisiaj",
-    "placeholder": "Co się wydarzyło?"
+    "placeholder": "Co się wydarzyło?",
+    "saved": "Wpis do dziennika został zapisany",
+    "failed": "Nie udało się zapisać wpisu do dziennika"
   },
   "chord": {
     "hold": "Trzymaj"
@@ -276,32 +312,42 @@
   "captureSheet": {
     "choices": {
       "journal": "Wpis w dzienniku",
-      "achievement": "Osiągnięcie"
+      "achievement": "Wydarzenie"
     },
     "kinds": {
       "screenshot": "Zrzut ekranu",
       "clip": "Klip",
       "note": "Zanotuj"
     },
+    "position": "{{index}} z {{count}}",
     "fileAs": "Zapisz jako",
     "title": "Tytuł",
+    "titleFromNote": "Krótko o wydarzeniu",
     "titlePlaceholder": "Czego udało ci się dokonać?",
     "text": "Treść",
+    "caption": "Opis",
+    "addCaption": "Dodaj opis...",
     "captionPlaceholder": "Co się wydarzyło?",
-    "discard": "Zniszcz wpis",
-    "discardTitle": "Zniszczyć ten wpis?",
-    "failed": "Nie udało się zapisać zmian."
+    "discard": "Odrzuć materiał",
+    "discardTitle": "Odrzucić ten materiał?",
+    "failed": "Nie udało się zapisać zmian.",
+    "previous": "Poprzedni",
+    "next": "Następny",
+    "view": "Widok",
+    "watch": "Oglądaj",
+    "pause": "Wstrzymaj",
+    "restart": "Od początku"
   },
   "clipsSheet": {
     "ready": "Gotowy",
     "unavailable": {
+      "gamebar": "Wyłączony w Windowsie",
       "nvidia": "Nie działa",
       "amd": "Nie działa"
     }
   },
   "focusMode": {
     "clips": "Rejestrowanie klipów:",
-    "newLog": "Nowy wpis",
     "backToGame": "Wróć do gry",
     "keepPlaying": "Kontynuuj rozgrywkę",
     "thisSession_one": "Ta sesja · {{count}}",
@@ -320,21 +366,26 @@
   "sessionOver": {
     "kicker": "Sesja zakończona",
     "whichGame": "Która gra?",
+    "whichGameHint": "Gra główna lub jedno z jej rozszerzeń.",
     "whichGameHintEdition": "Wskaż jedną z gier lub dodatków, które zawiera",
     "playedOn": "Grano dnia",
     "duration": "Czas trwania",
     "hours": "Godziny",
     "minutes": "Minuty",
+    "tracked": "Zarejestrowano {{duration}}",
     "status": "Status",
+    "changed": "zmieniono",
     "unchanged": "bez zmian",
     "note": "Notatka o sesji",
-    "addNote": "Dodaj notatkę opisującą sesję...",
+    "addNote": "Dodaj opis sesji",
     "captures_one": "{{count}} materiał",
     "captures_few": "{{count}} materiały",
     "captures_many": "{{count}} materiałów",
     "captures_other": "{{count}} materiału",
     "noCaptures": "Niczego nie zarejestrowano podczas sesji",
-    "discard": "Zniszcz sesję",
+    "discard": "Odrzuć sesję",
+    "saveAndClose": "Zapisz i zamknij",
+    "discardDetail": "Czas ani żadna aktywność nie zostaną zapisane, a gra nie trafi do ostatnio uruchamianych.",
     "saved_one": "Sesja zapisana · {{duration}} · {{count}} wpis",
     "saved_few": "Sesja zapisana · {{duration}} · {{count}} wpisy",
     "saved_many": "Sesja zapisana · {{duration}} · {{count}} wpisów",
@@ -346,10 +397,10 @@
     "now": "Obecnie"
   },
   "shelfGames": {
-    "hint_one": "{{count}} gra na półce · zmiany są zapisywane natychmiast",
-    "hint_few": "{{count}} gry na półce · zmiany są zapisywane natychmiast",
-    "hint_many": "{{count}} gier na półce · zmiany są zapisywane natychmiast",
-    "hint_other": "{{count}} gry na półce · zmiany są zapisywane natychmiast",
+    "hint_one": "{{count}} gra na półce · zmiany zapisują się na bieżąco",
+    "hint_few": "{{count}} gry na półce · zmiany zapisują się na bieżąco",
+    "hint_many": "{{count}} gier na półce · zmiany zapisują się na bieżąco",
+    "hint_other": "{{count}} gry na półce · zmiany zapisują się na bieżąco",
     "searchPlaceholder": "Przeszukaj bibliotekę",
     "noResults": "W bibliotece nie znaleziono dopasowania."
   },
@@ -366,8 +417,11 @@
     "title": "Recenzja",
     "rating": "Ocena",
     "outOf": "/ 10",
+    "stepDown": "-1",
+    "stepUp": "+1",
     "body": "Recenzja",
     "addBody": "Napisz kilka słów",
+    "optional": "Opcjonalnie",
     "bodyPlaceholder": "Co zapadło Ci w pamięć?",
     "save": "Zapisz recenzję",
     "saved": "Recenzja została zapisana",
@@ -375,7 +429,8 @@
     "delete": "Usuń recenzję",
     "deleteTitle": "Usunąć recenzję?",
     "deleted": "Recenzja została usunięta",
-    "deleteFailed": "Nie udało się usnąć recenzji"
+    "deleteFailed": "Nie udało się usnąć recenzji",
+    "discardTitle": "Odrzucić zmiany wprowadzone w recenzji?"
   },
   "reviewOffer": {
     "title": "Czy chcesz teraz zrecenzować {{title}}?",
@@ -391,9 +446,16 @@
       "description": "Szlaki, które tworzysz w trybie komputerowym widoczne są tutaj, gotowe do uruchomienia."
     },
     "groups": {
-      "completed": "Ukończone"
+      "pending": "Oczekujące",
+      "completed": "Ukończone",
+      "skipped": "Pominięte"
     },
     "manageGames": "Gry",
-    "skip": "Pomiń"
+    "skip": "Pomiń",
+    "unskip": "Uwzględnij ponownie",
+    "pickHint_one": "{{count}} gra na szlaku · zmiany zapisują się na bieżąco",
+    "pickHint_few": "{{count}} gry na szlaku · zmiany zapisują się na bieżąco",
+    "pickHint_many": "{{count}} gier na szlaku · zmiany zapisują się na bieżąco",
+    "pickHint_other": "{{count}} gry na szlaku · zmiany zapisują się na bieżąco"
   }
 }

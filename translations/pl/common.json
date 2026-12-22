@@ -23,6 +23,7 @@
   },
   "labels": {
     "never": "Nigdy",
+    "unknown": "Nieustalone",
     "yes": "Tak",
     "no": "Nie",
     "unknownGame": "Nieznana gra",
@@ -42,7 +43,7 @@
     "minutesSpaced": "{{value}} min"
   },
   "splash": {
-    "title": "Wczytuję wszystko dla ciebie",
+    "title": "Zbieram wszystko w całość",
     "message": "Twoja biblioteka, twoje sesje i to, co przed tobą."
   },
   "offline": {
@@ -52,12 +53,17 @@
     "localOnly": "Jesteś offline. Zobaczysz tylko gry zapisane lokalnie przez LastSave."
   },
   "language": {
-    "community": "{{name}} Społeczność {{percent}}%",
+    "community": "{{name}} · Społeczność {{percent}}%",
+    "draft": "{{name}} · Wersja robocza {{percent}}%",
     "info": {
       "community": "Tłumaczenie przygotowane przez graczy takich jak Ty. Jeśli coś brzmi niepoprawnie, daj nam znać, korzystając z formularza opinii. Wspólnie zadbamy o jego jakość.",
       "draft": "Tłumaczenie w przygotowaniu. Niektóre teksty mogą być wyświetlane po angielsku lub ulegać zmianom. Dostępne tylko w wersjach rozwojowych.",
       "personal": "Twoja własna wersja stworzona w Language Studio. Widoczna tylko na twoim komputerze."
     },
     "personal": "{{name}} · Twoja wersja"
+  },
+  "tagInput": {
+    "remove": "Usuń {{value}}",
+    "addNew": "Dodaj \"{{value}}\""
   }
 }

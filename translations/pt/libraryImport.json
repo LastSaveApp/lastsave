@@ -1,0 +1,1061 @@
+{
+  "interrupted": {
+    "notifyTitle": "Uma importação não terminou",
+    "notifyDescription_one": "O LastSave fechou enquanto adicionava jogos: falta {{count}} de {{total}}.",
+    "notifyDescription_many": "O LastSave fechou enquanto adicionava jogos: faltam {{count}} de {{total}}.",
+    "notifyDescription_other": "O LastSave fechou enquanto adicionava jogos: faltam {{count}} de {{total}}.",
+    "review": "Revisar",
+    "title": "Terminar de adicionar os jogos?",
+    "message_one": "O LastSave fechou enquanto adicionava jogos. Falta adicionar {{count}} de {{total}}. Retome para adicioná-lo ou descarte-o; os jogos já adicionados ficam na biblioteca.",
+    "message_many": "O LastSave fechou enquanto adicionava jogos. Faltam adicionar {{count}} de {{total}}. Retome para adicioná-los ou descarte-os; os jogos já adicionados ficam na biblioteca.",
+    "message_other": "O LastSave fechou enquanto adicionava jogos. Faltam adicionar {{count}} de {{total}}. Retome para adicioná-los ou descarte-os; os jogos já adicionados ficam na biblioteca.",
+    "resume": "Retomar",
+    "discard": "Descartar",
+    "discarded": "Importação descartada. Os jogos já adicionados ficam na biblioteca.",
+    "resumeFailed": "Não foi possível retomar a importação."
+  },
+  "jobToast": {
+    "gamesAdded_zero": "Nenhum jogo adicionado",
+    "gamesAdded_one": "{{count}} jogo adicionado",
+    "gamesAdded_many": "{{count}} de jogos adicionados",
+    "gamesAdded_other": "{{count}} jogos adicionados",
+    "entriesUpdated_zero": "Nenhum jogo atualizado",
+    "entriesUpdated_one": "{{count}} jogo atualizado",
+    "entriesUpdated_many": "{{count}} de jogos atualizados",
+    "entriesUpdated_other": "{{count}} jogos atualizados",
+    "attachedAdded_zero": "{{count}} conteúdos adicionais adicionados",
+    "attachedAdded_one": "{{count}} conteúdo adicional adicionado",
+    "attachedAdded_many": "{{count}} conteúdos adicionais adicionados",
+    "attachedAdded_other": "{{count}} conteúdos adicionais adicionados",
+    "completed": "Importação concluída.",
+    "cancelled_zero": "Importação cancelada antes do primeiro jogo.",
+    "cancelled_one": "Importação cancelada depois de {{count}} jogo.",
+    "cancelled_many": "Importação cancelada depois de {{count}} jogos.",
+    "cancelled_other": "Importação cancelada depois de {{count}} jogos.",
+    "failed": "Uma importação em segundo plano falhou.",
+    "warnings_one": "A importação deixou {{count}} aviso.",
+    "warnings_many": "A importação deixou {{count}} avisos.",
+    "warnings_other": "A importação deixou {{count}} avisos."
+  },
+  "scanPanel": {
+    "back": "Voltar"
+  },
+  "installed": {
+    "dialog": {
+      "selectFolder": "Escolha uma pasta para procurar"
+    }
+  },
+  "emulated": {
+    "dialog": {
+      "selectRomFiles": "Escolha as ROMs",
+      "selectRomFolder": "Escolha uma pasta de ROMs"
+    }
+  },
+  "steam": {
+    "title": "Importar jogos da Steam",
+    "description": "Conecte a Steam, procure os jogos comprados, compartilhados e desejados, e revise tudo antes de chegar à biblioteca.",
+    "connect": {
+      "required": "Obrigatório",
+      "title": "Conecte a conta Steam",
+      "description": "A importação da Steam parte da conta conectada. Com ela lemos a biblioteca, a lista de desejos, os jogos compartilhados e o tempo de jogo antes de importar qualquer coisa.",
+      "checking": "Verificando a conexão com a Steam…"
+    },
+    "prefs": {
+      "title": "Escolha o que incluir",
+      "description": "Estas preferências definem que jogos a busca da Steam propõe antes da revisão.",
+      "nonPlayed": {
+        "title": "Incluir jogos não jogados",
+        "description": "Traz jogos da biblioteca Steam mesmo que ainda tenham zero horas."
+      },
+      "wishlist": {
+        "title": "Incluir a lista de desejos",
+        "description": "A lista de desejos da Steam chega ao LastSave como Desejado, sem pedir caminhos locais."
+      },
+      "family": {
+        "title": "Importar jogos da biblioteca da família",
+        "description": "Só entram os jogos compartilhados em família que foram mesmo jogados, para não trazer uma biblioteca inteira nunca tocada."
+      },
+      "autoSync": {
+        "title": "Sincronizar automaticamente",
+        "description": "Os jogos comprados e compartilhados em família mantêm o tempo de jogo em dia com a Steam."
+      }
+    },
+    "disconnect": {
+      "title": "Desconectar a Steam?",
+      "message": "Ao desconectar, a conexão com a Steam sai deste assistente e a sessão da Steam associada ao LastSave é encerrada.",
+      "confirm": "Desconectar",
+      "cancel": "Manter conectado"
+    }
+  },
+  "epic": {
+    "capabilities": {
+      "title": "O que trazer da Epic",
+      "description": "Tudo o que a conta Epic sabe: o que tem, quanto foi jogado e o que está na lista de desejos. Os jogos instalados chegam com o caminho de início.",
+      "unplayed": {
+        "title": "Incluir jogos não jogados",
+        "description": "Traz jogos da biblioteca Epic mesmo que ainda tenham zero horas."
+      },
+      "wishlist": {
+        "title": "Incluir a lista de desejos",
+        "description": "Traz a lista de desejos da loja Epic, com a data em que cada jogo entrou nela."
+      },
+      "autoSync": {
+        "title": "Sincronizar automaticamente",
+        "description": "Os jogos importados mantêm o tempo de jogo em dia com a Epic."
+      }
+    },
+    "connect": {
+      "required": "Exige conta",
+      "title": "Conecte a conta Epic",
+      "description": "A Epic diz ao LastSave que jogos tem, quanto os jogou e o que está na lista de desejos. Este PC encontra os jogos já instalados aqui de qualquer forma.",
+      "checking": "Verificando a conexão com a Epic…",
+      "expired": "A sessão da Epic expirou. Reconecte para continuar importando e sincronizando.",
+      "disclaimer": "O LastSave não é afiliado à Epic Games. Ao conectar, a sessão é iniciada com a Epic e o token resultante fica cifrado neste computador."
+    },
+    "disconnect": {
+      "title": "Desconectar a Epic?",
+      "message": "Os jogos da Epic importados ficam na biblioteca com as horas e o histórico. Só para a sincronização com a Epic. É possível reconectar a mesma conta a qualquer momento.",
+      "confirm": "Desconectar",
+      "cancel": "Manter conectado"
+    }
+  },
+  "xbox": {
+    "capabilities": {
+      "title": "O que trazer do Xbox",
+      "description": "Cada jogo que a conta Xbox jogou, no PC, Game Pass e console, com as horas que o Xbox guardou. Os instalados chegam com o caminho de início.",
+      "console": {
+        "title": "Incluir jogos de console",
+        "description": "Jogos jogados num console Xbox. O LastSave guarda o histórico e as horas, mas não consegue abri-los."
+      },
+      "wishlist": {
+        "title": "Incluir a lista de desejos",
+        "description": "Os jogos da lista de desejos do Xbox chegam como Desejado, com a data em que entraram nela."
+      },
+      "autoSync": {
+        "title": "Sincronizar automaticamente",
+        "description": "Os jogos importados mantêm o tempo de jogo em dia com o Xbox."
+      },
+      "historyNote": "O Xbox compartilha os jogos já jogados: um jogo comprado e nunca aberto não aparece, e os do Game Pass parecem iguais aos comprados."
+    },
+    "connect": {
+      "required": "Exige conta",
+      "title": "Conecte a conta Xbox",
+      "description": "O Xbox diz ao LastSave cada jogo jogado, no PC, Game Pass e console, e por quanto tempo. Este PC encontra os jogos já instalados aqui de qualquer forma.",
+      "checking": "Verificando a conexão com o Xbox…",
+      "expired": "A sessão do Xbox expirou. Reconecte para continuar importando e sincronizando.",
+      "disclaimer": "O LastSave não é afiliado à Microsoft nem ao Xbox. O início de sessão é feito na página da própria Microsoft, e o LastSave guarda o token resultante cifrado neste computador."
+    },
+    "disconnect": {
+      "title": "Desconectar o Xbox?",
+      "message": "Os jogos do Xbox importados ficam na biblioteca com as horas e o histórico. Só para a sincronização com o Xbox. É possível reconectar a mesma conta a qualquer momento.",
+      "confirm": "Desconectar",
+      "cancel": "Manter conectado"
+    }
+  },
+  "gog": {
+    "capabilities": {
+      "title": "O que trazer da GOG",
+      "description": "Cada jogo da conta GOG, com as horas e a última sessão que o GOG Galaxy guardou. Os instalados chegam com a pasta de instalação e abrem pelo Galaxy.",
+      "unplayed": {
+        "title": "Incluir jogos não jogados",
+        "description": "Jogos na conta que nunca foram jogados pelo GOG Galaxy."
+      },
+      "wishlist": {
+        "title": "Incluir a lista de desejos",
+        "description": "Os jogos da lista de desejos da GOG chegam como Desejado, prontos para quando forem obtidos."
+      },
+      "autoSync": {
+        "title": "Sincronizar automaticamente",
+        "description": "Os jogos importados mantêm o tempo de jogo em dia com a GOG."
+      },
+      "galaxyNote": "A GOG conta o tempo jogado pelo GOG Galaxy. Um jogo aberto de outra forma não tem horas na GOG."
+    },
+    "connect": {
+      "required": "Exige conta",
+      "title": "Conecte a conta GOG",
+      "description": "A GOG diz ao LastSave cada jogo da conta e quanto foi jogado. Este PC encontra os jogos já instalados aqui de qualquer forma.",
+      "checking": "Verificando a conexão com a GOG…",
+      "expired": "A sessão da GOG expirou. Reconecte para continuar importando e sincronizando.",
+      "googleNote": "Entrar com o Google não funciona dentro do LastSave, porque o Google bloqueia janelas de início de sessão dentro de apps. Use o e-mail e a senha da GOG, Steam, Discord ou Xbox.",
+      "disclaimer": "O LastSave não é afiliado à GOG. O início de sessão é feito na página do próprio GOG, e a sessão fica neste computador como ficaria no navegador."
+    },
+    "disconnect": {
+      "title": "Desconectar a GOG?",
+      "message": "Os jogos da GOG importados ficam na biblioteca com as horas e o histórico. Só para a sincronização com a GOG. É possível reconectar a mesma conta a qualquer momento.",
+      "confirm": "Desconectar",
+      "cancel": "Manter conectado"
+    }
+  },
+  "unified": {
+    "title": "Importar jogos",
+    "description": "Configure as fontes uma vez e depois revise os jogos.",
+    "steps": {
+      "sources": "Fontes",
+      "setup": "Configurar",
+      "review": "Os jogos"
+    },
+    "entry": {
+      "heading": "Vamos trazer os jogos",
+      "hint": "Escolha onde estão os jogos. A seguir vem a configuração de cada fonte e a revisão de tudo antes de adicionar.",
+      "connect": "Conectar",
+      "reconnect": "Reconectar",
+      "connected": "Conectado",
+      "connectedAs": "Conectado · {{name}}",
+      "tiers": {
+        "recommended": {
+          "title": "Recomendadas"
+        },
+        "more": {
+          "title": "Mais fontes"
+        }
+      }
+    },
+    "sources": {
+      "pc": {
+        "name": "Este PC",
+        "tagline": "Jogos instalados, launchers e atalhos deste computador."
+      },
+      "steam": {
+        "name": "Steam",
+        "tagline": "Jogos comprados, desejados e compartilhados, com tempo de jogo."
+      },
+      "epic": {
+        "name": "Epic Games",
+        "tagline": "Os jogos da Epic, as horas jogadas e a lista de desejos."
+      },
+      "xbox": {
+        "name": "Xbox",
+        "tagline": "Jogados no PC, Game Pass e console Xbox, com as horas."
+      },
+      "gog": {
+        "name": "GOG",
+        "tagline": "Os jogos da GOG e as horas do GOG Galaxy."
+      },
+      "emulators": {
+        "name": "Emuladores",
+        "tagline": "Jogos dos emuladores e das pastas de ROMs."
+      },
+      "retroachievements": {
+        "name": "RetroAchievements",
+        "tagline": "Os jogos jogados lá, mesmo sem a ROM."
+      }
+    },
+    "state": {
+      "ready": "Pronta",
+      "needsSetup": "Falta configurar",
+      "notConnected": "Sem conexão"
+    },
+    "summary": {
+      "notSelected": "Não selecionada",
+      "defaultFolders": "Pastas padrão",
+      "defaultsPlus": "Padrão · {{additions}}",
+      "pcTypeFolder_one": "{{count}} pasta",
+      "pcTypeFolder_many": "{{count}} de pastas",
+      "pcTypeFolder_other": "{{count}} pastas",
+      "pcTypeShortcut_one": "{{count}} atalho",
+      "pcTypeShortcut_many": "{{count}} de atalhos",
+      "pcTypeShortcut_other": "{{count}} atalhos",
+      "pcTypeGame_one": "{{count}} jogo",
+      "pcTypeGame_many": "{{count}} de jogos",
+      "pcTypeGame_other": "{{count}} jogos",
+      "steamNoneSelected": "Nenhuma categoria escolhida",
+      "extraFolders_one": "{{count}} pasta extra",
+      "extraFolders_many": "{{count}} de pastas extra",
+      "extraFolders_other": "{{count}} pastas extra",
+      "steam": "{{name}} · {{includes}}",
+      "steamNoIncludes": "{{name}}",
+      "steamDisconnected": "Sem conexão",
+      "includeUnplayed": "Não jogados",
+      "includeWishlist": "Desejados",
+      "includeFamily": "Família",
+      "includeAutoSync": "Sincronização",
+      "emulators": "{{emulators}} · {{roms}}",
+      "emulatorsCount_zero": "{{count}} emuladores",
+      "emulatorsCount_one": "{{count}} emulador",
+      "emulatorsCount_many": "{{count}} de emuladores",
+      "emulatorsCount_other": "{{count}} emuladores",
+      "romPaths_zero": "{{count}} caminhos de ROMs",
+      "romPaths_one": "{{count}} caminho de ROMs",
+      "romPaths_many": "{{count}} de caminhos de ROMs",
+      "romPaths_other": "{{count}} caminhos de ROMs",
+      "emulatorsEmpty": "Falta configurar",
+      "epicNoneSelected": "Nada escolhido",
+      "epicIncludeOwned": "A biblioteca",
+      "epicIncludeWishlist": "desejados",
+      "epicDisconnected": "Conecte a Epic para importar a biblioteca",
+      "epicIncludeUnplayed": "não jogados",
+      "xboxDisconnected": "Conecte o Xbox para importar o histórico",
+      "xboxIncludePlayed": "Os jogos jogados",
+      "xboxIncludeConsole": "jogos de console",
+      "xboxIncludeWishlist": "desejados",
+      "gogDisconnected": "Conecte a GOG para importar a biblioteca",
+      "gogIncludeOwned": "A biblioteca",
+      "gogIncludeUnplayed": "não jogados",
+      "gogIncludeWishlist": "desejados",
+      "retroachievementsDisconnected": "Conectar a conta",
+      "retroachievementsGames": "Os jogos do RetroAchievements"
+    },
+    "pc": {
+      "yourStuff": {
+        "title": "Adicione pastas e jogos",
+        "dropHint": "Arraste pastas ou jogos para cá",
+        "dropActive": "Solte para adicionar",
+        "addFolder": "Adicionar pasta",
+        "addGames": "Adicionar jogos",
+        "empty": "Ainda não há pastas nem jogos adicionados."
+      },
+      "entry": {
+        "removeFolder": "Remover pasta",
+        "removeGame": "Remover jogo"
+      },
+      "clearAll": "Remover tudo",
+      "clearConfirm": {
+        "title": "Remover todas as pastas e jogos adicionados?",
+        "message": "Isto remove cada pasta e jogo adicionado aqui. Os locais que o sistema sempre verifica não mudam.",
+        "confirm": "Remover tudo"
+      },
+      "alwaysScanned": {
+        "title": "Sempre verificados",
+        "summary_zero": "{{count}} locais",
+        "summary_one": "{{count}} local",
+        "summary_many": "{{count}} de locais",
+        "summary_other": "{{count}} locais",
+        "hint": "Os launchers e os locais habituais já são verificados automaticamente."
+      },
+      "dialog": {
+        "selectGames": "Escolha os jogos para adicionar"
+      }
+    },
+    "ignored": {
+      "title": "Ignorados",
+      "summary_zero": "Nenhum item",
+      "summary_one": "{{count}} item",
+      "summary_many": "{{count}} de itens",
+      "summary_other": "{{count}} itens",
+      "summaryEmpty": "Nenhum",
+      "hint": "O que foi descartado na revisão. Fica fora das próximas buscas e verificações até ser restaurado.",
+      "empty": "Nada ignorado desta fonte por enquanto.",
+      "restore": "Restaurar",
+      "clearAll": "Restaurar tudo",
+      "open_one": "Ignorados {{count}}",
+      "open_many": "Ignorados {{count}}",
+      "open_other": "Ignorados {{count}}",
+      "dialogHint": "Jogos ignorados ou que não puderam ser identificados. As buscas e verificações pulam esses jogos até serem restaurados.",
+      "emptyAll": "Não há nada ignorado.",
+      "doneAndRescan": "Pronto, trazê-los de volta",
+      "clearConfirm": {
+        "title": "Restaurar tudo o que foi ignorado?",
+        "message": "Voltam a aparecer na próxima busca desta fonte. Nada é adicionado à biblioteca.",
+        "confirm": "Restaurar tudo"
+      },
+      "origin": {
+        "review": "Descartado na revisão",
+        "identify": "Deixado de fora ao identificar",
+        "check": "Descartado numa verificação",
+        "unidentified": "Não foi possível identificar"
+      }
+    },
+    "emulators": {
+      "title": "Emuladores",
+      "configTitle": "Emuladores",
+      "configDescription": "Escolha os emuladores, indique o executável de cada um e adicione as pastas com as ROMs.",
+      "retroarchCores": {
+        "title": "Cores do RetroArch",
+        "description": "O RetroArch precisa de um core por sistema para abrir um jogo diretamente. Associe cada plataforma a um core e Jogar abre a ROM direto.",
+        "platformPlaceholder": "Plataforma (ex.: PlayStation)",
+        "corePlaceholder": "C:\\RetroArch\\cores\\core_libretro.dll",
+        "pickCore": "Escolher o core",
+        "coreFilter": "Cores Libretro",
+        "add": "Associar um core",
+        "remove": "Remover o core de {{platform}}"
+      },
+      "retroarch": {
+        "coresSummary": "{{cores}} cores encontrados · {{systems}} sistemas disponíveis",
+        "coresMissing": "Pasta de cores não encontrada",
+        "needsExe": "Indique o executável do RetroArch para detectar os cores",
+        "pickCoresDir": "Escolha a pasta de cores",
+        "autoDetect": "Detectar",
+        "systemLabel": "Sistema",
+        "systemPlaceholder": "Escolha um sistema…",
+        "coreFor": "Core para {{system}}",
+        "noCore": "Nenhum core escolhido",
+        "recommended": "recomendado",
+        "coresFolderTitle": "Pasta de cores",
+        "coresFolderUnknown": "Ainda não detectada",
+        "coresFolderAutoHint": "Detectada a partir do executável do RetroArch e do retroarch.cfg.",
+        "coresFolderOverridden": "Usando a pasta escolhida à mão. Detectar volta aos cores do próprio executável.",
+        "systemsTitle": "Core por sistema",
+        "manualHint": "Associe à mão uma plataforma a um core quando a detecção não o vê.",
+        "addSystem": "Adicionar sistema…",
+        "addSystemPrompt": "Adicione um sistema para organizar as ROMs…",
+        "assignSystem": "Associar a um sistema…",
+        "systemNone": "Sem sistema",
+        "addWithoutSystem": "Adicionar ROMs sem sistema…",
+        "suggestedTag": "Sugerido",
+        "suggestedGroup": "Sugeridos para este jogo",
+        "allSystemsGroup": "Todos os sistemas",
+        "noSystemHint": "As ROMs sem sistema são importadas sem problema, mas Jogar não consegue abri-las direto no RetroArch. Pastas com nome de sistema (n64, snes…) ficam organizadas sozinhas.",
+        "groupNoSystem": "Ainda sem sistema",
+        "removeGroup": "Remover o grupo {{system}}",
+        "removeGroupConfirm": {
+          "title": "Remover este grupo de sistema?",
+          "message_one": "Isto remove {{system}} e o {{count}} caminho de ROMs dele da lista. Nada é apagado do disco.",
+          "message_many": "Isto remove {{system}} e os {{count}} caminhos de ROMs dele da lista. Nada é apagado do disco.",
+          "message_other": "Isto remove {{system}} e os {{count}} caminhos de ROMs dele da lista. Nada é apagado do disco.",
+          "confirm": "Remover grupo"
+        },
+        "noCoreForSystem": "Este sistema não tem core: Jogar abre o menu do RetroArch em vez do jogo. Configure-o na engrenagem acima.",
+        "coresTitle": "Cores do RetroArch",
+        "coresDescription": "Onde ficam os cores e qual abre cada sistema. A detecção preenche tudo isto; ajuste só se quiser algo específico.",
+        "manualTitle": "Associação manual"
+      },
+      "pathPlaceholderNamed": "C:\\...\\{{exe}} (um atalho também serve)",
+      "emulatorPathKinds": "(.exe ou atalho)",
+      "alsoWorksWith": "Também funciona com {{build}}.",
+      "addManually": "Adicionar à mão",
+      "browse": "Procurar o executável",
+      "search": {
+        "action": "Procurar",
+        "searching": "Procurando…",
+        "viewResults": "Ver o que já foi encontrado",
+        "viewCandidates": "Escolher entre os executáveis encontrados",
+        "candidates_zero": "Nenhum candidato",
+        "candidates_one": "{{count}} candidato",
+        "candidates_many": "{{count}} de candidatos",
+        "candidates_other": "{{count}} candidatos",
+        "noResults": "Sem resultados",
+        "viewNoResults": "Nada encontrado da última vez; abra para procurar de novo",
+        "stop": "Parar",
+        "minimize": "Minimizar",
+        "minimizeHint": "Esconde este painel; a busca continua",
+        "busy": "Já há outro emulador sendo procurado.",
+        "title": "Escolha o executável do {{name}}",
+        "inProgress": "Procurando nas unidades…",
+        "waiting": "Nada encontrado ainda.",
+        "empty": "Nenhum executável encontrado. Procure de novo ou use Procurar para indicá-lo diretamente.",
+        "cleared": "Resultados limpos. Procure de novo o executável.",
+        "again": "Procurar de novo",
+        "clear": "Limpar"
+      },
+      "attribution": "O LastSave não é afiliado a estes projetos; os nomes e logotipos pertencem aos donos.",
+      "officialSite": "Visitar o site oficial",
+      "open": {
+        "action": "Abrir",
+        "hint": "Abrir {{name}} sozinho para configurá-lo",
+        "failed": "Não foi possível abrir {{name}}. Verifique o caminho."
+      },
+      "clearAll": "Remover tudo",
+      "clearConfirm": {
+        "title": "Remover todas as fontes de emuladores?",
+        "message": "Cada emulador adicionado aqui, do catálogo, à mão ou importado de um front-end, sai desta importação. O que está instalado no PC não muda.",
+        "confirm": "Remover tudo"
+      },
+      "emptyState": "Ainda não há emuladores. Toque num cartão acima para adicionar um.",
+      "needsExe": "Falta o caminho do emulador",
+      "needsRoms": "Faltam ROMs",
+      "untitledSource": "Emulador sem nome",
+      "emulatorPath": "Caminho do emulador",
+      "customName": "Nome",
+      "customNamePlaceholder": "ex.: O meu emulador",
+      "romsTitle": "ROMs e pastas de ROMs",
+      "clearRoms": "Remover ROMs",
+      "noRoms": "Ainda não há pastas nem ROMs adicionadas.",
+      "dropHint": "Arraste pastas ou ROMs para cá",
+      "dropActive": "Solte para adicionar",
+      "addFiles": "Adicionar ROMs",
+      "addFolder": "Adicionar pasta",
+      "removeSource": "Remover este emulador",
+      "removeConfirm": {
+        "title": "Remover este emulador?",
+        "message": "{{name}} e as pastas de ROMs adicionadas a ele saem desta importação.",
+        "confirm": "Remover"
+      },
+      "systems": {
+        "multiSystem": "Multissistema"
+      },
+      "launchOptions": {
+        "open": "Opções de início",
+        "title": "Opções de início · {{emulator}}",
+        "description": "Como o LastSave abre cada jogo deste emulador. Tudo vem desativado: o LastSave abre o jogo e deixa o resto para os ajustes do próprio emulador.",
+        "none": "{{emulator}} ainda não tem opções de início no LastSave. Os jogos abrem com o mínimo necessário.",
+        "useEmulatorDefaults": "Usar os ajustes do emulador",
+        "useEmulatorDefaultsHint": "O LastSave abre o jogo sem acrescentar nada, tal como abriria pelo próprio emulador.",
+        "defaultBadge": "Padrão",
+        "toggle": "{{option}}",
+        "items": {
+          "fullscreen": {
+            "label": "Tela cheia ao iniciar",
+            "description": "Pede ao emulador para abrir o jogo em tela cheia. Substitui o ajuste de vídeo do emulador."
+          },
+          "pauseMenuExit": {
+            "label": "Sair pelo menu de pausa",
+            "description": "Acrescenta «Sair» ao menu de pausa, para fechar o jogo só com o controle."
+          }
+        }
+      },
+      "gameLaunchOptions": {
+        "title": "Opções de início deste jogo",
+        "description": "Começa como {{emulator}} estiver configurado. Mudar uma aqui afeta só este jogo.",
+        "following": "Como {{emulator}}",
+        "overridden": "Só este jogo",
+        "reset": "Usar os ajustes de {{emulator}}",
+        "customCommand": "Este jogo usa um comando próprio, por isso estas opções já não se aplicam a ele."
+      }
+    },
+    "continue": {
+      "setUp": "Configurá-las",
+      "scan": "Procurar os jogos",
+      "reasonNoSelection": "Selecione pelo menos uma fonte para continuar.",
+      "reasonNoneReady": "Termine de configurar uma fonte para continuar."
+    },
+    "scan": {
+      "title": "Isto é o que vamos trazer",
+      "configure": "Configurar",
+      "skippedTag": "Fica de fora",
+      "skippedLine": "Não há emulador nem ROMs; configure para incluir.",
+      "steam": {
+        "unplayed": "Jogos não jogados",
+        "wishlist": "lista de desejos",
+        "family": "compartilhados em família já jogados",
+        "autoSync": "tempo sincronizado",
+        "none": "Nenhuma categoria escolhida",
+        "achievements": "conquistas"
+      },
+      "epic": {
+        "library": "A biblioteca Epic",
+        "unplayed": "jogos não jogados",
+        "wishlist": "jogos desejados",
+        "autoSync": "tempo sincronizado",
+        "none": "Nenhuma categoria escolhida",
+        "achievements": "conquistas"
+      },
+      "xbox": {
+        "history": "O histórico do Xbox",
+        "console": "jogos de console",
+        "wishlist": "jogos desejados",
+        "autoSync": "tempo sincronizado",
+        "achievements": "conquistas"
+      },
+      "gog": {
+        "library": "A biblioteca GOG",
+        "unplayed": "jogos não jogados",
+        "wishlist": "jogos desejados",
+        "autoSync": "tempo sincronizado"
+      },
+      "failed": "A busca falhou.",
+      "retroachievements": {
+        "games": "Os jogos do RetroAchievements, como jogos emulados sem ROM"
+      }
+    },
+    "review": {
+      "foundCount_zero": "Nenhum jogo encontrado",
+      "foundCount_one": "{{count}} jogo encontrado",
+      "foundCount_many": "{{count}} de jogos encontrados",
+      "foundCount_other": "{{count}} jogos encontrados",
+      "scanningSource": "Procurando em {{source}}…",
+      "withWarning_one": "{{count}} com aviso",
+      "withWarning_many": "{{count}} com aviso",
+      "withWarning_other": "{{count}} com aviso",
+      "unidentified_one": "{{count}} sem identificar",
+      "unidentified_many": "{{count}} sem identificar",
+      "unidentified_other": "{{count}} sem identificar",
+      "percent": "{{percent}}%",
+      "lookupGate": {
+        "title_one": "{{count}} jogo não pôde ser comparado com o catálogo",
+        "title_many": "{{count}} de jogos não puderam ser comparados com o catálogo",
+        "title_other": "{{count}} jogos não puderam ser comparados com o catálogo",
+        "message": "Não foi possível chegar ao catálogo para estes, por isso ainda não têm correspondência. Adicionar agora deixa-os fora desta importação; não se perdem, e uma busca posterior volta a trazê-los com tudo o que já foi decidido.",
+        "confirm": "Tentar de novo",
+        "skip": "Adicionar sem eles"
+      },
+      "identifyGate": {
+        "title_one": "{{count}} jogo ainda por identificar",
+        "title_many": "{{count}} de jogos ainda por identificar",
+        "title_other": "{{count}} jogos ainda por identificar",
+        "message": "Não podem ser adicionados até cada um ser associado a um jogo, adicionado com o próprio nome ou descartado.",
+        "confirm": "Resolvê-los",
+        "skip": "Adicionar sem eles"
+      },
+      "wishlistBlock_one": "{{count}} na lista de desejos",
+      "wishlistBlock_many": "{{count}} na lista de desejos",
+      "wishlistBlock_other": "{{count}} na lista de desejos",
+      "ownedBlock_zero": "Nenhum jogo na coleção",
+      "ownedBlock_one": "{{count}} jogo na coleção",
+      "ownedBlock_many": "{{count}} de jogos na coleção",
+      "ownedBlock_other": "{{count}} jogos na coleção",
+      "add_one": "Adicionar {{count}} à minha biblioteca",
+      "add_many": "Adicionar {{count}} à minha biblioteca",
+      "add_other": "Adicionar {{count}} à minha biblioteca",
+      "addAndUpdate_one": "Adicionar {{count}} e atualizar {{updates}}",
+      "addAndUpdate_many": "Adicionar {{count}} e atualizar {{updates}}",
+      "addAndUpdate_other": "Adicionar {{count}} e atualizar {{updates}}",
+      "updateOnly_one": "Atualizar {{count}} jogo",
+      "updateOnly_many": "Atualizar {{count}} jogos",
+      "updateOnly_other": "Atualizar {{count}} jogos",
+      "addPending": "Adicionar à minha biblioteca",
+      "emptyState": {
+        "title": "Nenhum jogo encontrado",
+        "hint": "Isso costuma querer dizer que alguma fonte precisa de uma olhada.",
+        "sourceEmpty": "Nada encontrado",
+        "sourceInactive": "Sem configurar",
+        "sourceFailed": "Sem acesso",
+        "backToSetup": "Voltar a Configurar",
+        "searchingTitle": "Procurando nas fontes"
+      },
+      "deleteConfirm": {
+        "title": "Remover “{{title}}” desta lista?",
+        "message": "Não será revisado nem importado, e não volta a menos que se procure de novo. Tudo o resto que foi decidido fica como está."
+      },
+      "card": {
+        "hasWarning": "É importado sem problema, mas algo no caminho de início precisa de uma olhada",
+        "inLibrary": "Na biblioteca",
+        "multipleSources_one": "Encontrado por {{count}} fonte",
+        "multipleSources_many": "Encontrado por {{count}} fontes, adicionado uma vez",
+        "multipleSources_other": "Encontrado por {{count}} fontes, adicionado uma vez",
+        "edit": "Editar",
+        "review": "Revisar",
+        "discard": "Descartar",
+        "discardHint": "Não aparece nas próximas buscas nem verificações",
+        "restore": "Restaurar",
+        "delete": "Remover",
+        "select": "Selecionar este jogo",
+        "deselect": "Desmarcar este jogo",
+        "attachedCount_one": "Inclui {{count}} conteúdo adicional",
+        "attachedCount_many": "Inclui {{count}} conteúdos adicionais",
+        "attachedCount_other": "Inclui {{count}} conteúdos adicionais"
+      },
+      "list": {
+        "columns": {
+          "game": "Jogo",
+          "source": "Fonte",
+          "hours": "Horas",
+          "achievements": "Conquistas"
+        },
+        "noHours": "—"
+      },
+      "filters": {
+        "all": "Todos",
+        "review": "Revisar",
+        "status": "Estado",
+        "anyStatus": "Qualquer estado",
+        "noStatus": "Sem estado",
+        "discarded": "Descartados",
+        "allSources": "Todas as fontes",
+        "selectAll_one": "Selecionar todos ({{count}})",
+        "selectAll_many": "Selecionar todos ({{count}})",
+        "selectAll_other": "Selecionar todos ({{count}})",
+        "unselectAll": "Desmarcar todos",
+        "searchPlaceholder": "Pesquisar um jogo",
+        "searchClear": "Limpar pesquisa",
+        "sort": "Ordem",
+        "sortBy": {
+          "arrival": "Ordem encontrada",
+          "hoursDesc": "Mais horas",
+          "hoursAsc": "Menos horas",
+          "title": "Nome (A–Z)"
+        },
+        "layout": {
+          "list": "Vista de lista",
+          "grid": "Vista de grade"
+        }
+      },
+      "bulk": {
+        "selectedCount_zero": "Nenhum selecionado",
+        "selectedCount_one": "{{count}} selecionado",
+        "selectedCount_many": "{{count}} selecionados",
+        "selectedCount_other": "{{count}} selecionados",
+        "selectAll": "Selecionar os visíveis",
+        "unselectAll": "Limpar seleção",
+        "clear": "Limpar seleção",
+        "status": "Estado",
+        "changeStatus": "Mudar o estado da seleção",
+        "noStatus": "Sem estado",
+        "discard": "Descartar",
+        "restore": "Restaurar"
+      },
+      "contextMenu": {
+        "subtitle": "Ações rápidas",
+        "status": "Mudar estado"
+      },
+      "provenance": {
+        "steam": "Da Steam",
+        "steamFamily": "Da Steam · compartilhado em família",
+        "steamWishlist": "Da lista de desejos da Steam",
+        "pc": "Encontrado neste computador",
+        "pcFrom": "Encontrado neste computador · {{source}}",
+        "emulator": "Jogado em {{emulator}}",
+        "hours_zero": "{{count}} h importadas",
+        "hours_one": "{{count}} h importada",
+        "hours_many": "{{count}} h importadas",
+        "hours_other": "{{count}} h importadas",
+        "epic": "Da biblioteca Epic",
+        "epicWishlist": "Da lista de desejos da Epic",
+        "xbox": "Do histórico do Xbox",
+        "xboxConsole": "Do histórico do Xbox · jogado no console",
+        "xboxWishlist": "Da lista de desejos do Xbox",
+        "gog": "Da biblioteca GOG",
+        "gogWishlist": "Da lista de desejos da GOG",
+        "retroachievements": "Dos jogos do RetroAchievements",
+        "retroachievementsConsole": "Dos jogos do RetroAchievements · {{console}}"
+      },
+      "modal": {
+        "title": "Revisar este jogo",
+        "changeGame": "Mudar o jogo",
+        "searchHint": "Pesquise no catálogo para associar a outro jogo.",
+        "noResults": "Nenhum jogo corresponde a essa pesquisa.",
+        "status": "Estado",
+        "sources": {
+          "wishlist": "Desejado",
+          "familyShared": "Compartilhado em família",
+          "playedOnConsole": "Jogado no console",
+          "useThisHint": "Usar esta fonte para o launcher e os caminhos. O id da outra loja fica guardado de qualquer forma.",
+          "separate": "Não é este jogo: separar",
+          "achievements": "{{unlocked}}/{{total}} conquistas"
+        },
+        "foundBy": "Fontes",
+        "setup": "Plataforma",
+        "fieldNotice": {
+          "notFound": "Não encontrado; pode ser adicionado depois",
+          "launcherOnly": "Encontrado pelo launcher, sem executável direto",
+          "unresolved": "Não foi possível resolver; verifique o caminho"
+        },
+        "duplicateTitle": "Já está na biblioteca",
+        "duplicateDiff": "Atualizar acrescenta: {{changes}}",
+        "duplicateDiffGeneric": "Atualizar completa os dados de início com esta busca; o histórico e o estado não mudam.",
+        "duplicateReplacesPaths": "Também substitui os caminhos de início pelos que esta busca encontrou.",
+        "duplicateAdds": {
+          "steamLink": "associação à Steam",
+          "familyShared": "compartilhado em família",
+          "playtimeSync": "sincronização de horas",
+          "launchPaths": "caminhos de início",
+          "emulatorSetup": "configuração do emulador",
+          "attachedContent_one": "{{count}} extra",
+          "attachedContent_many": "{{count}} extras",
+          "attachedContent_other": "{{count}} extras",
+          "xboxLink": "associação ao Xbox",
+          "gogLink": "associação à GOG"
+        },
+        "unknownEmulator": "Emulador desconhecido",
+        "discard": {
+          "title": "Sair sem guardar?",
+          "message": "O estado, os caminhos, o conteúdo extra e a fonte escolhidos para este jogo ainda não foram guardados. Sair agora descarta tudo isso.",
+          "confirm": "Descartar mudanças",
+          "cancel": "Continuar editando"
+        },
+        "duplicateWhatToDo": "O que fazer"
+      },
+      "alerts": {
+        "identifyTitle_one": "{{count}} jogo não pôde ser identificado",
+        "identifyTitle_many": "{{count}} de jogos não puderam ser identificados",
+        "identifyTitle_other": "{{count}} jogos não puderam ser identificados",
+        "identifyAction": "Identificar",
+        "lookupFailedTitle_one": "{{count}} jogo não pôde ser comparado com o catálogo",
+        "lookupFailedTitle_many": "{{count}} de jogos não puderam ser comparados com o catálogo",
+        "lookupFailedTitle_other": "{{count}} jogos não puderam ser comparados com o catálogo",
+        "lookupFailedHint": "Provavelmente uma falha de conexão: estão em espera, não perdidos.",
+        "lookupFailedAction": "Tentar de novo",
+        "updatesUndo": "Desfazer"
+      },
+      "identify": {
+        "title": "Jogos que não conseguimos identificar",
+        "description": "Para cada um: pesquise o jogo certo e escolha-o, adicione-o com o próprio nome ou descarte-o. O resto da importação segue de qualquer forma.",
+        "ready": {
+          "title_one": "Prontos ({{count}})",
+          "title_many": "Prontos ({{count}})",
+          "title_other": "Prontos ({{count}})",
+          "description": "Identificados: entram com o resto."
+        },
+        "toSort": {
+          "title_one": "Por resolver ({{count}})",
+          "title_many": "Por resolver ({{count}})",
+          "title_other": "Por resolver ({{count}})"
+        },
+        "searchedFor": "Pesquisamos “{{query}}” no catálogo sem encontrar nada. Tente um nome mais curto, ou tire a edição.",
+        "discardRest_one": "Descartar o resto ({{count}})",
+        "discardRest_many": "Descartar o resto ({{count}})",
+        "discardRest_other": "Descartar o resto ({{count}})",
+        "restoreAll_one": "Restaurar tudo ({{count}})",
+        "restoreAll_many": "Restaurar tudo ({{count}})",
+        "restoreAll_other": "Restaurar tudo ({{count}})",
+        "resolvedGoAlong": "O que for resolvido aqui entra com o resto.",
+        "tools": {
+          "title": "Apps e ferramentas",
+          "description": "Aplicativos conhecidos que a busca encontrou. Não são jogos.",
+          "discardAll_one": "Descartar tudo ({{count}})",
+          "discardAll_many": "Descartar tudo ({{count}})",
+          "discardAll_other": "Descartar tudo ({{count}})"
+        },
+        "searchHint": "Comece a escrever para pesquisar no catálogo.",
+        "noResults": "Nada corresponde a essa pesquisa.",
+        "noneOfThese": "Nenhum destes?",
+        "addAsNamed": "Adicionar como “{{name}}” mesmo assim",
+        "wasNamed": "era “{{name}}”",
+        "discard": "Descartar",
+        "leftOut": "Não será adicionado",
+        "undo": "Desfazer",
+        "remaining_one": "Falta {{count}}",
+        "remaining_many": "Faltam {{count}}",
+        "remaining_other": "Faltam {{count}}",
+        "allDone": "Tudo resolvido."
+      },
+      "scan": {
+        "stop": "Parar",
+        "again": "Procurar de novo",
+        "retry": "Tentar de novo",
+        "reconnectSource": "Reconectar {{source}}",
+        "failed": "Não foi possível procurar em {{source}}",
+        "stoppedTitle": "A busca foi parada.",
+        "stoppedHint": "O que está aqui é real, mas é só o que tinha sido encontrado até então; procure de novo para ver a lista completa.",
+        "wishlistUnavailable": "Não foi possível ler a lista de desejos da Epic, por isso ela não está incluída. Tudo o resto da Epic foi importado normalmente.",
+        "wishlistNeedsReconnect": "A sessão da Epic já não cobre a loja, por isso a lista de desejos ficou de fora. Reconecte a Epic para trazê-la. Tudo o resto da Epic foi importado normalmente.",
+        "xboxPlaytimeUnavailable": "Desta vez o Xbox compartilhou os jogos mas não as horas, por isso chegam sem tempo de jogo. Uma sincronização posterior completa as horas quando o Xbox responder.",
+        "xboxWishlistUnavailable": "Desta vez o Xbox compartilhou o histórico mas não a lista de desejos, por isso faltam os desejados. Procure de novo mais tarde para trazê-los.",
+        "gogPlaytimeUnavailable": "Desta vez a GOG compartilhou os jogos mas não as horas, por isso chegam sem tempo de jogo. Uma sincronização posterior completa as horas quando a GOG responder.",
+        "gogWishlistUnavailable": "Desta vez a GOG compartilhou os jogos mas não a lista de desejos, por isso faltam os desejados. Procure de novo mais tarde para trazê-los.",
+        "expired": "Sem verificar: {{source}} (a sessão expirou)"
+      },
+      "errors": {
+        "add": "Não foi possível iniciar a importação."
+      },
+      "sections": {
+        "newGames": "Jogos novos",
+        "inLibrary": "Na biblioteca",
+        "noNewGames": "Nenhum jogo novo: tudo o que esta busca encontrou já está na biblioteca."
+      }
+    },
+    "inactive": {
+      "message": "Esta fonte não está na importação. Selecione-a para configurá-la.",
+      "select": "Selecionar fonte"
+    },
+    "exit": {
+      "title": "Sair do assistente de importação?",
+      "message": "O assistente de importação vai fechar. As fontes selecionadas e a configuração ficam guardadas, para continuar de onde parou.",
+      "messageReview": "O assistente de importação vai fechar. As fontes e a configuração ficam guardadas, mas o progresso desta revisão será perdido.",
+      "confirm": "Sair",
+      "cancel": "Continuar editando"
+    }
+  },
+  "check": {
+    "title": "Procurar jogos novos",
+    "description": "Passa por todos os lugares onde os jogos estão e mostra só o que ainda não está na biblioteca.",
+    "entry": {
+      "check": "Procurar jogos novos",
+      "checking": "Procurando…",
+      "preparing": "Preparando…",
+      "checkedClear": "Em dia",
+      "checkedFound": "Jogos novos",
+      "menu": "Mais opções de importação",
+      "importGames": "Importar jogos",
+      "startupTitle": "Ao iniciar",
+      "startupOff": "Não procurar",
+      "startupNotify": "Procurar jogos novos",
+      "startupAuto": "Importar os novos"
+    },
+    "sources": {
+      "waiting": "Em espera",
+      "notChecked": "Sem verificar",
+      "checking": "Procurando…",
+      "nothingNew": "Nada novo",
+      "found_one": "{{count}} novo",
+      "found_many": "{{count}} novos",
+      "found_other": "{{count}} novos",
+      "failed": "Falha ao verificar",
+      "disconnected": "Sem conexão",
+      "reconnect": "Reconectar"
+    },
+    "preparing": {
+      "title": "Preparando a verificação",
+      "hint": "Começa daqui a pouco, assim que o LastSave terminar de abrir.",
+      "now": "Procurar agora"
+    },
+    "checking": {
+      "title": "Procurando jogos novos",
+      "hint": "Isto percorre as pastas, por isso pode levar um minuto. O LastSave continua disponível.",
+      "stop": "Parar"
+    },
+    "stopped": {
+      "title": "Verificação interrompida",
+      "message": "Ainda não tinha aparecido nada; pode haver jogos novos no que não foi verificado."
+    },
+    "caughtUp": {
+      "title": "Tudo em dia",
+      "message": "Nada novo desde a última importação.",
+      "checkedSources": "Verificado: {{sources}}",
+      "close": "Concluído",
+      "checkAgain": "Procurar de novo"
+    },
+    "results": {
+      "newCount_zero": "Nenhum jogo novo",
+      "newCount_one": "{{count}} jogo novo",
+      "newCount_many": "{{count}} de jogos novos",
+      "newCount_other": "{{count}} jogos novos",
+      "add_one": "Adicionar {{count}} jogo",
+      "add_many": "Adicionar {{count}} jogos",
+      "add_other": "Adicionar {{count}} jogos",
+      "applyUpdates_one": "Atualizar {{count}} jogo",
+      "applyUpdates_many": "Atualizar {{count}} jogos",
+      "applyUpdates_other": "Atualizar {{count}} jogos",
+      "addAndUpdate_one": "Adicionar {{count}} e atualizar {{updates}}",
+      "addAndUpdate_many": "Adicionar {{count}} e atualizar {{updates}}",
+      "addAndUpdate_other": "Adicionar {{count}} e atualizar {{updates}}"
+    },
+    "updates": {
+      "hint": "Jogos que já estão na biblioteca. Escolha o que acontece a cada um: nada muda as horas nem move um jogo sem ser escolhido.",
+      "facts": {
+        "ownership": "Já obtido; estava na lista de desejos",
+        "played": "Jogado no Xbox; estava na lista de desejos",
+        "launchPath": "Encontrado onde está instalado",
+        "movedPath": "Encontrado num lugar novo",
+        "romPath": "ROM encontrada",
+        "extraContent": "Conteúdo extra encontrado",
+        "syncHours": "As horas vão sincronizar com o Xbox",
+        "addHours": "Também jogado noutra loja; somar essas horas a este jogo, uma vez"
+      },
+      "open": "Ver o que foi encontrado",
+      "nothingNew": "Nada novo",
+      "columns": {
+        "inLibrary": "Na biblioteca",
+        "found": "Encontrado",
+        "action": "O que fazer",
+        "hours": "Horas"
+      },
+      "homes": {
+        "steam": "Steam",
+        "epic": "Epic Games",
+        "xbox": "Xbox",
+        "gog": "GOG",
+        "microsoftStore": "Microsoft Store",
+        "pc": "Este PC",
+        "emulator": "Emulador",
+        "manual": "Adicionado à mão"
+      },
+      "home": {
+        "owned": "{{home}}",
+        "wishlist": "Desejados · {{home}}",
+        "manualWishlist": "Desejado, adicionado à mão"
+      },
+      "noHours": "sem horas",
+      "options": {
+        "leave": "Não mudar",
+        "apply": {
+          "ownership": "Marcar como obtido em {{store}}",
+          "played": "Marcar como jogado em {{store}}",
+          "syncHours": "Sincronizar horas com {{store}}",
+          "launchPath": "Adicionar a instalação encontrada",
+          "movedPath": "Usar o novo local de instalação",
+          "romPath": "Adicionar a ROM encontrada",
+          "extraContent_one": "Adicionar o {{count}} extra encontrado",
+          "extraContent_many": "Adicionar os {{count}} extras encontrados",
+          "extraContent_other": "Adicionar os {{count}} extras encontrados"
+        },
+        "applyMore_one": "{{first}} e mais {{count}}",
+        "applyMore_many": "{{first}} e mais {{count}}",
+        "applyMore_other": "{{first}} e mais {{count}}",
+        "addHoursKeep": "Manter em {{home}}, somar as horas de {{sources}}",
+        "addHours": "Somar as horas de {{sources}}",
+        "addHoursAsPlaythrough": "Manter as horas de {{store}} como campanha à parte",
+        "move": "Mover para {{store}}",
+        "moveKeepHours": "Mover para {{store}}, somar as horas de {{home}}",
+        "moveKeepHoursLocal": "Mover para {{store}}, manter as horas",
+        "applyAdd": "{{first}}, somar as horas de {{sources}}",
+        "moveKeepHoursLocalPlus": "Mover para {{store}}, manter as horas e somar as de {{sources}}",
+        "eachStoreAsPlaythrough": "Manter cada loja como campanha à parte",
+        "moveKeepHoursAsPlaythrough": "Mover para {{store}}, com {{home}} como campanha à parte"
+      },
+      "explain": {
+        "leave": "Nada muda neste jogo.",
+        "apply": "Acrescenta o que esta busca encontrou. O histórico e o estado ficam como estão.",
+        "applyKeep": "Fica em {{home}}. Ganha a associação a {{store}} e o que esta busca encontrou.",
+        "addHours": "Soma {{hours}} a este jogo, uma vez. Não continuam sincronizando.",
+        "addHoursAsPlaythrough": "Soma {{hours}} a este jogo, uma só vez, e guarda-as numa campanha chamada “{{name}}”. Depois disso, não sincronizam.",
+        "move": "O jogo passa a viver em {{store}}: abre e sincroniza as horas a partir daí.",
+        "applyTarget": "Passa a ser um jogo de {{store}} e sai dos desejados. As horas vêm de {{store}}.",
+        "eachStoreAsPlaythrough": "Soma {{hours}} a este jogo, uma só vez, numa campanha por loja; a loja onde o jogo está segue como a primeira, a atual, e sincroniza como sempre.",
+        "moveKeepHoursAsPlaythrough": "O jogo passa para {{store}}: inicia e sincroniza a partir daí. As horas que tinha em {{home}} viram uma campanha à parte."
+      },
+      "leaveAll": "Deixar tudo como está",
+      "useSuggested": "Usar sugestões",
+      "result": {
+        "withHours": "{{place}} · {{hours}}",
+        "noHours": "{{place}} · sem horas"
+      }
+    },
+    "missing": {
+      "title_one": "{{count}} jogo já não está neste computador",
+      "title_many": "{{count}} de jogos já não estão neste computador",
+      "title_other": "{{count}} jogos já não estão neste computador",
+      "hint": "Os jogos não estão onde o LastSave os viu por último. Indique onde estão agora ou marque-os como desinstalados; o histórico fica.",
+      "notFoundAt": "Não encontrado: {{path}}",
+      "notFound": "Jogo não encontrado",
+      "findAgain": "Localizar de novo",
+      "markUninstalled": "Marcar como desinstalado",
+      "markAll": "Marcar todos como desinstalados"
+    },
+    "toast": {
+      "found_one": "{{count}} jogo novo encontrado",
+      "found_many": "{{count}} de jogos novos encontrados",
+      "found_other": "{{count}} jogos novos encontrados",
+      "imported_zero": "Nenhum jogo adicionado",
+      "imported_one": "{{count}} jogo adicionado",
+      "imported_many": "{{count}} de jogos adicionados",
+      "imported_other": "{{count}} jogos adicionados",
+      "pending_one": "{{count}} precisa de uma olhada",
+      "pending_many": "{{count}} precisam de uma olhada",
+      "pending_other": "{{count}} precisam de uma olhada",
+      "review": "Revisar",
+      "caughtUp": "Nenhum jogo novo encontrado.",
+      "sourceBreakdown": "{{source}}: {{count}}",
+      "open": "Abrir",
+      "issues": {
+        "titleOne": "Verificação incompleta: {{source}}",
+        "titleMany_one": "Verificação incompleta: {{count}} fonte",
+        "titleMany_many": "Verificação incompleta: {{count}} fontes",
+        "titleMany_other": "Verificação incompleta: {{count}} fontes",
+        "descriptionMany": "Abra a verificação para ver o que faltou e reconecte ou tente de novo.",
+        "expired": "A sessão expirou, por isso não apareceu nada novo daí. Reconecte para verificar.",
+        "failed": "Desta vez não foi possível ler a fonte. Abra a verificação para tentar de novo.",
+        "wishlist": "Não foi possível ler a lista de desejos daí. Abra a verificação para tentar de novo.",
+        "wishlistReconnect": "A sessão já não abrange a loja, por isso a lista de desejos ficou de fora. Reconecte para trazê-la.",
+        "playtime": "Não foi possível ler as horas daí. Abra a verificação para tentar de novo."
+      }
+    },
+    "errors": {
+      "add": "Não foi possível iniciar a importação."
+    }
+  },
+  "lookupFolders": {
+    "title": "Pastas de pesquisa do Windows",
+    "description": "O LastSave já verifica a Área de Trabalho, o menu Iniciar e as pastas dos launchers. Adicione pastas para atalhos e executáveis em outros lugares.",
+    "close": "Fechar as pastas de pesquisa",
+    "selectFolder": "Escolha uma pasta para incluir na pesquisa do Windows",
+    "alwaysSearched": "Sempre verificadas",
+    "alwaysSearchedHint": "Entram sempre numa busca. Não há nada para configurar: é o que o LastSave cobre por padrão.",
+    "defaultCount_zero": "{{count}} locais",
+    "defaultCount_one": "{{count}} local",
+    "defaultCount_many": "{{count}} de locais",
+    "defaultCount_other": "{{count}} locais",
+    "extraTitle": "Pastas de pesquisa extra",
+    "dropHint": "Arraste pastas para cá, ou clique para procurar",
+    "dropActive": "Solte para adicionar",
+    "remove": "Remover",
+    "empty": "Nenhuma pasta de pesquisa extra.",
+    "addFolder": "Adicionar pasta",
+    "restoreDefaults": "Restaurar padrão",
+    "saving": "Guardando…",
+    "save": "Guardar pastas"
+  },
+  "retroachievements": {
+    "connect": {
+      "action": "Conectar",
+      "reconnect": "Reconectar",
+      "checking": "Verificando a conta…",
+      "expired": "O RetroAchievements já não aceita a chave guardada. Conecte de novo."
+    },
+    "disconnect": {
+      "title": "Desconectar o RetroAchievements?",
+      "message": "Os jogos e as conquistas que já vieram ficam. O LastSave deixa de ler novos e apaga a chave guardada.",
+      "confirm": "Desconectar",
+      "cancel": "Manter conectado"
+    }
+  }
+}

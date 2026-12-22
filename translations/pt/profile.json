@@ -1,0 +1,212 @@
+{
+  "genrePicker": {
+    "title": "Gêneros favoritos",
+    "subtitle": "Escolha os favoritos: gêneros, temas, modos e perspectivas.",
+    "searchPlaceholder": "Pesquisar gêneros, temas, modos…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar os gêneros. Tente de novo.",
+    "noResults": "Nenhum gênero ou tema encontrado.",
+    "confirm": "Concluído ({{count}})",
+    "selected": "Escolhidos",
+    "selectedCount": "{{count}} escolhidos",
+    "clear": "Limpar",
+    "noneSelected": "Ainda não há gêneros escolhidos.",
+    "remove": "Remover {{name}}"
+  },
+  "steam": {
+    "connect": "Conectar com Steam",
+    "connected": "Conectado",
+    "connecting": "Conectando…",
+    "disconnect": "Desconectar Steam",
+    "identity": "Identidade Steam",
+    "expired": "Expirada",
+    "steamName": "Nome na Steam",
+    "accountFallback": "Conta Steam"
+  },
+  "epic": {
+    "connect": "Conectar com Epic",
+    "connected": "Conectado",
+    "connecting": "Conectando…",
+    "reconnect": "Reconectar",
+    "disconnect": "Desconectar Epic",
+    "accountFallback": "Conta Epic",
+    "disconnectConfirm": {
+      "title": "Desconectar Epic?",
+      "message": "Os jogos importados da Epic ficam na biblioteca com as horas e o histórico. Só a sincronização com a Epic para. É possível reconectar a mesma conta a qualquer momento.",
+      "confirm": "Desconectar",
+      "cancel": "Manter a conexão"
+    }
+  },
+  "xbox": {
+    "connect": "Conectar com Xbox",
+    "connected": "Conectado",
+    "connecting": "Conectando…",
+    "reconnect": "Reconectar",
+    "disconnect": "Desconectar Xbox",
+    "accountFallback": "Conta Xbox",
+    "unavailable": "O início de sessão do Xbox não está disponível nesta versão do LastSave.",
+    "connectFailure": {
+      "noXboxProfile": "Esta conta Microsoft ainda não tem perfil Xbox. Abra o app Xbox uma vez para criar um e depois conecte de novo.",
+      "childAccount": "O Xbox precisa que esta conta Microsoft esteja num grupo familiar da Microsoft, ou que tenha a idade verificada, antes de iniciar sessão aqui.",
+      "countryUnavailable": "O Xbox não está disponível no país ou região desta conta Microsoft.",
+      "generic": "Não foi possível conectar a conta Xbox agora."
+    }
+  },
+  "gog": {
+    "connect": "Conectar com GOG",
+    "connected": "Conectado",
+    "connecting": "Conectando…",
+    "reconnect": "Reconectar",
+    "disconnect": "Desconectar GOG",
+    "accountFallback": "Conta GOG",
+    "connectFailed": "Não foi possível conectar a conta GOG agora."
+  },
+  "viewSwitch": {
+    "toLocal": "Mudar para a vista do perfil local",
+    "toSteam": "Mudar para a vista do perfil Steam",
+    "steamProfile": "Perfil Steam",
+    "localProfile": "Perfil local",
+    "steamHint": "Usa o cartão da identidade Steam conectada.",
+    "localHint": "Usa o cartão do perfil local do LastSave."
+  },
+  "card": {
+    "steamProfile": "Perfil Steam",
+    "localProfile": "Perfil local",
+    "steamBackgroundAlt": "Fundo do perfil Steam"
+  },
+  "edit": {
+    "title": "Editar perfil",
+    "subtitle": "Como aparece no LastSave, e as contas vinculadas.",
+    "nav": {
+      "identity": "Perfil",
+      "pcBuild": "O meu PC",
+      "favorites": "Favoritos",
+      "accounts": "Contas conectadas"
+    },
+    "sections": {
+      "identity": {
+        "title": "Perfil",
+        "hint": "A foto e o nome, em todo o LastSave."
+      },
+      "pcBuild": {
+        "title": "O meu PC",
+        "hint": "Aparece no perfil. Identificar preenche com os dados deste PC."
+      },
+      "favorites": {
+        "title": "Favoritos",
+        "hint": "Os gêneros e jogos que melhor definem o gosto pessoal."
+      },
+      "accounts": {
+        "title": "Contas conectadas",
+        "hint": "Vincule as lojas onde joga para importar os jogos e manter as horas em dia. As mudanças valem de imediato."
+      }
+    },
+    "identity": {
+      "steamHint": "Vinculado à Steam, por isso a foto e o nome vieram de lá. Podem ser mudados a qualquer momento."
+    },
+    "nicknamePlaceholder": "Nome",
+    "detect": "Identificar",
+    "favorites": {
+      "genresTitle": "Gêneros favoritos",
+      "genresEmpty": "Ainda não há gêneros escolhidos.",
+      "gamesTitle": "Jogos favoritos",
+      "gamesCount": "{{count}}/{{max}}",
+      "gamesEmpty": "Ainda não há jogos favoritos.",
+      "choose": "Escolher",
+      "edit": "Editar"
+    },
+    "accounts": {
+      "groups": {
+        "libraries": "Bibliotecas de jogos",
+        "handles": "Outras contas",
+        "achievements": "Conquistas"
+      },
+      "status": {
+        "connected": "Conectado",
+        "expired": "É preciso reconectar"
+      },
+      "connect": "Conectar",
+      "reconnect": "Reconectar",
+      "connecting": "Conectando…",
+      "disconnect": "Desconectar {{name}}",
+      "steam": "Jogos, lista de desejos e horas. Vincular também preenche a foto e o nome.",
+      "epic": "Os jogos da Epic, a lista de desejos e as horas.",
+      "xbox": "Os jogos jogados no Xbox, no PC e no console, com as horas.",
+      "gog": "Os jogos comprados na GOG, com as horas que o GOG Galaxy guardou.",
+      "disclaimer": "O LastSave não é afiliado à Valve, à Epic Games nem à Microsoft. Os inícios de sessão ficam neste PC.",
+      "handlesHint": "Os nomes para os amigos encontrarem o perfil. Escritos à mão e mostrados no cartão.",
+      "handlePlaceholders": {
+        "discord": "Nome no Discord",
+        "psn": "ID online",
+        "nintendo": "Código de amigo, SW-1234-5678-9012",
+        "battlenet": "BattleTag, Nome#1234",
+        "riot": "Riot ID, Nome#TAG"
+      },
+      "retroAchievements": "As conquistas dos jogos emulados."
+    },
+    "nickname": "Nome de jogador",
+    "scanning": "Identificando…",
+    "cpu": "CPU",
+    "gpu": "GPU",
+    "cpuPlaceholder": "ex.: AMD Ryzen 5 5600X",
+    "gpuPlaceholder": "ex.: NVIDIA GeForce RTX 3070",
+    "ram": "RAM (GB)",
+    "ramPlaceholder": "ex.: 16",
+    "os": "Sistema",
+    "osPlaceholder": "ex.: Windows 11 Pro",
+    "saving": "Guardando…",
+    "saveChanges": "Guardar alterações",
+    "hardwareError": "Não foi possível identificar o hardware do PC agora.",
+    "connectError": "Não foi possível conectar a conta Steam agora.",
+    "disconnectError": "Não foi possível desconectar a conta Steam agora.",
+    "nicknameRequired": "O nome de jogador é obrigatório.",
+    "saveFailed": "Não foi possível guardar o perfil.",
+    "genericError": "Ocorreu um erro.",
+    "disconnectConfirmTitle": "Desconectar Steam?",
+    "disconnectConfirmMessage": "Isto remove a conexão com a Steam, apaga a sessão Steam guardada e remove as imagens do perfil Steam que o app guardou em cache.",
+    "disconnectConfirm": "Desconectar",
+    "disconnectCancel": "Manter a conexão",
+    "epicDisconnectConfirmTitle": "Desconectar Epic?",
+    "epicDisconnectConfirmMessage": "Os jogos importados da Epic ficam na biblioteca com as horas e o histórico. Só a sincronização com a Epic para. É possível reconectar a mesma conta a qualquer momento.",
+    "xboxDisconnectConfirmTitle": "Desconectar Xbox?",
+    "xboxDisconnectConfirmMessage": "Os jogos importados do Xbox ficam na biblioteca com as horas e o histórico. Só a sincronização com o Xbox para. É possível reconectar a mesma conta a qualquer momento.",
+    "gogDisconnectConfirmTitle": "Desconectar GOG?",
+    "gogDisconnectConfirmMessage": "Os jogos importados da GOG ficam na biblioteca com as horas e o histórico. Só a sincronização com a GOG para. É possível reconectar a mesma conta a qualquer momento.",
+    "raDisconnectConfirmTitle": "Desconectar o RetroAchievements?",
+    "raDisconnectConfirmMessage": "As conquistas que já vieram ficam nos jogos. O LastSave deixa de ler novas e apaga a chave guardada."
+  },
+  "gamePicker": {
+    "title": "Escolher jogos favoritos",
+    "selected": "{{count}}/{{max}} escolhidos",
+    "searchPlaceholder": "Pesquisar jogos…",
+    "searching": "Pesquisando…",
+    "fetchingLatest": "Atualizando os dados…",
+    "noResults": "Nenhum jogo encontrado",
+    "releaseDateUnknown": "Data de lançamento desconhecida",
+    "noMetadata": "Sem dados",
+    "selectedTitle": "Escolhidos",
+    "clear": "Limpar",
+    "remove": "Remover {{title}}",
+    "noneSelected": "Ainda não há jogos escolhidos.",
+    "confirm": "Confirmar ({{count}})"
+  },
+  "page": {
+    "loading": "Carregando perfil…",
+    "noProfile": "Nenhum perfil encontrado. Conclua primeiro as boas-vindas.",
+    "editProfile": "Editar perfil",
+    "profileView": "Vista do perfil",
+    "localProfile": "Perfil local",
+    "pcBuild": "O meu PC",
+    "ramValue": "{{gb}} GB",
+    "favoriteGenres": "Gêneros favoritos",
+    "favoriteGames": "Jogos favoritos",
+    "minimal": "O perfil ainda está quase vazio. Clique em “Editar perfil” para adicionar mais detalhes.",
+    "shareProfile": "Compartilhar perfil"
+  },
+  "accounts": {
+    "title": "Contas",
+    "status": {
+      "expired": "Reconexão necessária"
+    }
+  }
+}

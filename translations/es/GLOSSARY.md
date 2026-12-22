@@ -100,7 +100,7 @@ también escribe (backup, changelog, gamepad).
 | Import · Import games | Importar · Importar juegos | traducido | |
 | Source | Fuente | traducido | «Recomendadas», «Más fuentes» |
 | This PC | Este equipo | traducido | El nombre de Windows |
-| Set up | Configurar | traducido | El paso del asistente; el botón «Set them up» es «Configurarlas» |
+| Set up | Configurar | traducido | El paso del asistente; el botón «Set them up» es «Configurar» (botones en infinitivo, LAS-33) |
 | Scan · Check for new games | Buscar · Revisar juegos nuevos | traducido | *Check* es revisar (decidido 2026-10-13): el botón dice «Revisar juegos nuevos», luego «Revisando…», «Al día» o «Juegos nuevos». *Scan* sigue siendo buscar, salvo el hardware: «Escanear mi PC» (decidido 2026-10-14; el «Detect» de Editar perfil sigue como «Detectar») |
 | Wishlist (la de una tienda) | Lista de deseados | traducido | En listas cortas, «Deseados»; el estado sigue siendo «Deseado» |
 | Family shared | Compartido en familia | traducido | En el resumen corto, «Familia» |
@@ -187,6 +187,7 @@ también escribe (backup, changelog, gamepad).
 | Achievement (Steam, Epic, Xbox, RetroAchievements) | Logro | | Siempre el de la plataforma, nunca el log del jugador. «Trofeos» es de PlayStation. Masculino: «el logro», «21 de 100 logros» |
 | Badge (LastSave's own) | Insignia | | Reservado para las insignias propias de LastSave (todavía no existen) |
 | Status update | Cambio de estado | | |
+| Playthrough · No playthrough · New playthrough | Partida · Sin partida · Nueva partida | Run · Pasada | Una rejugada de un juego (v108). «Partida» también es la del Modo Juego («Partida en curso») y una partida guardada: revisar si choca cuando llegue la copia de partidas |
 | Screenshot · Clip · Recording | Captura · Clip · Grabación | | |
 | Memories | Recuerdos | | |
 | Reactions | Basura · Malo · OK · Genial · Maravilla | | La impresión de una sesión. *Masterpiece* es «Maravilla» (2026-10-16): «Obra maestra» se partía en dos líneas |

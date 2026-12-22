@@ -11,5 +11,18 @@
   },
   "notes": {
     "action": "Informacje o wydaniu"
+  },
+  "available": {
+    "action": "Pobierz"
+  },
+  "downloading": {
+    "progress": "{{percent}} %",
+    "progressWithTime": "{{percent}} % · {{remaining}}",
+    "minutesLeft_one": "pozostało około {{count}} minuty",
+    "minutesLeft_few": "pozostało około {{count}} minut",
+    "minutesLeft_many": "pozostało około {{count}} minut",
+    "minutesLeft_other": "pozostało około {{count}} minuty",
+    "lessThanAMinute": "pozostało poniżej minuty",
+    "cancel": "Anuluj"
   }
 }

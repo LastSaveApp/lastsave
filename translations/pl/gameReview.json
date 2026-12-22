@@ -25,8 +25,6 @@
       "content": "Dodatek lub rozszerzenie"
     },
     "rating": "Ocena",
-    "ratingSlider": "Ocena, od 1 do 10",
-    "ratingHint": "Wybierz liczbę całkowitą, a potem ustaw części dziesiętne przyciskami − i + lub przeciągnij.",
     "ratingDown": "Obniż o 0.1",
     "ratingUp": "Podnieś o 0.1",
     "body": "Recenzja",
@@ -36,19 +34,29 @@
     "save": "Zapisz recenzję",
     "delete": "Usuń recenzję",
     "toasts": {
-      "saved": "Recenzja została zapisana."
+      "saved": "Recenzja została zapisana.",
+      "deleted": "Recenzja została usunięta."
     },
     "errors": {
       "save": "Nie udało się zapisać recenzji.",
       "delete": "Nie udało się usunąć recenzji."
     },
     "confirmDelete": {
-      "title": "Usunąć recenzję?"
+      "title": "Usunąć recenzję?",
+      "message": "Ocena i recenzja będą usunięte. Wpisy zostaną na miejscu.",
+      "confirm": "Usuń recenzję"
+    },
+    "confirmDiscard": {
+      "title": "Odrzucić zmiany?",
+      "message": "Zmiany, których dokonałeś nie zostaną zapisane.",
+      "confirm": "Odrzuć"
     }
   },
   "offer": {
     "title": "Zrecenzuj {{title}}",
-    "message": "Oznaczyłeś grę jako ukończoną. Oceń ją, póki masz ją świeżo w pamięci, lub zrób to później.",
+    "messages": {
+      "completed": "Oznaczyłeś grę jako ukończoną. Oceń ją, póki masz ją świeżo w pamięci, lub zrób to później."
+    },
     "confirm": "Napisz recenzję",
     "cancel": "Nie teraz"
   },

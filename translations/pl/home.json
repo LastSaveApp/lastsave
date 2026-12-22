@@ -18,7 +18,7 @@
     "latestLog": {
       "session": "Ostatnia sesja",
       "journal": "Ostatnio wpis w dzienniku",
-      "achievement": "Ostatnie osiągnięcie",
+      "achievement": "Ostatnie wydarzenie",
       "status": "Aktualny status",
       "added": "Dodano do biblioteki"
     },
@@ -35,16 +35,18 @@
     "added": "Dodane",
     "addedWhen": "Dodane {{when}}",
     "emptyState": {
-      "title": "Nie ma nic do pokazania"
+      "title": "Nie ma nic do pokazania",
+      "description": "Tutaj znajdziesz gry, w które grasz lub które dodasz do LastSave."
     }
   },
   "activity": {
     "title": "Ostatnia aktywność",
     "types": {
       "session": "Sesja",
-      "achievement": "Osiągnięcie",
+      "achievement": "Wydarzenie",
       "journal": "Dziennik",
       "status": "Status",
+      "added": "Dodano",
       "review": "Recenzja"
     },
     "sessionType": {
@@ -53,9 +55,11 @@
     },
     "sessionSummary": "{{duration}} · {{type}}",
     "statusSet": "Teraz {{status}}",
+    "statusCleared": "Status wyczyszczony",
     "addedToLibrary": "Dodano do biblioteki",
     "emptyState": {
-      "description": "Sesje, dziennik, osiągnięcia, najnowsze"
+      "title": "Nic jeszcze nie zapisano",
+      "description": "Sesje, dziennik, wydarzenia i zmiany statusu są tutaj, od najnowszych"
     },
     "media": {
       "image": "Zawiera zdjęcie",
@@ -91,10 +95,12 @@
   },
   "stats": {
     "playing": "W trakcie",
+    "backlog": "Zaległości",
     "completed": "Ukończone",
     "lastPlayed": "Ostatnio grałeś {{when}}"
   },
   "actions": {
+    "play": "Uruchom",
     "openLibrary": "Biblioteka",
     "openExplore": "Odkrywaj",
     "details": "Szczegóły"
@@ -102,9 +108,23 @@
   "explore": {
     "tabs": {
       "latest": "Najnowsze",
+      "goty": "Gra Roku",
       "upcoming": "Nadchodzące"
     },
-    "offlineTitle": "Odkrywaj bez połączenia"
+    "latestOffline": "Nowe wydania pojawią się, gdy katalog będzie dostępny.",
+    "upcomingOffline": "Nadchodzące wydania pojawią się, gdy katalog będzie dostępny.",
+    "offlineTitle": "Odkrywaj bez połączenia",
+    "autoRotate": "Przełącza pomiędzy najnowszymi i nadchodzącymi grami. ",
+    "autoRotateWithGoty": "Przełącza między najnowszymi, nominacjami do Gry Roku i nadchodzącymi grami; wybierz aby zatrzymać",
+    "goty": {
+      "winner": "Zwycięzca",
+      "winnerTitle": "Gra Roku {{year}}",
+      "tooltip": "The Game Awards {{year}} · nominacje do Gry Roku · ceremonia dnia {{date}}"
+    }
+  },
+  "rail": {
+    "scrollLeft": "Przewija {{title}} w lewo",
+    "scrollRight": "Przewija {{title}} w prawo"
   },
   "week": {
     "title": "Twój tydzień",
@@ -113,8 +133,8 @@
     "today": "Dzisiaj",
     "noPlay": "Nie grałeś",
     "sessions": "Sesje",
-    "games": "Gier",
-    "logs": "Wpisów"
+    "games": "Gry",
+    "logs": "Wpisy"
   },
   "library": {
     "games_one": "gra",

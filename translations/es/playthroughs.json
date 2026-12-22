@@ -1,0 +1,90 @@
+{
+  "label": "Partida",
+  "current": "Actual",
+  "defaultName": "Partida {{number}}",
+  "all": {
+    "title": "Todas las partidas",
+    "detail": "Todo junto · {{hours}}"
+  },
+  "filter": {
+    "title": "Partidas"
+  },
+  "first": {
+    "defaultName": "Primera partida"
+  },
+  "row": {
+    "range": "{{start}} – {{end}}",
+    "rangeOpen": "{{start}} – hoy",
+    "until": "Hasta {{end}}",
+    "detail": "{{dates}} · {{hours}}"
+  },
+  "position": "{{number}} de {{count}}",
+  "actions": {
+    "new": "Nueva partida…",
+    "newShort": "Nueva partida",
+    "manage": "Renombrar o borrar…",
+    "choose": "Elige una partida"
+  },
+  "tag": {
+    "tooltip": "Partida: {{name}}"
+  },
+  "completedTimes": "Completado ×{{count}}",
+  "dialog": {
+    "title": "Nueva partida",
+    "name": "Nombre",
+    "counter": "{{count}} / {{max}}",
+    "ideas": "Sugerencias",
+    "idea": {
+      "hardMode": "Modo difícil",
+      "newGamePlus": "New Game+",
+      "hundredPercent": "100%",
+      "speedrun": "Speedrun",
+      "anotherEnding": "Otro final"
+    },
+    "create": "Crear partida",
+    "errors": {
+      "create": "No se pudo crear la partida."
+    },
+    "firstStays": "Lo que ya registraste se queda en «{{name}}»."
+  },
+  "editor": {
+    "title": "Partidas",
+    "empty": "Todavía no hay partidas.",
+    "name": "Nombre",
+    "hours": "Horas",
+    "outsideHours": "Horas fuera de LastSave",
+    "outside": "Jugada fuera de LastSave",
+    "played": "Jugada",
+    "playedFrom": "Desde",
+    "playedUntil": "Hasta",
+    "runHint": "Horas y días que jugaste en consola o hace años; las horas se suman al total del juego. Si la borras, sus entradas y sus horas vuelven a «{{first}}».",
+    "makeCurrent": "Hacerla la actual",
+    "isCurrent": "Partida actual",
+    "save": "Guardar",
+    "delete": "Borrar partida",
+    "deleteConfirm": {
+      "title": "¿Borrar «{{name}}»?",
+      "message_zero": "Todavía no tiene entradas. Las horas y el estado no cambian.",
+      "message_one": "Su {{count}} entrada vuelve a «{{first}}». Las horas y el estado no cambian.",
+      "message_many": "Sus {{count}} entradas vuelven a «{{first}}». Las horas y el estado no cambian.",
+      "message_other": "Sus {{count}} entradas vuelven a «{{first}}». Las horas y el estado no cambian.",
+      "confirm": "Borrar partida"
+    },
+    "errors": {
+      "save": "No se pudo guardar la partida.",
+      "delete": "No se pudo borrar la partida.",
+      "rename": "No se pudo guardar el nombre."
+    },
+    "first": {
+      "hint": "Todo lo que registraste y no está en otra partida. Sus horas son las del juego: la tienda, las que pusiste y tus sesiones."
+    }
+  },
+  "panel": {
+    "title": "Partidas",
+    "more_one": "+{{count}} más",
+    "more_many": "+{{count}} más",
+    "more_other": "+{{count}} más",
+    "currentTitle": "{{name}} · partida actual"
+  },
+  "importName": "Partida de {{store}}"
+}

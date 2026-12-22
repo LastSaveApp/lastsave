@@ -5,7 +5,7 @@
     "version": "wersja {{version}}"
   },
   "dialog": {
-    "title": "Opisz, co się stało.",
+    "title": "Opisz, co się stało",
     "subtitle": "Błędy, opinie, pomysły, wszystko trafia do  jednej osoby.",
     "crashTitle": "Zgłoś awarię",
     "crashSubtitle": "Informacje o błędzie są dołączone do zgłoszenia. Zapamiętane przez ciebie okoliczności zdarzenia będą pomocne."
@@ -35,7 +35,8 @@
     "contactPlaceholder": "Nazwa użytkownika na Discordzie lub email, jeżeli oczekujesz odpowiedzi",
     "contactHint": "Wpisz jeśli chcesz odpowiedzi. Pomysły zgłaszaj na Discordzie w #ideas by inni mogli głosować.",
     "errorTitle": "Awaria: {{error}}",
-    "uncleanExitTitle": "LastSave został zamknięty nieoczekiwanie"
+    "uncleanExitTitle": "LastSave został zamknięty nieoczekiwanie",
+    "windowReloadedTitle": "Okno przestało działać i zostało odświeżone."
   },
   "images": {
     "label": "Zrzuty ekranu",
@@ -76,6 +77,7 @@
   "sent": {
     "title": "Zgłoszenie zostało wysłane. Dziękuję!",
     "idLabel": "Numer ID zgłoszenia",
+    "followUp": "Zgłoszenia są prywatne. Jeśli oczekujesz odzewu, dołącz do Discorda i podaj ten identyfikator.",
     "noReply": "Nie podano danych kontaktowych, więc nie możemy odpowiedzieć bezpośrednio."
   },
   "errors": {
@@ -87,20 +89,29 @@
     "unavailable": "Usługa zgłoszeń jest obecnie nieaktywna. Spróbuj ponownie później."
   },
   "crash": {
+    "title": "Ups! Coś się stało.",
     "description": "Wystąpił błąd. Twoja biblioteka i wpisy są bezpieczne.",
     "details": "Szczegóły techniczne",
     "actions": {
       "report": "Wyślij zgłoszenie",
       "reload": "Przeładuj",
-      "restart": "Urochom ponownie LastSave"
-    }
+      "restart": "Urochom ponownie LastSave",
+      "reset": "Zresetuj interfejs i uruchom ponownie"
+    },
+    "keepsHappening": "Jeżeli sytuacja będzie się powtarzać, zresetuj interfejs lub skontaktuj się z nami na Discordzie.",
+    "resetTooltip": "Przywraca domyślny układ interfejsu, usuwając zapamiętane ustawienia (panel boczny, filtry, pamięć podręczną zdjęć) a następnie uruchamia program ponownie. Twoja biblioteka, wpisy i materiały pozostają bez zmian."
   },
   "notifications": {
+    "backgroundError": {
+      "title": "Wystąpił nieoczekiwany błąd podczas działania programu."
+    },
     "uncleanShutdown": {
       "title": "Ostatnim razem LastSave nieoczekiwanie się zamknął.",
+      "description": "Jeśli program uległ awarii, raport zawierający loga pomoże nam ustalić jej przyczynę.",
       "action": "Wyślij zgłoszenie"
     },
     "windowReloaded": {
+      "title": "Okno LastSave przestało działać i zostało ponownie uruchomione.",
       "action": "Wyślij zgłoszenie"
     }
   }

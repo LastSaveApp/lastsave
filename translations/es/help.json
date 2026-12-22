@@ -1,7 +1,8 @@
 {
   "button": {
     "open": "Ayuda",
-    "guideProgress": "Ayuda · Primeros pasos, {{current}} de {{total}} hechos"
+    "guideProgress": "Ayuda · Primeros pasos, {{current}} de {{total}} hechos",
+    "openNew": "Ayuda · hay algo nuevo"
   },
   "dialog": {
     "title": "Ayuda",
@@ -13,7 +14,8 @@
     },
     "sectionCount": "{{learned}}/{{total}}",
     "sectionLearned": "{{learned}} de {{total}} aprendidos",
-    "tipsSwitch": "Consejos automáticos"
+    "tipsSwitch": "Consejos automáticos",
+    "newTag": "Nuevo"
   },
   "sections": {
     "guide": "Primeros pasos",
@@ -24,6 +26,7 @@
     "rotation": "Tu rotación",
     "art": "Arte de los juegos",
     "logs": "Entradas y recuerdos",
+    "notebook": "Notebook",
     "achievements": "Logros",
     "playing": "Jugando",
     "captures": "Clips y atajos",
@@ -35,7 +38,8 @@
   "kinds": {
     "clip": "Clip",
     "showMe": "Muéstrame",
-    "read": "Leer"
+    "read": "Leer",
+    "practice": "Pruébalo"
   },
   "status": {
     "done": "Aprendido",
@@ -45,7 +49,9 @@
   "actions": {
     "showMe": "Muéstrame en la app",
     "doIt": "Muéstrame",
-    "markKnown": "Ya lo sé"
+    "markKnown": "Ya lo sé",
+    "practice": "Pruébalo sobre un juego",
+    "tryIt": "Pruébalo"
   },
   "guide": {
     "progress": "{{current}} de {{total}} hechos",
@@ -70,13 +76,13 @@
     }
   },
   "welcome": {
-    "kicker": "Bienvenida a LastSave",
+    "kicker": "Te damos la bienvenida a LastSave",
     "title": "Qué bueno que estés aquí",
     "titleNamed": "Qué bueno que estés aquí, {{name}}",
     "points": {
       "import": {
-        "title": "Todas tus bibliotecas en un lugar",
-        "body": "Este equipo, Steam, Epic, Xbox y GOG, juntos."
+        "title": "Todas tus bibliotecas juntas",
+        "body": "Este equipo, Steam, Epic, Xbox y GOG."
       },
       "track": {
         "title": "Sabe a qué estás jugando",
@@ -317,6 +323,38 @@
         "title": "Esto es Panel",
         "body": "Elige un juego a la izquierda y su página se abre aquí mismo. Cuadrícula, Lista y Tablero están en estos iconos cuando los quieras."
       }
+    },
+    "notebookGame": {
+      "card": {
+        "title": "Cada juego tiene un notebook",
+        "body": "Códigos, builds, lo que tienes que hacer antes de seguir. Abre una nota aquí, o escribe la primera."
+      },
+      "page": {
+        "title": "Escribe como quieras",
+        "body": "Se guarda mientras escribes. [] al inicio de una línea la vuelve tarea y # un título. Para añadir una imagen, pégala, arrástrala o búscala con el botón de imagen de la barra."
+      },
+      "list": {
+        "title": "Todas sus notas",
+        "body": "Elige otra nota aquí. Su ⋯ la ancla arriba de la lista. La nota que dejas abierta es la que se ve sobre el juego mientras juegas."
+      },
+      "overGame": {
+        "title": "Ahora sobre el juego",
+        "body": "Donde de verdad sirve es mientras juegas. Pruébalo en este juego: tres pasos sobre tu pantalla, y no se guarda nada."
+      }
+    },
+    "playthroughsGame": {
+      "filter": {
+        "title": "Tus partidas",
+        "body": "Cada juego empieza en su primera partida, y todo lo que registras va ahí. Ábrelo para ver en cuál estás."
+      },
+      "menu": {
+        "title": "Un juego, más de una partida",
+        "body": "Elige una para ver solo sus logs, o Todas las partidas para verlo todo. Nueva partida empieza otra: desde ahí, tus sesiones y logs van a esa. Renombrar o borrar… es para lo demás."
+      },
+      "panel": {
+        "title": "Tus partidas de un vistazo",
+        "body": "Cuando hay más de una, salen aquí con su estado y sus horas. Haz clic en una para ver solo sus logs."
+      }
     }
   },
   "articles": {
@@ -339,7 +377,7 @@
       },
       "pressStart": {
         "title": "Presiona Start",
-        "body": "Abre un juego desde LastSave y la sesión se detecta sola. El overlay te deja hacer capturas y notas sin salir del juego."
+        "body": "Abre un juego desde LastSave y la sesión se detecta sola. Mientras juegas, el overlay hace capturas y abre el notebook del juego sin que tengas que salir de él."
       },
       "saveSession": {
         "title": "Guarda la sesión",
@@ -517,7 +555,7 @@
       },
       "achievements": {
         "title": "Hitos",
-        "body": "Anota los momentos que te importaron: un jefe, un capítulo superado, un reto hecho por las malas, un lugar descubierto, una mejora, un 100 %. Cada tipo tiene su medalla en la página del juego; pasa el mouse por un tipo para ver para qué es."
+        "body": "Anota los momentos que te importaron: un jefe, una misión cumplida, una zona nueva, un objeto, un final, una gran decisión. Cada tipo tiene su medalla en la página del juego; pasa el mouse por un tipo y verás para qué es debajo de la cuadrícula."
       },
       "activity": {
         "title": "El historial de progreso",
@@ -529,10 +567,10 @@
       },
       "reviews": {
         "title": "Reseña un juego",
-        "body": "Ponle a un juego un puntaje de 0 a 10 y, si quieres, unas palabras. Tu reseña va arriba en la página del juego, y cada DLC o expansión tiene la suya. Cuando marcas un juego como Completado, LastSave te ofrece reseñarlo, y puedes compartir una reseña como tarjeta.",
+        "body": "Ponle a un juego un puntaje de 0 a 10 y, si quieres, sus pros y contras y unas palabras. Tu reseña va arriba en la página del juego, y cada DLC o expansión tiene la suya. Cuando marcas un juego como Completado, Jugado o Abandonado, LastSave te ofrece reseñarlo, y puedes compartir una reseña como tarjeta o copiarla como texto.",
         "step1": "Abre un juego.",
         "step2": "En Mi reseña, haz clic en Puntuar y reseñar.",
-        "step3": "Elige el número entero, ajusta las décimas con − y +, escribe si quieres y guarda."
+        "step3": "Pasa el ratón por las estrellas y haz clic en tu puntaje (se llenan de décima en décima), añade pros y contras si quieres, escribe y guarda."
       },
       "share": {
         "title": "Comparte una entrada, un juego o tu perfil",
@@ -541,9 +579,23 @@
         "step2": "Elige el fondo o la calidad.",
         "step3": "Cópiala, o arrástrala directo a un chat."
       },
+      "playthroughs": {
+        "title": "Juega un juego más de una vez",
+        "body": "Un New Game+, un modo difícil, volver a jugarlo años después: cada partida guarda sus propias sesiones, logs, estado y horas, y Todas las partidas las suma. Hasta que empiezas otra, todo va a la primera. Empieza una nueva partida y las sesiones y logs nuevos van a ella; lo que registraste antes se queda donde estaba.",
+        "step1": "Abre un juego.",
+        "step2": "Encima de sus logs, abre Partidas.",
+        "step3": "Elige Nueva partida…, ponle un nombre y créala."
+      },
       "time": {
         "title": "El día y la hora de una entrada",
         "body": "Cada entrada tiene un día y una hora, abajo en su ventana. Si no los tocas, es ahora. Cámbialos para poner las entradas de un día en el orden en que pasaron, o para escribir sobre ayer. Pasa el mouse por la fecha de una entrada en la página del juego para ver su hora."
+      },
+      "notebook": {
+        "title": "Guarda notas en el notebook de un juego",
+        "body": "Cada juego tiene un notebook para lo que prefieres no llevar en la cabeza: un código, una build, una lista de pendientes, los comandos de un mod. Las notas admiten títulos, listas, tareas que vas tachando, bloques de código con botón Copiar, enlaces e imágenes; pega una imagen, arrástrala o búscala con el botón de imagen, o añade uno de tus recuerdos con Añadir a una nota en el menú ⋯ de un log. Las notas son para trabajar, no recuerdos: nunca aparecen en el journal.",
+        "step1": "Abre un juego.",
+        "step2": "En el panel lateral, en Notebook, haz clic en Abrir notebook.",
+        "step3": "Escribe. Se guarda mientras escribes; [] al inicio de una línea la vuelve tarea."
       }
     },
     "achievements": {
@@ -624,6 +676,13 @@
       "wrapUp": {
         "title": "El cierre de la sesión",
         "body": "Cuando cierras el juego te aparece una pantalla: el tiempo jugado, lo que capturaste y una nota. Guárdala y la sesión queda en el historial del juego."
+      },
+      "notebook": {
+        "title": "Notas mientras juegas",
+        "body": "Shift+F3 abre el notebook sobre el juego como tu nota agrandada: la página es la nota donde está, con la lista y la barra de formato alrededor. Si lo mueves o le cambias el tamaño, mueves o cambias la nota. Esc, o un clic fuera, te devuelve al juego. La nota que dejas abierta se queda sobre el juego sin quitarte los clics, tan transparente como elijas en sus ajustes, con o sin líneas. ¿Te estorba un momento? Shift+F4 la oculta y la devuelve.",
+        "step1": "Inicia un juego y presiona Shift+F3.",
+        "step2": "Escribe, o elige otra nota de la lista.",
+        "step3": "Presiona Esc: la nota que dejaste abierta se queda sobre el juego."
       }
     },
     "captures": {
@@ -657,7 +716,7 @@
       },
       "hub": {
         "title": "La página de un juego",
-        "body": "Al abrir un juego caes en Jugar. Al lado: Estado, una entrada de diario y Más, que guarda tu reseña, las estanterías del juego y sus misiones. Los gatillos superiores cambian entre todas sus entradas, hitos, diarios y sesiones."
+        "body": "Al abrir un juego caes en Jugar. Al lado: Estado, Anotar, para añadir un hito, una entrada de diario o una sesión, y Más, que guarda tu reseña, las estanterías del juego, sus misiones, sus partidas y sus notas. Los gatillos superiores cambian entre todas sus entradas, hitos, diarios y sesiones."
       },
       "shelves": {
         "title": "Estanterías desde el sofá",
@@ -665,7 +724,7 @@
       },
       "inGame": {
         "title": "Tu control mientras juegas",
-        "body": "Mientras corre un juego, mantén View y presiona un segundo botón: captura, clip, grabar, una entrada de diario o el overlay. El juego también recibe el segundo botón, así que elige combinaciones que tus juegos no usen."
+        "body": "Mientras corre un juego, mantén View y presiona un segundo botón: captura, clip, grabar, el notebook o el overlay. El juego también recibe el segundo botón, así que elige combinaciones que tus juegos no usen."
       },
       "settings": {
         "title": "Ajustes del Modo Juego",
@@ -678,6 +737,10 @@
       "controllers": {
         "title": "Qué controles funcionan",
         "body": "Los controles de Xbox, los de Switch con cable (PDP, Hori, PowerA) y los de PlayStation 4 y 5 por USB funcionan tal cual, en el Modo Juego y sobre tus juegos. El Pro Controller y los Joy-Con de Nintendo, y el DualShock 3, por ahora necesitan una ayuda como BetterJoy, DsHidMini o Steam. LastSave dibuja los botones del control que tienes en las manos."
+      },
+      "notebook": {
+        "title": "Notas desde el sofá",
+        "body": "El notebook de cada juego también funciona con un control. En la página de un juego está en Más, y mientras juegas es la pestaña Notas, junto a Esta sesión. Escribes dentro de la nota, con el teclado debajo: Enter pasa a la línea siguiente, y la fila de arriba convierte una línea en tarea, viñeta o título, o pone en negrita lo que escribas. El botón de menú cambia el tipo de una línea, la mueve, y fija la nota arriba de la lista, la renombra o la borra. Abierto sobre un juego ocupa media pantalla, del lado donde está tu nota sobre el juego; Colocar en pantalla, en el mismo menú, despeja la vista para que muevas la nota con la cruceta, cambies su tamaño y elijas su opacidad."
       }
     },
     "explore": {
@@ -738,6 +801,14 @@
         "title": "Usar LastSave sin conexión",
         "body": "Sin internet, todo lo que guardaste sigue funcionando: tu biblioteca, entradas, sesiones, Modo Juego y capturas. Explorar muestra lo último que viste, la sincronización con las tiendas espera la conexión, y las imágenes que LastSave todavía no vio vuelven cuando tengas internet."
       }
+    },
+    "notebook": {
+      "screenshots": {
+        "title": "Capturas directo a una nota",
+        "body": "Con el notebook abierto sobre el juego, su cámara o Shift+F11 pone la captura donde estás escribiendo, y ahí mismo puedes recortarla. ¿Tomaste una hace un momento? Presiona Shift+F3 justo después y va a la nota en vez de a tus recuerdos. Con mando, View + LT justo después de una captura hace lo mismo.",
+        "step1": "Haz una captura mientras juegas.",
+        "step2": "Presiona Shift+F3 en unos segundos: llega al final de la nota."
+      }
     }
   },
   "gaming": {
@@ -770,8 +841,11 @@
       "screenshot": "Captura",
       "clip": "Clip de los últimos segundos",
       "record": "Empieza o detén la grabación",
-      "journal": "Escribe una entrada de diario",
-      "settings": "Cambia cualquier combinación en Ajustes"
+      "journal": "Archiva la última captura",
+      "settings": "Cambia cualquier combinación en Ajustes",
+      "notebookOpen": "Abre el notebook del juego",
+      "notebookLines": "En una nota: escribir, añadir una línea, marcar una tarea",
+      "notebookNotes": "Cambia de nota"
     },
     "controls": {
       "kicker": "Modo Juego",
@@ -793,5 +867,24 @@
       "homeHere": "Inicio: lo último que jugaste y tus recuerdos",
       "settingsHere": "Ajustes del Modo Juego: iconos, sonidos y combinaciones"
     }
+  },
+  "practice": {
+    "fraction": "{{current}}/{{total}}",
+    "title": "Práctica del notebook",
+    "steps": {
+      "opened": "Abre el notebook: Nota, o",
+      "wrote": "Escribe una línea",
+      "toggled": "Oculta la nota: Ocultar, o",
+      "showAgain": "Ahora muéstrala otra vez: Mostrar, o"
+    },
+    "footer": "Es una práctica: termina sola después del último paso, o con Stop. La sesión no se guarda; lo que escribas se queda en la nota.",
+    "done": "¡Eso es todo! La práctica termina en un momento y te lleva a tu nota. La sesión no se guarda; tu nota se queda en el notebook.",
+    "doneShort": "¡Eso es todo! Te llevo a tu nota…",
+    "newKicker": "Nuevo",
+    "newHint": "El notebook de este juego",
+    "busy": "Termina primero la sesión en la que estás. La práctica va aparte.",
+    "noGame": "Añade un juego primero. La práctica corre sobre uno de tus juegos.",
+    "failed": "No se pudo empezar la práctica.",
+    "ended": "Práctica terminada. No quedó nada en tu historial, y tu nota está aquí, en el notebook de {{game}}."
   }
 }

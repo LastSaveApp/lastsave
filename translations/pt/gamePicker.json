@@ -1,0 +1,11 @@
+{
+  "searchLibrary": "Pesquisar na biblioteca",
+  "searchAnywhere": "Pesquisar na biblioteca ou qualquer jogo",
+  "clearSearch": "Limpar pesquisa",
+  "inLibrary": "Na biblioteca",
+  "moreGames": "Mais jogos",
+  "notInLibrary": "Fora da biblioteca",
+  "noResults": "Nenhum jogo encontrado.",
+  "anywhereHint": "Escreva duas letras ou mais para encontrar qualquer jogo. Um que não esteja na biblioteca entra sem estado e como não possuído.",
+  "addFailed": "Não foi possível adicionar {{title}} à biblioteca."
+}

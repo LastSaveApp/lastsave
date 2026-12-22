@@ -1,0 +1,516 @@
+{
+  "adultCover": {
+    "badge": "18+",
+    "label": "Jogo para adultos: a capa está oculta. Ajustes → Geral → Conteúdo."
+  },
+  "sourceBadges": {
+    "fromIgdb": "Jogo do IGDB"
+  },
+  "search": {
+    "searching": "Pesquisando…",
+    "clearSearch": "Limpar pesquisa",
+    "clearResultFilter": "Limpar filtro",
+    "removeTag": "Remover a etiqueta {{label}}",
+    "clearTag": "Remover {{label}}"
+  },
+  "company": {
+    "logoAlt": "Logotipo de {{name}}",
+    "foundedYear": "Fundada em {{year}}",
+    "foundedUnknown": "Fundação desconhecida",
+    "statusUnknown": "Estado desconhecido",
+    "locationUnknown": "Desconhecida",
+    "summary": "{{founded}} · {{developed}} desenvolvidos · {{published}} editados",
+    "openDetails": "Detalhes de {{name}}"
+  },
+  "event": {
+    "close": "Fechar os detalhes",
+    "about": "Sobre",
+    "noDescription": "O IGDB ainda não tem descrição deste evento.",
+    "logoAlt": "Logotipo de {{name}}",
+    "ongoing": "Em curso",
+    "upcoming": "Próximo",
+    "upcomingIn": "Próximo: {{distance}}",
+    "dateUnknown": "Data desconhecida",
+    "ended": "Terminado",
+    "info": "Info",
+    "openInfo": "Informações de {{name}}",
+    "allYears": "Todos os anos",
+    "filterByYear": "Filtrar eventos por ano",
+    "clearYear": "Remover o ano",
+    "previousDecade": "Década anterior",
+    "nextDecade": "Década seguinte",
+    "livestream": "Transmissão",
+    "livestreamTitle": "Transmissão do evento",
+    "links": "Links",
+    "watchYoutube": "Ver no YouTube",
+    "watchTwitch": "Ver na Twitch",
+    "openStream": "Abrir a transmissão"
+  },
+  "eventModal": {
+    "title": "Jogos por evento",
+    "searchPlaceholder": "Pesquisar eventos no IGDB…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar os eventos.",
+    "detailNotFound": "Não foram encontrados detalhes do evento.",
+    "detailLoadError": "Não foi possível carregar os detalhes do evento.",
+    "currentSelection": "Seleção atual",
+    "clearSelection": "Remover o evento",
+    "noneSelected": "Nenhum evento escolhido",
+    "noMatchFilters": "Nenhum evento com estes filtros",
+    "noResults": "Nenhum evento encontrado"
+  },
+  "companyDetail": {
+    "title": "Detalhes da empresa",
+    "close": "Fechar os detalhes",
+    "about": "Sobre",
+    "noDescription": "O IGDB ainda não tem descrição desta empresa.",
+    "formerlyKnownAs": "Antes conhecida como",
+    "parentCompany": "Empresa-mãe",
+    "studiosSubsidiaries": "Estúdios e subsidiárias",
+    "collapse": "Recolher",
+    "expand": "Expandir",
+    "website": "Site",
+    "employees": "{{size}} funcionários",
+    "more": "+{{count}} mais",
+    "selectCompany": "Escolher (empresa)",
+    "selectKind": "Escolher ({{kind}})",
+    "until": "até {{year}}",
+    "since": "desde {{year}}",
+    "changedTo": {
+      "merged": "Fusão com",
+      "renamed": "Novo nome:",
+      "updated": "Passou a ser"
+    },
+    "relationKinds": {
+      "former": "Anterior",
+      "new": "Nova",
+      "parent": "Mãe",
+      "studio": "Estúdio"
+    },
+    "types": {
+      "1": "Empresa principal",
+      "2": "Divisão",
+      "3": "Subsidiária",
+      "4": "Holding",
+      "5": "Dev solo"
+    }
+  },
+  "companies": {
+    "title": "Melhores por empresa",
+    "searchPlaceholder": "Pesquisar empresas no IGDB…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar as empresas.",
+    "detailLoadError": "Não foi possível carregar os detalhes.",
+    "noResults": "Nenhuma empresa encontrada",
+    "currentSelection": "Seleção atual",
+    "clearSelection": "Remover a empresa escolhida",
+    "noneSelected": "Nenhuma empresa escolhida"
+  },
+  "sagas": {
+    "title": "Melhores sagas",
+    "searchPlaceholder": "Pesquisar sagas no IGDB…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar as sagas.",
+    "noResults": "Nenhuma saga encontrada",
+    "currentSelection": "Seleção atual",
+    "clearSelection": "Remover a saga escolhida",
+    "noneSelected": "Nenhuma saga escolhida",
+    "coverAlt": "Capa de {{name}}",
+    "topCovers": "Capas em destaque de {{name}}",
+    "gameCount_zero": "{{count}} jogos",
+    "gameCount_one": "{{count}} jogo",
+    "gameCount_many": "{{count}} jogos",
+    "gameCount_other": "{{count}} jogos"
+  },
+  "labels": {
+    "tba": "A anunciar"
+  },
+  "gameForm": {
+    "titleAdd": "Adicionar um jogo ao catálogo à mão",
+    "titleEdit": "Editar dados locais",
+    "pickCoverTitle": "Escolha uma capa local",
+    "coverPreviewAlt": "Pré-visualização da capa",
+    "cover": "Capa",
+    "coverHint": "URL ou imagem local.",
+    "pick": "Escolher",
+    "coverUrl": "URL da capa",
+    "urlPlaceholder": "https://...",
+    "localCoverPath": "Caminho local da capa",
+    "coverPathPlaceholder": "C:\\caminho\\capa.png",
+    "background": "Fundo",
+    "backgroundHint": "Imagem larga para o detalhe.",
+    "backgroundPreviewAlt": "Pré-visualização do fundo",
+    "noBackground": "Nenhum fundo escolhido",
+    "backgroundUrl": "URL do fundo",
+    "localBackgroundPath": "Caminho local do fundo",
+    "backgroundPathPlaceholder": "C:\\caminho\\fundo.png",
+    "screenshotsHint": "Guardadas como imagens locais ou como URLs remotas.",
+    "addLocalScreenshot": "Adicionar captura local",
+    "remoteScreenshotUrls": "URLs de capturas remotas",
+    "remoteScreenshotPlaceholder": "Uma URL de imagem por linha",
+    "localScreenshotPaths": "Caminhos de capturas locais",
+    "localScreenshotPlaceholder": "Um caminho de imagem local por linha",
+    "screenshotPreviewAlt": "Pré-visualização da captura {{number}}",
+    "remoteUrl": "URL remota",
+    "localFile": "Imagem local",
+    "title": "Título",
+    "releaseYear": "Ano de lançamento",
+    "releaseDate": "Data de lançamento",
+    "gameType": "Tipo de jogo",
+    "gameStatus": "Estado do jogo",
+    "parentBaseGame": "Jogo base (opcional)",
+    "parentHint": "Associe o DLC ou a expansão ao jogo base para ficar dentro da entrada dele. Sem associação, é uma entrada própria.",
+    "sourceIgdb": "IGDB",
+    "sourceLocal": "Local",
+    "searchParentPlaceholder": "Pesquisar o jogo base…",
+    "searchToPick": "Pesquise para escolher um jogo base.",
+    "franchise": "Franquia",
+    "notes": "Notas",
+    "notSpecified": "Não especificado",
+    "saving": "Guardando…",
+    "saveChanges": "Guardar alterações",
+    "addGame": "Adicionar jogo",
+    "materializeFailed": "Não foi possível copiar o jogo base escolhido.",
+    "fields": {
+      "genres": "Gêneros",
+      "themes": "Temas",
+      "gameModes": "Modos de jogo",
+      "platforms": "Plataformas",
+      "developers": "Estúdios",
+      "publishers": "Editoras",
+      "collections": "Sagas"
+    },
+    "placeholders": {
+      "genres": "Shooter, RPG…",
+      "themes": "Fantasia, Terror…",
+      "gameModes": "Um jogador…",
+      "platforms": "PC (Microsoft Windows)…",
+      "developers": "id Software…",
+      "publishers": "Bandai Namco…",
+      "collections": "Doom…",
+      "franchise": "Doom"
+    },
+    "types": {
+      "notSpecified": "Não especificado",
+      "mainGame": "Jogo principal",
+      "dlc": "DLC",
+      "expansion": "Expansão",
+      "standaloneExpansion": "Expansão independente",
+      "remake": "Remake",
+      "remaster": "Remaster",
+      "port": "Port",
+      "bundle": "Pacote",
+      "episode": "Episódio",
+      "season": "Temporada",
+      "mod": "Mod",
+      "update": "Atualização",
+      "expandedGame": "Jogo ampliado",
+      "pack": "Pack / Complemento",
+      "fork": "Fork"
+    },
+    "statuses": {
+      "notSpecified": "Não especificado",
+      "released": "Lançado",
+      "alpha": "Alfa",
+      "beta": "Beta",
+      "earlyAccess": "Acesso antecipado",
+      "offline": "Offline",
+      "cancelled": "Cancelado",
+      "rumored": "Rumor",
+      "delisted": "Fora de venda"
+    },
+    "parentModGame": "Jogo que modifica (opcional)",
+    "parentModHint": "Associe o mod ao jogo para encontrá-lo entre os mods dele e mantê-lo dentro da entrada.",
+    "parentNone": "Sem associação"
+  },
+  "mediaCard": {
+    "alreadyAdded": "Já adicionado",
+    "addToLibrary": "Adicionar",
+    "gameDetails": "Detalhes"
+  },
+  "detail": {
+    "noIgdbId": "Este resultado remoto não tem id do IGDB.",
+    "loadError": "Não foi possível carregar os detalhes do jogo.",
+    "fetchingLatest": "Atualizando os dados…",
+    "alreadyInLibrary": "Já na biblioteca",
+    "addToLibrary": "Adicionar",
+    "editLocal": "Editar dados locais",
+    "materializeEdit": "Copiar e editar",
+    "syncFromIgdb": "Sincronizar com o IGDB",
+    "openIn": "Abrir em",
+    "summary": "Resumo",
+    "screenshots": "Capturas",
+    "screenshotAlt": "Captura {{number}}",
+    "videos": "Vídeos",
+    "scrollVideosLeft": "Vídeos anteriores",
+    "scrollVideosRight": "Vídeos seguintes",
+    "parentGame": "Jogo base",
+    "noParentGame": "Sem jogo base associado.",
+    "dlcsExpansions": "DLCs / Expansões",
+    "noDlcs": "Sem DLCs nem expansões associados.",
+    "ratings": "Notas",
+    "userRating": "Nota dos jogadores",
+    "criticRating": "Nota da crítica",
+    "typeOfGame": "Tipo de jogo",
+    "platforms": "Plataformas",
+    "timeToBeat": "Duração",
+    "sections": {
+      "genres": "Gêneros",
+      "themes": "Temas",
+      "gameModes": "Modos de jogo",
+      "developers": "Estúdios",
+      "publishers": "Editoras",
+      "collections": "Sagas"
+    },
+    "inBundle": "Em {{title}}",
+    "mods": "Mods",
+    "browseMods_one": "Ver {{count, number}} mod",
+    "browseMods_many": "Ver {{count, number}} mods",
+    "browseMods_other": "Ver {{count, number}} mods",
+    "modsHint": "Campanhas, conversões totais e romhacks feitos por jogadores."
+  },
+  "discoverModal": {
+    "poweredBy": "Dados do",
+    "close": "Fechar {{title}}",
+    "igdbCredits": "Os dados e conteúdos multimídia vêm da API do IGDB para fins de identificação. Este app é independente e não tem afiliação, patrocínio nem apoio de nenhum dos estúdios, editoras ou marcas que aparecem."
+  },
+  "videoGallery": {
+    "video": "Vídeo",
+    "openOnYoutube": "Abrir no YouTube"
+  },
+  "platforms": {
+    "title": "Clássicos de plataforma",
+    "searchPlaceholder": "Pesquisar plataformas no IGDB…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar as plataformas.",
+    "noResults": "Nenhuma plataforma encontrada",
+    "currentSelection": "Seleção atual",
+    "clearSelection": "Remover a plataforma escolhida",
+    "noneSelected": "Nenhuma plataforma escolhida",
+    "generation": "Geração {{number}}",
+    "platformFallback": "Plataforma"
+  },
+  "timeMachine": {
+    "title": "Máquina do tempo",
+    "quickDecades": "Décadas",
+    "previousYear": "Ano anterior",
+    "selectedYear": "Ano escolhido",
+    "nextYear": "Ano seguinte"
+  },
+  "actions": {
+    "clear": "Limpar"
+  },
+  "catalogPage": {
+    "title": "Explorar",
+    "subtitle": "O mais novo, o que vem aí e os grandes clássicos",
+    "addGame": "Adicionar jogo",
+    "filter": "Filtrar",
+    "sort": {
+      "heading": "Ordenar por",
+      "reset": "Redefinir",
+      "options": {
+        "relevance": "Relevância",
+        "newest": "Mais recentes",
+        "oldest": "Mais antigos",
+        "title": "Título",
+        "rating": "Nota"
+      }
+    },
+    "seeMore": "Ver mais",
+    "seeMoreAria": "Ver mais: {{title}}",
+    "scrollLeftAria": "{{title}}: anteriores",
+    "scrollRightAria": "{{title}}: seguintes",
+    "resultCount_zero": "Nenhum resultado",
+    "resultCount_one": "{{count}} resultado",
+    "resultCount_many": "{{count}} resultados",
+    "resultCount_other": "{{count}} resultados",
+    "searchPlaceholders": {
+      "filterGames": "Filtrar jogos…",
+      "filterNamed": "Filtrar jogos: {{label}}…",
+      "searchAll": "Pesquisar no IGDB e no catálogo local…"
+    },
+    "rails": {
+      "latest": "Lançamentos recentes",
+      "trending": "Em alta",
+      "anticipated": "Próximos lançamentos",
+      "topPopular": "Mais populares"
+    },
+    "exploreTitles": {
+      "timeMachineYear": "Melhores jogos de {{year}}",
+      "timeMachineRange": "Melhores jogos de {{range}}",
+      "timeMachineResults": "Resultados da máquina do tempo",
+      "gamesFromEvent": "Jogos de {{name}}",
+      "bestByCompany": "Melhores jogos de {{name}}",
+      "bestForGenre": "Melhores jogos: {{label}}",
+      "bestInSaga": "Melhores jogos de {{name}}",
+      "bestOnPlatform": "Melhores jogos: {{name}}"
+    },
+    "sections": {
+      "yourGames": "Os meus jogos",
+      "filteredResults": "Resultados filtrados",
+      "searchResults": "Resultados da pesquisa"
+    },
+    "empty": {
+      "latest": "Nenhum lançamento recente por agora.",
+      "trending": "Nenhum lançamento em alta por agora.",
+      "anticipated": "Nenhum lançamento próximo por agora.",
+      "top": "Nenhum grande clássico no catálogo por agora.",
+      "yourGames": "Ainda não há jogos no catálogo local.",
+      "railLatest": "Nenhum lançamento recente por agora",
+      "railTrending": "Nenhum jogo em alta por agora",
+      "railAnticipated": "Nenhum lançamento próximo por agora",
+      "railTop": "Nenhum jogo em destaque por agora",
+      "noMatchFilter": "Nenhum jogo com este filtro",
+      "noMatchFilterHint": "Experimente outro filtro ou limpe a seleção atual.",
+      "noGamesFound": "Nenhum jogo encontrado",
+      "noGamesFoundHint": "Experimente outra pesquisa ou adicione um jogo à mão.",
+      "event": "Nenhum jogo encontrado para este evento",
+      "company": "Nenhum jogo encontrado para esta empresa",
+      "genre": "Nenhum jogo cumpre estes critérios",
+      "saga": "Nenhum jogo encontrado para esta saga",
+      "platform": "Nenhum clássico encontrado para esta plataforma",
+      "period": "Nenhum jogo encontrado para este período",
+      "railHint": "Tente de novo quando os dados do catálogo forem atualizados.",
+      "eventHint": "Experimente outro evento.",
+      "companyHint": "Experimente outra empresa.",
+      "genreHint": "Experimente ajustar os gêneros ou atributos escolhidos.",
+      "sagaHint": "Experimente outra saga.",
+      "platformHint": "Experimente outra plataforma.",
+      "periodHint": "Experimente outro ano ou década."
+    },
+    "genreSummary": {
+      "genre_one": "{{count}} gênero",
+      "genre_many": "{{count}} gêneros",
+      "genre_other": "{{count}} gêneros",
+      "theme_one": "{{count}} tema",
+      "theme_many": "{{count}} temas",
+      "theme_other": "{{count}} temas",
+      "gameMode_one": "{{count}} modo de jogo",
+      "gameMode_many": "{{count}} modos de jogo",
+      "gameMode_other": "{{count}} modos de jogo",
+      "perspective_one": "{{count}} perspectiva",
+      "perspective_many": "{{count}} perspectivas",
+      "perspective_other": "{{count}} perspectivas"
+    },
+    "errors": {
+      "trending": "Não foi possível carregar os jogos em alta",
+      "yourGames": "Não foi possível carregar os jogos do catálogo local",
+      "best": "Não foi possível carregar os melhores jogos",
+      "upcoming": "Não foi possível carregar os próximos lançamentos",
+      "latest": "Não foi possível carregar os lançamentos recentes",
+      "rail": "Não foi possível carregar estes jogos",
+      "search": "Não foi possível carregar o catálogo",
+      "period": "Não foi possível explorar jogos deste período",
+      "event": "Não foi possível carregar os jogos deste evento",
+      "company": "Não foi possível carregar os jogos desta empresa",
+      "criteria": "Não foi possível explorar jogos com estes critérios",
+      "saga": "Não foi possível carregar os jogos desta saga",
+      "platform": "Não foi possível carregar os clássicos desta plataforma"
+    },
+    "toasts": {
+      "updatedGame": "“{{title}}” atualizado.",
+      "createFailed": "Não foi possível criar o jogo local.",
+      "addedToCatalog": "“{{title}}” adicionado ao catálogo.",
+      "noIgdbId": "Este resultado remoto não tem id do IGDB.",
+      "materializeFailed": "Não foi possível copiar o jogo remoto.",
+      "notLinkedIgdb": "Este jogo local não está associado ao IGDB.",
+      "syncedFromIgdb": "“{{title}}” sincronizado com o IGDB.",
+      "materializeFirst": "Copie este jogo primeiro para poder sincronizar.",
+      "addedToLibrary": "“{{title}}” adicionado à biblioteca.",
+      "updateFailed": "Não foi possível guardar este jogo.",
+      "syncFailed": "Não foi possível sincronizar este jogo com o IGDB."
+    },
+    "filters": {
+      "title": "Filtros do catálogo",
+      "subtitle": "Refine os resultados atuais do catálogo.",
+      "reset": "Redefinir",
+      "gameType": "Tipo de jogo",
+      "allGameTypes": "Todos os tipos",
+      "platforms": "Plataformas",
+      "allPlatforms": "Todas as plataformas",
+      "searchPlatforms": "Pesquisar plataformas…",
+      "genres": "Gêneros",
+      "allGenres": "Todos os gêneros",
+      "searchGenres": "Pesquisar gêneros…",
+      "releaseYear": "Ano de lançamento"
+    },
+    "bento": {
+      "timeMachine": {
+        "title": "Máquina do tempo",
+        "description": "O melhor de cada ano"
+      },
+      "companies": {
+        "title": "Por empresa",
+        "description": "O melhor de cada estúdio"
+      },
+      "genres": {
+        "title": "Por gênero",
+        "description": "Os que definem o gênero"
+      },
+      "platforms": {
+        "title": "Clássicos de plataforma",
+        "description": "O melhor de cada console"
+      },
+      "events": {
+        "title": "Eventos",
+        "description": "Dos grandes eventos"
+      },
+      "gotys": {
+        "title": "GOTY",
+        "description": "Vencedores de prêmios",
+        "nominees": "Indicados {{year}}"
+      },
+      "sagas": {
+        "title": "Melhores sagas",
+        "description": "Pilares dos jogos"
+      }
+    }
+  },
+  "genre": {
+    "title": "Melhores por gênero",
+    "searchPlaceholder": "Pesquisar gêneros, temas, modos e perspectivas…",
+    "clearSearch": "Limpar pesquisa",
+    "loadError": "Não foi possível carregar os gêneros, temas, modos de jogo e perspectivas.",
+    "noResults": "Nenhum gênero, tema, modo de jogo ou perspectiva encontrado",
+    "noneSelected": "Nenhum gênero, tema, modo de jogo ou perspectiva escolhido",
+    "selected": "Escolhidos",
+    "selectedCount": "Escolhidos ({{count}})",
+    "remove": "Remover {{name}}",
+    "kinds": {
+      "genre": "Gênero",
+      "theme": "Tema",
+      "playerPerspective": "Perspectiva",
+      "gameMode": "Modo de jogo"
+    }
+  },
+  "gameTypeChip": {
+    "modOf": "Mod · {{title}}"
+  },
+  "mods": {
+    "title": "Mods de {{title}}",
+    "count_zero": "{{count, number}} mods",
+    "count_one": "{{count, number}} mod",
+    "count_many": "{{count, number}} mods",
+    "count_other": "{{count, number}} mods",
+    "selected_zero": "{{count}} escolhidos",
+    "selected_one": "{{count}} escolhido",
+    "selected_many": "{{count}} escolhidos",
+    "selected_other": "{{count}} escolhidos",
+    "emptyState": {
+      "search": "Nenhum mod corresponde a essa pesquisa.",
+      "none": "Este jogo ainda não tem mods listados."
+    },
+    "errors": {
+      "loadFailed": "Não foi possível carregar os mods."
+    },
+    "actions": {
+      "showMore": "Ver mais",
+      "loadingMore": "Carregando…",
+      "confirm": "Concluído"
+    },
+    "countWithOriginal_zero": "{{count, number}} mods, com os do jogo original",
+    "countWithOriginal_one": "{{count, number}} mod, com os do jogo original",
+    "countWithOriginal_many": "{{count, number}} mods, com os do jogo original",
+    "countWithOriginal_other": "{{count, number}} mods, com os do jogo original"
+  }
+}

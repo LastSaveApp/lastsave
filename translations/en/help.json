@@ -1,7 +1,8 @@
 {
   "button": {
     "open": "Help",
-    "guideProgress": "Help · Getting started, {{current}} of {{total}} done"
+    "guideProgress": "Help · Getting started, {{current}} of {{total}} done",
+    "openNew": "Help · something new to see"
   },
   "dialog": {
     "title": "Help",
@@ -13,7 +14,8 @@
     },
     "sectionCount": "{{learned}}/{{total}}",
     "sectionLearned": "{{learned}} of {{total}} learned",
-    "tipsSwitch": "Show tips automatically"
+    "tipsSwitch": "Show tips automatically",
+    "newTag": "New"
   },
   "sections": {
     "guide": "Getting started",
@@ -24,6 +26,7 @@
     "rotation": "Your rotation",
     "art": "Game art",
     "logs": "Logs and memories",
+    "notebook": "Notebook",
     "achievements": "Achievements",
     "playing": "Playing",
     "captures": "Clips and shortcuts",
@@ -35,7 +38,8 @@
   "kinds": {
     "clip": "Clip",
     "showMe": "Show me",
-    "read": "Read"
+    "read": "Read",
+    "practice": "Try it"
   },
   "status": {
     "done": "Learned",
@@ -45,7 +49,9 @@
   "actions": {
     "showMe": "Show me in app",
     "doIt": "Show me",
-    "markKnown": "Mark as known"
+    "markKnown": "Mark as known",
+    "practice": "Try it over a game",
+    "tryIt": "Try it"
   },
   "guide": {
     "progress": "{{current}} of {{total}} done",
@@ -317,6 +323,38 @@
         "title": "This is Panel",
         "body": "Pick a game on the left and its page opens right here. Grid, List and Board are in these icons whenever you want them."
       }
+    },
+    "notebookGame": {
+      "card": {
+        "title": "Every game has a notebook",
+        "body": "Codes, builds, the list of things to do before you go on. Open a note here, or write the first one."
+      },
+      "page": {
+        "title": "Write as you like",
+        "body": "It saves as you type. [] at the start of a line makes a task and # a heading. To add a picture, paste it, drop it in, or pick it with the picture button in the toolbar."
+      },
+      "list": {
+        "title": "All its notes",
+        "body": "Pick another note here. Its ⋯ pins it to the top of the list. The note you leave open is the one over the game while you play."
+      },
+      "overGame": {
+        "title": "Now over the game",
+        "body": "Where it counts is while you play. Try it on this game: three steps over your screen, and nothing is saved."
+      }
+    },
+    "playthroughsGame": {
+      "filter": {
+        "title": "Your playthroughs",
+        "body": "Every game starts on its first playthrough, and everything you log goes there. Open this to see which one you're on."
+      },
+      "menu": {
+        "title": "One game, more than one run",
+        "body": "Pick one to see only its logs, or All playthroughs for everything. New playthrough starts another: from then on, your sessions and logs go into it. Rename or delete… is for the rest."
+      },
+      "panel": {
+        "title": "Your runs at a glance",
+        "body": "With more than one, they show here with their status and hours. Click one to see only its logs."
+      }
     }
   },
   "articles": {
@@ -339,7 +377,7 @@
       },
       "pressStart": {
         "title": "Press start",
-        "body": "Launch a game from LastSave and the session is tracked on its own. The overlay lets you take screenshots and notes without leaving the game."
+        "body": "Launch a game from LastSave and the session is tracked on its own. While you play, the overlay takes screenshots and opens the game's notebook, without leaving the game."
       },
       "saveSession": {
         "title": "Save the session",
@@ -517,7 +555,7 @@
       },
       "achievements": {
         "title": "Milestones",
-        "body": "Log the moments that mattered to you: a boss, a chapter behind you, a challenge done the hard way, a place found, an upgrade, a 100%. Each type has its own medal on the game's page; hover a type to see what it's for."
+        "body": "Log the moments that mattered to you: a boss, a quest done, a zone reached, an item, an ending, a big choice. Each type has its own medal on the game's page; point at a type and what it's for shows under the grid."
       },
       "activity": {
         "title": "A game's activity",
@@ -529,10 +567,10 @@
       },
       "reviews": {
         "title": "Review a game",
-        "body": "Give a game a rating out of 10 and, if you like, a few words. Your review sits at the top of the game's page, and each DLC or expansion gets its own. When you mark a game Completed, LastSave offers to review it, and you can share a review as a card.",
+        "body": "Give a game a rating out of 10 and, if you like, its pros and cons and a few words. Your review sits at the top of the game's page, and each DLC or expansion gets its own. When you mark a game Completed, Played or Dropped, LastSave offers to review it, and you can share a review as a card or copy it as text.",
         "step1": "Open a game.",
         "step2": "Under My review, click Rate & review.",
-        "step3": "Pick the whole number, adjust the tenths with − and +, write if you like and save."
+        "step3": "Point at the stars and click where your rating is (they fill a tenth at a time), add pros and cons if you like, write and save."
       },
       "share": {
         "title": "Share a log, a game or your profile",
@@ -541,9 +579,23 @@
         "step2": "Pick the background or the quality.",
         "step3": "Copy it, or drag it straight into a chat."
       },
+      "playthroughs": {
+        "title": "Play a game more than once",
+        "body": "A New Game+, a hard mode, a replay years later: each playthrough keeps its own sessions, logs, status and hours, and All playthroughs adds them up. Until you start another, everything goes into the first one. Start a new playthrough and new sessions and logs go into it; what you logged before stays where it was.",
+        "step1": "Open a game.",
+        "step2": "Above its logs, open Playthroughs.",
+        "step3": "Pick New playthrough…, give it a name and create it."
+      },
       "time": {
         "title": "A log’s day and time",
         "body": "Every log has a day and a time, at the bottom of its window. Leave them alone and it's now. Change them to put a day's logs in the order they happened, or to write about yesterday. Hover a log's date on a game's page to see its time."
+      },
+      "notebook": {
+        "title": "Keep notes in a game's notebook",
+        "body": "Every game has a notebook for what you'd rather not keep in your head: a code, a build, a to-do list, the commands of a mod. Notes take headings, lists, tasks you tick off, code blocks with a Copy button, links and pictures; paste a picture, drop it in or pick it with the picture button, or add one from your memories with Add to a note in a log's ⋯ menu. Notes are yours to work with, not memories: they never show in the journal.",
+        "step1": "Open a game.",
+        "step2": "In the side panel, under Notebook, click Open notebook.",
+        "step3": "Write. It saves as you type; [] at the start of a line makes it a task."
       }
     },
     "achievements": {
@@ -624,6 +676,13 @@
       "wrapUp": {
         "title": "The session wrap-up",
         "body": "When you close the game you get one screen: the time played, what you captured, and a note. Save it and the session is in the game's activity."
+      },
+      "notebook": {
+        "title": "Notes while you play",
+        "body": "Shift+F3 opens the notebook over the game as your note grown: the page is the note where it sits, with the list and the toolbar around it. Move it or size it and you move or size the note. Escape, or a click outside, takes you back. The note you leave open stays over the game without taking your clicks, as see-through as you choose in its settings, with or without ruled lines. In your way for a moment? Shift+F4 hides it and brings it back.",
+        "step1": "Start a game and press Shift+F3.",
+        "step2": "Write, or pick another note in the list.",
+        "step3": "Press Escape: the note you left open stays over the game."
       }
     },
     "captures": {
@@ -657,7 +716,7 @@
       },
       "hub": {
         "title": "A game's page",
-        "body": "Opening a game lands on Play. Next to it: Status, a journal entry and More, which holds your review, the game's shelves and its journeys. The shoulders switch between all its logs, milestones, journals and sessions."
+        "body": "Opening a game lands on Play. Next to it: Status, Log, to add a milestone, a journal entry or a session, and More, which holds your review, the game's shelves, its journeys, its playthroughs and its notes. The shoulders switch between all its logs, milestones, journals and sessions."
       },
       "shelves": {
         "title": "Shelves on the couch",
@@ -665,7 +724,7 @@
       },
       "inGame": {
         "title": "Your controller while you play",
-        "body": "While a game runs, hold View and press a second button: screenshot, clip, record, a journal entry, or the overlay. The game still sees the second button, so pick chords your games don't need."
+        "body": "While a game runs, hold View and press a second button: screenshot, clip, record, the notebook, or the overlay. The game still sees the second button, so pick chords your games don't need."
       },
       "settings": {
         "title": "Game Mode settings",
@@ -678,6 +737,10 @@
       "controllers": {
         "title": "Which controllers work",
         "body": "Xbox controllers, wired Switch controllers (PDP, Hori, PowerA) and PlayStation 4 and 5 controllers over USB work as they are, in Game Mode and over your games. Nintendo's own Pro Controller and Joy-Con, and the DualShock 3, need a helper like BetterJoy, DsHidMini or Steam for now. LastSave draws the buttons of the controller in your hands."
+      },
+      "notebook": {
+        "title": "Notes on the couch",
+        "body": "Every game's notebook works with a controller too. On a game's page it's in More, and while you play it's the Notes tab, next to This session. You write inside the note, with the keyboard under it: Enter goes on to the next line, and the row on top makes a line a task, a bullet or a heading, or what you type bold. The menu button changes a line's type, moves it, and pins the note to the top of the list, renames or deletes it. Opened over a running game it takes half the screen, on the side where your note sits over the game; Place on screen in the same menu clears the view so you can move the note with the D-pad, size it and choose its opacity."
       }
     },
     "explore": {
@@ -738,6 +801,14 @@
         "title": "Using LastSave offline",
         "body": "Without internet, everything you've saved still works: your library, logs, sessions, Game Mode and captures. Explore shows what you saw last, store syncs wait for the connection, and pictures LastSave hasn't seen yet come back once you're online."
       }
+    },
+    "notebook": {
+      "screenshots": {
+        "title": "Screenshots straight into a note",
+        "body": "With the notebook open over the game, its camera or Shift+F11 puts the screenshot where you are writing, and you can crop it there. Took one a moment ago? Press Shift+F3 right after and it goes to the note instead of your memories. With a controller, View + LT right after a screenshot does the same.",
+        "step1": "Take a screenshot while you play.",
+        "step2": "Press Shift+F3 within a few seconds: it lands at the end of the note."
+      }
     }
   },
   "gaming": {
@@ -770,8 +841,11 @@
       "screenshot": "Screenshot",
       "clip": "Clip the last seconds",
       "record": "Start or stop recording",
-      "journal": "Write a journal entry",
-      "settings": "Change any chord in Settings"
+      "journal": "File the last capture",
+      "settings": "Change any chord in Settings",
+      "notebookOpen": "Open the game's notebook",
+      "notebookLines": "In a note: write, add a line, tick a task",
+      "notebookNotes": "Change note"
     },
     "controls": {
       "kicker": "Game Mode",
@@ -793,5 +867,24 @@
       "homeHere": "Home: what you played last, and your memories",
       "settingsHere": "Game Mode settings: prompts, sounds and chords"
     }
+  },
+  "practice": {
+    "fraction": "{{current}}/{{total}}",
+    "title": "Notebook practice",
+    "steps": {
+      "opened": "Open the notebook: Note, or",
+      "wrote": "Write a line in it",
+      "toggled": "Hide the note: Hide, or",
+      "showAgain": "Now show it again: Show, or"
+    },
+    "footer": "A practice: it ends on its own after the last step, or with Stop. The session is not saved; what you write stays in the note.",
+    "done": "That's it! The practice ends in a moment and takes you to your note. The session is not saved; your note stays in the notebook.",
+    "doneShort": "That's it! Taking you to your note…",
+    "newKicker": "New",
+    "newHint": "This game's notebook",
+    "busy": "Finish the session you are in first. The practice runs on its own.",
+    "noGame": "Add a game first. The practice runs on one of your games.",
+    "failed": "The practice couldn't start.",
+    "ended": "Practice over. Nothing went into your history, and your note is here in {{game}}'s notebook."
   }
 }

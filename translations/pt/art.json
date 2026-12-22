@@ -1,0 +1,46 @@
+{
+  "credit": {
+    "from": "Arte de",
+    "about": "Os banners e logos vêm do SteamGridDB, onde a comunidade os cria e compartilha, e da arte da loja da Steam. O LastSave é independente: não é afiliado ao SteamGridDB, à Valve nem aos estúdios e editoras dos jogos, nem tem o apoio deles."
+  },
+  "entry": {
+    "title": "Arte",
+    "hint": "“Padrão” segue os Ajustes. O que escolher aqui vale só para este jogo.",
+    "banner": "Banner",
+    "logo": "Logo",
+    "choose": "Escolher…",
+    "heroOptions": {
+      "auto": "Padrão",
+      "lookup": "SteamGridDB",
+      "catalog": "Arte do catálogo (IGDB)",
+      "pinned": "A minha escolha"
+    },
+    "logoOptions": {
+      "auto": "Padrão",
+      "lookup": "SteamGridDB",
+      "none": "Nome em texto",
+      "pinned": "A minha escolha"
+    }
+  },
+  "picker": {
+    "titles": {
+      "hero": "Escolher um banner",
+      "logo": "Escolher um logo"
+    },
+    "description": "Da comunidade do SteamGridDB e da própria arte da loja da Steam.",
+    "loading": "Procurando arte…",
+    "byAuthor": "por {{author}}",
+    "fromSteam": "Arte da loja da Steam",
+    "selected": "Atual",
+    "empty": {
+      "hero": "Ainda não há banners para este jogo.",
+      "logo": "Ainda não há logos para este jogo."
+    },
+    "errors": {
+      "unavailable": "A arte não está disponível agora. Tente mais tarde.",
+      "noMatch": "O SteamGridDB ainda não encontrou este jogo.",
+      "failed": "Não foi possível carregar a arte."
+    },
+    "retry": "Tentar de novo"
+  }
+}

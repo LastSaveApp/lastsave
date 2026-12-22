@@ -1,0 +1,231 @@
+{
+  "dialog": {
+    "title": "Compartilhar anotação",
+    "titleReview": "Compartilhar análise",
+    "titleGame": "Compartilhar jogo",
+    "subtitle": "{{game}} · {{type}}",
+    "titleAchievement": "Compartilhar conquista"
+  },
+  "variants": {
+    "card": "Cartão",
+    "video": "Cartão",
+    "original": "Original"
+  },
+  "status": {
+    "generatingCard": "Criando o cartão",
+    "renderingVideo": "Renderizando o vídeo",
+    "renderingPercent": "{{percent}}%",
+    "videoCancelled": "Renderização cancelada",
+    "readyMeta": {
+      "image": "{{width}}×{{height}} · {{format}} · {{size}}",
+      "originalImage": "{{width}}×{{height}} · {{format}} · {{size}}",
+      "originalVideo": "{{width}}×{{height}} · {{format}} · {{duration}} · {{size}}",
+      "video": "{{width}}×{{height}} · MP4 · {{duration}} · {{size}}"
+    }
+  },
+  "errors": {
+    "card": "Não foi possível criar o cartão.",
+    "video": "Não foi possível renderizar o vídeo.",
+    "probe": "Não foi possível ler este clipe.",
+    "copy": "Não foi possível copiar para a área de transferência.",
+    "reveal": "Não foi possível abrir a pasta.",
+    "openNetwork": "Não foi possível abrir: {{network}}."
+  },
+  "card": {
+    "chips": {
+      "journal": "Diário",
+      "session": "Sessão",
+      "sessionWithDuration": "Sessão · {{duration}}",
+      "statusUpdate": "Novo estado",
+      "review": "A minha análise",
+      "game": "Jogo",
+      "achievement": "Conquista"
+    },
+    "reviewRating": "{{rating}} / 10",
+    "ratingOutOf": "/ 10",
+    "points": {
+      "pros": "PRÓS",
+      "cons": "CONTRAS"
+    },
+    "dateWithPlaythrough": "{{date}} · {{playthrough}}",
+    "mark": "LastSave",
+    "markFirst": "Last",
+    "markSecond": "Save"
+  },
+  "image": {
+    "label": "Qualidade da imagem",
+    "presets": {
+      "compressed": "Comprimida",
+      "lossless": "Sem perdas"
+    },
+    "presetHints": {
+      "compressed": "JPG · leve para qualquer chat",
+      "lossless": "PNG · cada pixel, várias vezes mais pesada"
+    }
+  },
+  "video": {
+    "presets": {
+      "quality": "Qualidade",
+      "compressed": "Comprimido"
+    },
+    "presetHints": {
+      "quality": "Melhor imagem · qualquer duração",
+      "compressed": "Até 2 min · menos de 20 MB"
+    },
+    "trim": {
+      "window": "Parte escolhida do clipe",
+      "startHandle": "Início da parte escolhida",
+      "endHandle": "Fim da parte escolhida",
+      "range": "{{start}} – {{end}}",
+      "selected": "{{selected}} de {{total}} · até {{max}}"
+    },
+    "estimate": "≈ {{size}}",
+    "overTarget": "Passa do limite desta opção: o envio pode ser recusado.",
+    "heavy": "Mais de 20 MB: grande demais para o limite grátis do Discord. Para isso, use Comprimido.",
+    "cancel": "Cancelar a renderização",
+    "retry": "Renderizar de novo"
+  },
+  "description": {
+    "label": "Descrição",
+    "leadWithDetail": "{{title}} — {{detail}}",
+    "context": {
+      "achievement": "{{game}} · {{chip}} · anotado no LastSave",
+      "journal": "{{game}} · Diário · anotado no LastSave",
+      "session": "{{game}} · Sessão · anotada no LastSave",
+      "sessionWithDuration": "{{game}} · sessão de {{duration}} · anotada no LastSave",
+      "status": "{{game}} · {{status}} · anotado no LastSave",
+      "review": "{{game}} · {{rating}}/10 · analisado no LastSave"
+    },
+    "cta": "Obtenha em {{site}}"
+  },
+  "actions": {
+    "copyCard": "Copiar cartão",
+    "copyVideo": "Copiar vídeo",
+    "copyOriginal": "Copiar original",
+    "copyDescription": "Copiar descrição",
+    "showInFolder": "Mostrar na pasta",
+    "drag": "Arraste para compartilhar",
+    "dragHint": "Arraste a pré-visualização para uma janela de chat"
+  },
+  "toasts": {
+    "cardCopied": "Cartão copiado: cole com Ctrl+V.",
+    "cardCopiedFile": "Cartão copiado como arquivo: cole num chat com Ctrl+V.",
+    "videoCopied": "Vídeo copiado como arquivo: cole no Discord ou no WhatsApp.",
+    "originalCopied": "Original copiado: cole com Ctrl+V.",
+    "descriptionCopied": "Descrição copiada.",
+    "copiedFor": "Copiado. Cole em {{network}} com Ctrl+V."
+  },
+  "footer": {
+    "shareTo": "Compartilhar em",
+    "openNetwork": "Copiar o cartão e abrir {{network}}"
+  },
+  "sizes": {
+    "mb": "{{value}} MB",
+    "kb": "{{value}} KB"
+  },
+  "time": {
+    "seconds": "{{value}} s"
+  },
+  "sessionCard": {
+    "stats": {
+      "journals_zero": "diários",
+      "journals_one": "diário",
+      "journals_many": "diários",
+      "journals_other": "diários",
+      "milestones_zero": "marcos",
+      "milestones_one": "marco",
+      "milestones_many": "marcos",
+      "milestones_other": "marcos",
+      "achievements_zero": "conquistas",
+      "achievements_one": "conquista",
+      "achievements_many": "conquistas",
+      "achievements_other": "conquistas"
+    },
+    "more": "+{{count}}"
+  },
+  "gameCard": {
+    "stats": {
+      "played": "de jogo",
+      "sessions_zero": "sessões",
+      "sessions_one": "sessão",
+      "sessions_many": "sessões",
+      "sessions_other": "sessões",
+      "journals_zero": "diários",
+      "journals_one": "diário",
+      "journals_many": "diários",
+      "journals_other": "diários",
+      "achievements_zero": "marcos",
+      "achievements_one": "marco",
+      "achievements_many": "marcos",
+      "achievements_other": "marcos"
+    },
+    "description": {
+      "played": "{{duration}} de jogo",
+      "rating": "{{rating}}/10",
+      "context": "{{details}} · no LastSave"
+    },
+    "showProfile": "Mostrar o meu perfil",
+    "captions": {
+      "impression": "Impressão"
+    },
+    "platformAchievements": "Conquistas",
+    "hoursChart": {
+      "title": "Para onde foram as horas",
+      "more_one": "+{{count}} campanha",
+      "more_many": "+{{count}} campanhas",
+      "more_other": "+{{count}} campanhas"
+    }
+  },
+  "profileCard": {
+    "dialogTitle": "Compartilhar perfil",
+    "backgroundLabel": "Fundo",
+    "backgrounds": {
+      "steam": "Steam",
+      "game": "Mais jogado",
+      "last": "Último jogado",
+      "plain": "Liso"
+    },
+    "backgroundHints": {
+      "steam": "O fundo do perfil Steam",
+      "game": "Arte do jogo mais jogado",
+      "last": "Arte do último jogo jogado",
+      "plain": "Sem imagem atrás"
+    },
+    "hours": "{{hours}}h",
+    "ram": "{{gb}} GB de RAM",
+    "stats": {
+      "games_zero": "Jogos",
+      "games_one": "Jogo",
+      "games_many": "Jogos",
+      "games_other": "Jogos",
+      "hours": "Horas",
+      "logs_zero": "Anotações",
+      "logs_one": "Anotação",
+      "logs_many": "Anotações",
+      "logs_other": "Anotações"
+    },
+    "sections": {
+      "mostPlayed": "Mais jogados",
+      "favorites": "Favoritos",
+      "library": "Biblioteca",
+      "shelves": "Estantes",
+      "lastPlayed": "Último jogado",
+      "journeys": "Missões"
+    },
+    "description": {
+      "headline_zero": "{{nickname}} no LastSave: {{games}} jogos, {{hours}} horas de jogo.",
+      "headline_one": "{{nickname}} no LastSave: {{games}} jogo, {{hours}} horas de jogo.",
+      "headline_many": "{{nickname}} no LastSave: {{games}} de jogos, {{hours}} horas de jogo.",
+      "headline_other": "{{nickname}} no LastSave: {{games}} jogos, {{hours}} horas de jogo.",
+      "findMe": "Para me adicionar: {{accounts}}"
+    },
+    "showPc": "Mostrar o meu PC"
+  },
+  "achievementCard": {
+    "kicker": "Conquista",
+    "unlocked": "Desbloqueada em {{date}}",
+    "rarity": "{{percent}}% dos jogadores",
+    "progress": "{{unlocked}} de {{total}} desbloqueadas",
+    "description": "“{{name}}” desbloqueada em {{game}}"
+  }
+}

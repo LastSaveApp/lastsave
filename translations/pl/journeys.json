@@ -39,7 +39,7 @@
     "showSuggestions": "Pokaż sugestie",
     "showSuggestionsHint": "Przywróć sugestie",
     "reorderJourney": "Przeciągnij, aby zmienić kolejność",
-    "fromGoty": "Gry roku"
+    "fromGoty": "Z Gier Roku"
   },
   "labels": {
     "kicker": "Szlak",
@@ -149,12 +149,15 @@
     "title": "Szlaki"
   },
   "finale": {
-    "kicker": "Szlak ukończony"
+    "kicker": "Szlak ukończony",
+    "open": "Zobacz szlak"
   },
   "toasts": {
+    "created": "Szlak \"{{name}}\" gotowy do przejścia",
     "saved": "Szlak zapisany",
     "deleted": "Szlak usunięty",
     "gameDoneUpNext": "Następne: {{title}}",
+    "addedToJourney": "Dodano do szlaku {{name}}",
     "removedFromJourney": "Usunięto ze szlaku {{name}}",
     "addedToLibrary": "{{title}} jest w bibliotece"
   },
@@ -192,6 +195,8 @@
   "goty": {
     "title": "Gry roku",
     "subtitle": "Wszyscy zdobywcy wybranych nagród, od najnowszych. Wybierz te, które chcesz umieścić na szlaku.",
+    "journeyName": "Gry roku",
+    "loading": "Wczytywanie wszystkich Gier Roku",
     "searchPlaceholder": "Wyszukaj zwycięzców"
   }
 }

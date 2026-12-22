@@ -3,7 +3,9 @@
     "title": "Ustawienia",
     "search": {
       "placeholder": "Wyszukaj",
-      "clear": "Wyczyść"
+      "clear": "Wyczyść",
+      "emptyTitle": "Nic nie odpowiada \"{{query}}\"",
+      "emptyDescription": "Spróbuj krótszego słowa lub wpisz nazwę tego co chcesz zmienić."
     }
   },
   "general": {
@@ -91,16 +93,76 @@
       "keywords": "start, uruchom, otwórz, graj"
     }
   },
+  "discord": {
+    "title": "Aktywność w Discordzie",
+    "subtitle": "Pokaż znajomym na Discordzie, w co grasz. Tutaj wybierzesz, jakie informacje będą o tobie wyświetlane.",
+    "groups": {
+      "playing": "Kiedy grasz",
+      "idle": "Kiedy nie grasz"
+    },
+    "enabled": {
+      "title": "Udostępnij moją aktywność na Discord",
+      "description": "Gdy wyłączone, Discord nie wyświetla żadnych informacji z LastSave. Wymaga uruchomionej aplikacji Discord i włączonej opcji „Udostępniaj moją aktywnosć” w ustawieniach prywatności aktywności.",
+      "keywords": "status, aktywność, znajomi, profil"
+    },
+    "shareGame": {
+      "title": "Pokazuj, w jaką grę gram",
+      "description": "Jej tytuł i okładkę. Po wyłączeniu będzie wyświetlane, że nie grasz, bez podawania tytułu gry.",
+      "keywords": "gra, tytuł, okładka, gram"
+    },
+    "hours": {
+      "title": "Ilość godzin gry",
+      "description": "Ilość godzin gry dla podanego tytułu."
+    },
+    "impression": {
+      "title": "Moja ocena lub wrażenie",
+      "description": "Twoja ocena od 1 do 10, lub wrażenie (💎 Arcydzieło, ❤️ Świetna...) gdy nie oceniłeś gry."
+    },
+    "progress": {
+      "title": "Statystyki z gry",
+      "description": "Osiągnięcia, wydarzenia, dziennik i sesje, po jednym elemencie.",
+      "keywords": "osiągnięcia, wydarzenia, dziennik, sesje"
+    },
+    "idleGames": {
+      "title": "Gry w mojej bibliotece",
+      "description": "Liczba gier w Twojej bibliotece, wyświetlana pod tekstem Savvy.",
+      "keywords": "przeglądanie, statystyki, biblioteka, podglądanie"
+    },
+    "idleHours": {
+      "title": "Łączna ilość godzin gry",
+      "description": "Zsumowana liczba godzin ze wszystkich gier."
+    },
+    "idleCompleted": {
+      "title": "Ukończone gry",
+      "description": "Informuje o liczbie ukończonych gier."
+    },
+    "idlePlaying": {
+      "title": "W trakcie grania i w kolejce",
+      "description": "Ile gier aktualnie ogrywasz i ile czeka na swoją kolej w zaległościach."
+    },
+    "idleLogs": {
+      "title": "Wpisy",
+      "description": "Ile wpisów masz, uwzględniając dziennik i wydarzenia.",
+      "keywords": "wpisy, dziennik, wydarzenia"
+    },
+    "restoreDefaults": "Przywróć domyślne",
+    "preview": {
+      "playing": "Kiedy grasz",
+      "idle": "Kiedy nie grasz",
+      "gameTitle": "Twoja gra",
+      "note": "Tak widzą to znajomi. Discord może potrzebować kilku sekund, aby wyświetlić zmiany."
+    }
+  },
   "overlay": {
-    "title": "Interfejs",
+    "title": "Nakładka",
     "subtitle": "Panel wyświetlany przez LastSave na ekranie gry podczas sesji.",
     "groups": {
       "placement": "Położenie",
       "behaviour": "Zachowanie"
     },
     "corner": {
-      "title": "Położenie interfejsu",
-      "description": "Domyślne położenie interfejsu. Przesunięcie rozwiniętego panelu przesuwa też pasek.",
+      "title": "Położenie nakładki",
+      "description": "Domyślne położenie nakładki. Przesunięcie rozwiniętego panelu przesuwa też pasek.",
       "keywords": "róg, pozycja, miejsce, ekran"
     },
     "cornerPreview": "· podgląd",
@@ -115,7 +177,7 @@
       "bottom_right": "Prawy dolny"
     },
     "sounds": {
-      "title": "Dźwięki interfejsu",
+      "title": "Dźwięki nakładki",
       "description": "Krótkie dźwięki przy zrzutach ekranu, notatkach, pauzie i wznowieniu.",
       "keywords": "dźwięk, muzyka, wycisz, sygnał"
     },
@@ -198,6 +260,7 @@
   },
   "shortcuts": {
     "title": "Skróty klawiszowe",
+    "subtitle": "Kombinacje przycisków nasłuchiwane przez Tryb gry podczas trwania sesji, zarówno na klawiaturze, jak i kontrolerze.",
     "groups": {
       "playing": "Tryb gry",
       "controller": "Kontroler"
@@ -210,16 +273,16 @@
       "padTaken": "Nie udało się zapisać tego skrótu klawiszowego."
     },
     "overlay": {
-      "title": "Pokaż / minimalizuj interfejs",
-      "description": "Przełącza interfejs między paskiem a pełnym panelem."
+      "title": "Pokaż / minimalizuj nakładkę",
+      "description": "Przełącza nakładkę między paskiem a pełnym panelem."
     },
     "focus": {
       "title": "Tryb skupienia",
       "description": "Przyciemnia ekran, uwalnia kursor myszy i pozwala od razu opisywać zrzuty. Naciśnij ponownie lub Esc, aby wrócić do gry."
     },
     "hide": {
-      "title": "Pokaż / ukryj interfejs",
-      "description": "Ukrywa cały interfejs w grze, także pasek, i przywraca go."
+      "title": "Pokaż / ukryj nakładkę",
+      "description": "Ukrywa całą nakładkę w grze, także pasek, i przywraca go."
     },
     "screenshot": {
       "title": "Zrzut ekranu",
@@ -227,7 +290,7 @@
     },
     "quickJournal": {
       "title": "Dodaj notatkę",
-      "description": "Interfejs otwiera krótką notatkę. Naciśnięty zaraz po zrzucie ekranu, staje się jego opisem."
+      "description": "Nakładka otwiera krótką notatkę. Naciśnięty zaraz po zrzucie ekranu, staje się jego opisem."
     },
     "pause": {
       "title": "Zatrzymaj / wznów czas",
@@ -289,7 +352,15 @@
     "romPaths_few": "{{count}} ścieżki ROM",
     "romPaths_many": "{{count}} ścieżek ROM",
     "romPaths_other": "{{count}} ścieżek ROM",
-    "empty": "Brak skonfigurowanych emulatorów"
+    "empty": "Brak skonfigurowanych emulatorów",
+    "retroAchievements": {
+      "title": "RetroAchievements",
+      "description": "Przeglądaj osiągnięcia w emulowanych grach, pobierane za pomocą twojego klucza z retroachievements.org.",
+      "keywords": "retroachievements, osiągnięcia, ra, retroarch,  pcsx2, emulacja"
+    },
+    "groups": {
+      "retroAchievements": "RetroAchievements"
+    }
   },
   "art": {
     "title": "Grafiki",
@@ -316,7 +387,7 @@
       "sharing": "Diagnostyka",
       "danger": "Uwaga"
     },
-    "loading": "Ładowanie...",
+    "loading": "Wczytywanie...",
     "openFolder": "Otwórz",
     "database": {
       "title": "Baza danych",
@@ -330,7 +401,31 @@
       "change": "Zmień...",
       "useDefault": "Ustaw domyślnie",
       "open": "Otwórz folder multimediów",
-      "pickTitle": "Wybierz folder na multimedia"
+      "pickTitle": "Wybierz folder na multimedia",
+      "dialog": {
+        "title": "Zapisywać nowe multimedia tutaj?",
+        "message": "Nowe zrzuty ekranu, klipy, zdjęcia i udostępnione pliki będą zapisywane w {{folder}}.",
+        "stays": "Wcześniejsze materiały pozostaną na miejscu i będą widoczne w programie.",
+        "movable_one": "Masz {{count}} plik ({{size}}) w innych folderach. Możesz go przenieść tutaj.",
+        "movable_few": "Masz {{count}} pliki (łącznie {{size}}) w innych folderach. Możesz je przenieść tutaj.",
+        "movable_many": "Masz {{count}} plików (łącznie {{size}}) w innych folderach. Możesz je przenieść tutaj.",
+        "movable_other": "Masz {{count}} plików (łącznie {{size}}) w innych folderach. Możesz je przenieść tutaj.",
+        "onlyNew": "Tylko nowe pliki",
+        "moveAll": "Przenieś wszystko tutaj",
+        "moveSafe": "Zmiany nie nastąpią póki wszystkie pliki nie będą skopiowane. Możesz zatrzymać lub anulować migrację w dowolnym momencie. W przypadku zamknięcia LastSave, proces będzie wznowiony. "
+      },
+      "move": {
+        "copying": "Przenoszenie multimediów",
+        "cleanup": "Usuwanie zawartości starego folderu",
+        "done": "Wszystkie twoje multimedia są w nowym folderze.",
+        "bytes": "{{done}} z {{total}}",
+        "files_one": "{{done}} z {{count}} pliku",
+        "files_few": "{{done}} z {{count}} plików",
+        "files_many": "{{done}} z {{count}} plików",
+        "files_other": "{{done}} z {{count}} pliku",
+        "pause": "Wstrzymaj",
+        "cancel": "Anuluj przenoszenie"
+      }
     },
     "local": {
       "title": "Przechowywanie danych",
@@ -340,6 +435,7 @@
     "backups": {
       "title": "Przywróć kopię zapasową",
       "description": "Raz dziennie oraz przed każdą aktualizacją LastSave tworzy kopię zapasową twojej biblioteki i przechowuje je na komputerze.",
+      "keywords": "kopia, archiwum, odtworzenie, odzyskanie, aktualizacja",
       "empty": "Brak kopii zapasowej",
       "action": "Przywróć",
       "openFolder": "Otwórz folder kopii zapasowych",
@@ -353,15 +449,19 @@
       "title": "Pamięć podręczna IGDB",
       "description": "Wyczyść zapisane dane IGDB: półki, dane selektorów i szczegóły gier.",
       "keywords": "pamięć podręczna, cache, odśwież, okładki",
-      "action": "Wyczyść pamięć z IGDB"
+      "action": "Wyczyść pamięć z IGDB",
+      "clearing": "Czyszczenie...",
+      "empty": "Pamięć podręczna IGDB była pusta."
     },
     "usageCounts": {
       "title": "Uwzględnianie instalacji w statystykach",
-      "description": "Dodaje anonimowy identyfikator do zapytań LastSave o informacje i grafiki gier, co pozwala zliczać instalacje i wykrywać problemy. Twoja biblioteka i aktywność nigdy nie są wysyłane."
+      "description": "Dodaje anonimowy identyfikator do zapytań LastSave o informacje i grafiki gier, co pozwala zliczać instalacje i wykrywać problemy. Twoja biblioteka i aktywność nigdy nie są wysyłane.",
+      "keywords": "telemetria, analityka, użycie, statystyki, prywatność, id, śledzenie, "
     },
     "resetLibrary": {
       "title": "Resetowanie biblioteki",
       "description": "Usuwa wszystkie gry, dzienniki, sesje, notatki, zrzuty i półki, przywracając LastSave do stanu z dnia instalacji. Profil pozostaje bez zmian.",
+      "keywords": "od nowa, skasować, usuwanie biblioteki, pusty, czysty",
       "action": "Zresetuj bibliotekę",
       "confirmTitle": "Zresetować bibliotekę?",
       "acknowledge": "Rozumiem, że tej operacji nie można cofnąć."
@@ -385,12 +485,14 @@
       "legal": "Informacje prawne",
       "credits": "Autorzy"
     },
+    "loading": "Wczytywanie...",
     "versionPrefix": "wersja {{version}}",
     "legalVersion": "wersja {{version}}",
     "readDocument": "Czytaj",
     "application": {
       "title": "Aplikacja",
-      "description": "Nazwa i wersja"
+      "description": "Nazwa i wersja",
+      "keywords": "dziennik zmian, co nowego, wersja"
     },
     "updates": {
       "title": "Aktualizacje",
@@ -399,7 +501,8 @@
     },
     "autoDownload": {
       "title": "Automatyczna aktualizacja",
-      "description": "Pobieraj aktualizacje w tle."
+      "description": "Pobieraj aktualizacje w tle.",
+      "keywords": "podbieranie, w tle, dane"
     },
     "feedback": {
       "title": "Zgłaszanie błędów i uwagi",
@@ -413,7 +516,8 @@
     },
     "logs": {
       "title": "Dziennik diagnostyczny",
-      "description": "Lokalizacja pliku dziennika diagnostycznego LastSave."
+      "description": "Lokalizacja pliku dziennika diagnostycznego LastSave.",
+      "keywords": "diagnostyka, plik dziennika, rozwiązywanie problemów"
     },
     "terms": {
       "title": "Warunki korzystania"
@@ -424,12 +528,15 @@
     "translations": {
       "title": "Tłumaczenia",
       "description": "LastSave w Twoim języku, dzięki pracy osób, które je tłumaczą.",
+      "keywords": "autorzy, tłumacze, tłumaczenie, język, języki, współtwórcy",
       "action": "Zobacz autorów",
       "dialog": {
         "title": "Autorzy tłumaczeń",
         "subtitle": "Ludzie, dzięki którym LastSave mówi w różnych językach.",
         "source": "Oryginalne",
         "official": "Oficjalne",
+        "community": "Społeczność",
+        "github": "Otwórz {{login}} na GitHub",
         "footer": "Każde tłumaczenie można ulepszyć na GitHubie lub w LastSave Language Studio.",
         "help": "Pomóż w tłumaczeniu",
         "helpHint": "Otwiera poradnik tłumacza na GitHub"
@@ -445,6 +552,11 @@
       "description": "Banery i logotypy udostępniane przez społeczność oraz grafiki ze sklepu Steam.",
       "keywords": "autorzy, steamgriddb, steam, grafiki, banery, logotypy"
     },
+    "retroachievements": {
+      "title": "RetroAchievements",
+      "description": "Osiągnięcia dla klasycznych gier, stworzone przez społeczność.",
+      "keywords": "autorzy, retroachievements, osiągnięcia, retro, emulatory"
+    },
     "visitProvider": "Odwiedź {{name}}",
     "visit": "Odwiedź"
   },
@@ -456,9 +568,11 @@
     },
     "tip": {
       "title": "Podoba ci się LastSave?",
-      "description": "LastSave rozwija jeden twórca, aktualizacja po aktualizacji. Jeśli pomaga Ci nadrabiać zaległości i wracać do ulubionych gier, napiwek wesprze dalszy rozwój i wiele dla niego znaczy.",
-      "action": "Wesprzyj LastSave",
-      "via": "Otwiera stronę {{platform}} w przeglądarce."
+      "description": "LastSave rozwija jeden twórca, aktualizacja po aktualizacji. Jeśli pomaga Ci nadrabiać zaległości i wracać do ulubionych gier, comiesięczne wsparcie lub jednorazowy napiwek pomagają w dalszym rozwoju i wiele dla niego znaczą.",
+      "keywords": "wsparcie, napiwek, kawa, postaw mi kawę, sponsor, patron, patreon, ko-fi, pieniądze",
+      "action": "Wspieraj co miesiąc",
+      "oneTime": "Jednorazowy napiwek",
+      "via": "Otwiera {{membership}} lub {{tip}} w przeglądarce."
     },
     "star": {
       "title": "Daj gwiazdkę na GitHubie",
@@ -489,6 +603,7 @@
     "tray": {
       "open": "Otwórz LastSave",
       "quit": "Wyjdź z LastSave",
+      "playing": "Grasz w {{title}}",
       "paused": "Wstrzymany - {{title}}"
     }
   }

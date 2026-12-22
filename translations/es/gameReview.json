@@ -1,5 +1,28 @@
 {
   "stat": "Puntaje",
+  "points": {
+    "pros": "Pros",
+    "cons": "Contras",
+    "both": "Pros y contras"
+  },
+  "suggestions": {
+    "story": "Historia",
+    "characters": "Personajes",
+    "combat": "Combate",
+    "exploration": "Exploración",
+    "worldDesign": "Diseño del mundo",
+    "soundtrack": "Banda sonora",
+    "artDirection": "Dirección de arte",
+    "performance": "Rendimiento",
+    "replayValue": "Rejugabilidad",
+    "pacing": "Ritmo",
+    "difficulty": "Dificultad",
+    "bugs": "Errores",
+    "repetition": "Repetición",
+    "controls": "Controles",
+    "length": "Duración",
+    "camera": "Cámara"
+  },
   "card": {
     "title": "Mi reseña",
     "edit": "Editar",
@@ -10,6 +33,9 @@
     "statusAtReview": "{{status}} al reseñar",
     "hoursAtReview": "{{hours}} al reseñar",
     "noWords": "Sin palabras, solo el puntaje.",
+    "morePoints_one": "+{{count}} más",
+    "morePoints_many": "+{{count}} más",
+    "morePoints_other": "+{{count}} más",
     "empty": {
       "finished": "¿Qué te pareció?",
       "inProgress": "¿Qué te parece hasta ahora?",
@@ -26,11 +52,25 @@
       "content": "Expansión o DLC"
     },
     "rating": "Puntaje",
-    "ratingSlider": "Puntaje, de 0 a 10",
-    "ratingHint": "Elige el número entero y luego − y + para las décimas. O arrastra.",
+    "ratingStars": "Puntaje, de 0 a 10",
+    "ratingField": "Puntaje sobre 10",
     "ratingDown": "Bajar 0,1",
     "ratingUp": "Subir 0,1",
-    "ratingWhole": "Poner {{value}}",
+    "points": {
+      "addPro": "Añade un pro…",
+      "addCon": "Añade una contra…",
+      "pro": "Pro {{index}}",
+      "con": "Contra {{index}}",
+      "remove": "Quitar «{{point}}»",
+      "removeShort": "Quitar",
+      "count": "{{count}} / {{max}}",
+      "suggestions": {
+        "title": "Sugerencias",
+        "hide": "Ocultar sugerencias",
+        "show": "Mostrar sugerencias",
+        "tabHint": "Tab completa"
+      }
+    },
     "body": "Reseña",
     "bodyPlaceholder": "¿Qué se te quedó? Las palabras son opcionales.",
     "savedWith": "Se guarda con ella",
@@ -47,7 +87,7 @@
     },
     "confirmDelete": {
       "title": "¿Eliminar esta reseña?",
-      "message": "Se borran el puntaje y las palabras. Tus entradas no cambian.",
+      "message": "Se borran el puntaje, los pros y contras y las palabras. Tus entradas no cambian.",
       "confirm": "Eliminar reseña"
     },
     "confirmDiscard": {
@@ -58,12 +98,22 @@
   },
   "offer": {
     "title": "¿Reseñar {{title}}?",
-    "message": "Lo acabas de marcar como Completado. Puntúalo mientras está fresco, o déjalo para después.",
+    "messages": {
+      "completed": "Lo acabas de marcar como Completado. Puntúalo mientras está fresco, o déjalo para después.",
+      "played": "Lo acabas de marcar como Jugado. Puntúalo mientras está fresco, o déjalo para después.",
+      "dropped": "Lo dejaste a un lado. Un puntaje y una línea sobre por qué te ayudarán a recordarlo después."
+    },
     "confirm": "Escribir una reseña",
     "cancel": "Ahora no"
   },
+  "copy": {
+    "heading": "{{title}} · {{rating}}/10"
+  },
   "reader": {
     "title": "Tu reseña de {{title}}",
-    "goToGame": "Ir al juego"
+    "goToGame": "Ir al juego",
+    "copy": "Copiar como texto",
+    "copied": "Reseña copiada como texto.",
+    "copyFailed": "No se pudo copiar la reseña."
   }
 }

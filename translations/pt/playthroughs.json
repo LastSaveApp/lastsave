@@ -1,0 +1,90 @@
+{
+  "label": "Campanha",
+  "current": "Atual",
+  "defaultName": "Campanha {{number}}",
+  "all": {
+    "title": "Todas as campanhas",
+    "detail": "Tudo junto · {{hours}}"
+  },
+  "filter": {
+    "title": "Campanhas"
+  },
+  "first": {
+    "defaultName": "Primeira campanha"
+  },
+  "row": {
+    "range": "{{start}} – {{end}}",
+    "rangeOpen": "{{start}} – agora",
+    "until": "Até {{end}}",
+    "detail": "{{dates}} · {{hours}}"
+  },
+  "position": "{{number}} de {{count}}",
+  "actions": {
+    "new": "Nova campanha…",
+    "newShort": "Nova campanha",
+    "manage": "Mudar o nome ou apagar…",
+    "choose": "Escolha uma campanha"
+  },
+  "tag": {
+    "tooltip": "Campanha: {{name}}"
+  },
+  "completedTimes": "Concluído ×{{count}}",
+  "dialog": {
+    "title": "Nova campanha",
+    "name": "Nome",
+    "counter": "{{count}} / {{max}}",
+    "ideas": "Sugestões",
+    "idea": {
+      "hardMode": "Modo difícil",
+      "newGamePlus": "New Game+",
+      "hundredPercent": "100%",
+      "speedrun": "Speedrun",
+      "anotherEnding": "Outro final"
+    },
+    "create": "Criar campanha",
+    "errors": {
+      "create": "Não foi possível criar a campanha."
+    },
+    "firstStays": "O que já estava anotado fica em “{{name}}”."
+  },
+  "editor": {
+    "title": "Campanhas",
+    "empty": "Ainda sem campanhas.",
+    "name": "Nome",
+    "hours": "Horas",
+    "outsideHours": "Horas fora do LastSave",
+    "outside": "Jogado fora do LastSave",
+    "played": "Jogado",
+    "playedFrom": "De",
+    "playedUntil": "Até",
+    "runHint": "Horas e dias jogados num console ou há anos; as horas somam-se ao total do jogo. Ao apagá-la, as anotações e as horas voltam para “{{first}}”.",
+    "makeCurrent": "Tornar atual",
+    "isCurrent": "Campanha atual",
+    "save": "Guardar",
+    "delete": "Apagar campanha",
+    "deleteConfirm": {
+      "title": "Apagar “{{name}}”?",
+      "message_zero": "Ainda não tem anotações. As horas e o estado não mudam.",
+      "message_one": "A anotação volta para “{{first}}” ({{count}}). As horas e o estado não mudam.",
+      "message_many": "As {{count}} anotações voltam para “{{first}}”. As horas e o estado não mudam.",
+      "message_other": "As {{count}} anotações voltam para “{{first}}”. As horas e o estado não mudam.",
+      "confirm": "Apagar campanha"
+    },
+    "errors": {
+      "save": "Não foi possível guardar a campanha.",
+      "delete": "Não foi possível apagar a campanha.",
+      "rename": "Não foi possível guardar o nome."
+    },
+    "first": {
+      "hint": "Tudo o que foi anotado e não está em outra campanha. As horas são as do próprio jogo: as da loja, as definidas à mão e as das sessões."
+    }
+  },
+  "panel": {
+    "title": "Campanhas",
+    "more_one": "+{{count}} mais",
+    "more_many": "+{{count}} mais",
+    "more_other": "+{{count}} mais",
+    "currentTitle": "{{name}} · campanha atual"
+  },
+  "importName": "Campanha de {{store}}"
+}

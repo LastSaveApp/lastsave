@@ -1,0 +1,216 @@
+{
+  "title": "Caderno",
+  "notes": "Notas",
+  "card": {
+    "onScreen": "Sobre o jogo",
+    "imagePreview": "Imagem · {{text}}",
+    "imageOnly": "Imagem",
+    "emptyAction": "Escrever uma nota",
+    "openShort": "Abrir"
+  },
+  "note": {
+    "emptyName": "Nota vazia",
+    "updated": "Atualizada {{when}}",
+    "onScreen": "Sobre o jogo",
+    "untitledName": "Nota sem título",
+    "titleLabel": "Título",
+    "copyTitle": "{{name}} (cópia)",
+    "copyTitleN": "{{name}} (cópia {{n}})",
+    "pinned": "Fixada"
+  },
+  "dialog": {
+    "label": "Caderno de {{game}}",
+    "newNote": "Nova nota",
+    "close": "Fechar",
+    "saved": "Guardado",
+    "saving": "Guardando…",
+    "stale": "Esta nota mudou em outra janela. Aqui está a versão mais recente.",
+    "showList": "Mostrar as notas",
+    "hideList": "Ocultar as notas",
+    "empty": {
+      "title": "Ainda sem notas",
+      "body": "Códigos, comandos do console, uma build, o que falta fazer. Comece com uma nota nova."
+    },
+    "done": "Pronto",
+    "deleteConfirmTitle": "Apagar “{{name}}”?",
+    "deleteConfirmMessage": "O texto e as imagens vão com ela. Ainda dá para desfazer logo a seguir.",
+    "deleteConfirm": "Apagar",
+    "cancel": "Cancelar"
+  },
+  "actions": {
+    "duplicate": "Duplicar",
+    "delete": "Apagar",
+    "deleted": "Nota apagada",
+    "undo": "Desfazer",
+    "more": "Mais opções desta nota",
+    "pinTop": "Fixar no topo",
+    "unpinTop": "Desafixar"
+  },
+  "toolbar": {
+    "label": "Formatação",
+    "undo": "Desfazer",
+    "redo": "Refazer",
+    "bold": "Negrito",
+    "italic": "Itálico",
+    "underline": "Sublinhado",
+    "strike": "Riscado",
+    "code": "Código",
+    "bullets": "Lista",
+    "numbered": "Lista numerada",
+    "task": "Tarefa",
+    "heading": "Título",
+    "quote": "Citação",
+    "codeBlock": "Bloco de código",
+    "divider": "Divisória",
+    "link": "Link",
+    "image": "Imagem",
+    "pasteImage": "Colar imagem",
+    "pasteImageEmpty": "Nenhuma imagem para colar",
+    "chooseImage": "Escolher imagem…",
+    "imageFromLink": "De um link…",
+    "captureGame": "Capturar o jogo",
+    "withKeys": {
+      "undo": "Desfazer ({{keys}})",
+      "redo": "Refazer ({{keys}})",
+      "bold": "Negrito ({{keys}})",
+      "italic": "Itálico ({{keys}})",
+      "underline": "Sublinhado ({{keys}})",
+      "strike": "Riscado ({{keys}})",
+      "bullets": "Lista ({{keys}})",
+      "task": "Tarefa ({{keys}})",
+      "heading": "Título ({{keys}})",
+      "numbered": "Lista numerada ({{keys}})",
+      "quote": "Citação ({{keys}})",
+      "codeBlock": "Bloco de código ({{keys}})",
+      "code": "Código ({{keys}})"
+    },
+    "moreTools": "Mais formatação"
+  },
+  "editor": {
+    "label": "Nota",
+    "placeholder": "Escreva aqui. Use - para lista, [] para tarefa, # para título.",
+    "imageLinkPrompt": "Cole o endereço da imagem (https://…)",
+    "removeImage": "Remover imagem",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "linkPrompt": "Endereço do link (https://…)",
+    "imageAlt": "Imagem na nota",
+    "taskOpen": "Tarefa por fazer: {{task}}",
+    "taskDone": "Tarefa feita: {{task}}"
+  },
+  "crop": {
+    "title": "Recortar a imagem",
+    "hint": "Arraste sobre a parte que fica. A imagem inteira continua na nota.",
+    "whole": "Imagem inteira",
+    "apply": "Recortar",
+    "open": "Recortar"
+  },
+  "window": {
+    "back": "Voltar ao jogo (Esc)",
+    "dim": "Escurecer o jogo"
+  },
+  "images": {
+    "failed": "Não foi possível adicionar a imagem.",
+    "addTo": "Adicionar a uma nota",
+    "addToTitle": "Adicionar a uma nota",
+    "chooseNote": "Qual nota?",
+    "newNote": "Nova nota",
+    "removeEntry": "Apagar também a entrada de diário",
+    "removeEntryWords": "O texto vai para a nota, debaixo da imagem.",
+    "add": "Adicionar",
+    "cancel": "Cancelar",
+    "added": "Adicionada a {{note}}",
+    "moveTo": "Mover para uma nota",
+    "moved": "Movida para {{note}}",
+    "moveToTitle": "Mover para uma nota",
+    "move": "Mover",
+    "addedNew": "Adicionada a uma nota nova",
+    "movedNew": "Movida para uma nota nova"
+  },
+  "deleteEntry": {
+    "notes_one": "O caderno vai junto: {{count}} nota.",
+    "notes_many": "O caderno vai junto: {{count}} notas.",
+    "notes_other": "O caderno vai junto: {{count}} notas."
+  },
+  "overlay": {
+    "widgets": {
+      "pill": "Overlay",
+      "note": "Caderno",
+      "show": "Mostrar durante o jogo",
+      "hide": "Ocultar durante o jogo",
+      "percent": "{{value}}%",
+      "drag": "Arraste para mover",
+      "resize": "Arraste para redimensionar",
+      "hideShort": "Ocultar",
+      "showShort": "Mostrar",
+      "linesShort": "Pauta",
+      "look": "Aspecto durante o jogo",
+      "opacityShort": "Opacidade",
+      "on": "Sim",
+      "off": "Não",
+      "opacity": "Opacidade durante o jogo",
+      "linesOn": "Mostrar a pauta"
+    },
+    "pinEmpty": "Esta nota está vazia.",
+    "noNote": "Ainda não há nota para mostrar. Clique para abrir o caderno.",
+    "hideHint": "<chord></chord> oculta a nota"
+  },
+  "dashboard": {
+    "title": "Caderno",
+    "open": "Abrir caderno",
+    "empty": "Ainda não há nota para mostrar.",
+    "rowNote": "Nota sobre o jogo",
+    "visible": "Visível",
+    "hidden": "Oculta",
+    "plain": "Lisa",
+    "ruled": "Pautada"
+  },
+  "gaming": {
+    "more": "Notas",
+    "moreDetail": "Códigos, comandos, tarefas",
+    "tab": "Notas",
+    "empty": "Ainda sem notas. X adiciona uma.",
+    "emptyNote": "Esta nota está vazia. Escreva a primeira linha.",
+    "image": "Imagem",
+    "rule": "Divisória",
+    "legend": {
+      "tick": "Riscar",
+      "open": "Abrir",
+      "newLine": "Nova linha",
+      "options": "Opções",
+      "note": "Mudar nota",
+      "back": "Voltar",
+      "write": "Escrever",
+      "view": "Ver",
+      "spaceKey": "Espaço"
+    },
+    "options": {
+      "title": "Esta linha",
+      "task": "Tarefa",
+      "bullet": "Item",
+      "text": "Texto",
+      "heading": "Título",
+      "delete": "Apagar linha",
+      "noteSection": "Esta nota",
+      "kind": "Tipo",
+      "move": "Mover linha",
+      "place": "Posicionar",
+      "rename": "Mudar o nome",
+      "deleteNote": "Apagar nota"
+    },
+    "emptyHere": "Ainda sem notas. Escreva a primeira.",
+    "deleteNoteDetail": "O texto e as imagens vão com ela.",
+    "place": {
+      "hint": "Mova a nota com o direcional",
+      "done": "Deixar aqui",
+      "size": "Tamanho",
+      "opacity": "Opacidade {{value}}%",
+      "undo": "Desfazer"
+    }
+  },
+  "session": {
+    "touched_one": "{{count}} nota nesta sessão",
+    "touched_many": "{{count}} notas nesta sessão",
+    "touched_other": "{{count}} notas nesta sessão"
+  }
+}

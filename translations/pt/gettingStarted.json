@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "mark": "LastSave"
+  },
+  "splash": {
+    "languageLabel": "Idioma",
+    "getStarted": "Começar",
+    "legalNote": "Para continuar, é preciso aceitar os <terms>Termos de Uso</terms> e a <privacy>Política de Privacidade</privacy>.",
+    "footer": "LastSave {{year}} · Local primeiro · Os dados ficam neste PC"
+  },
+  "welcome": {
+    "title": "Boas-vindas ao LastSave",
+    "setUpProfile": "Criar o meu perfil",
+    "features": {
+      "trackSessions": {
+        "title": "Contar sessões",
+        "description": "Dê play. O LastSave conta as horas."
+      },
+      "manageBacklog": {
+        "title": "Backlog em dia",
+        "description": "Nunca mais esquecer o jogo que ficou para trás."
+      },
+      "journalProgress": {
+        "title": "Diário de jogo",
+        "description": "Ideias e momentos enquanto joga."
+      },
+      "buildArchive": {
+        "title": "Guardar memórias",
+        "description": "Daqui a anos, tudo continua lá."
+      }
+    }
+  },
+  "legal": {
+    "title": "Termos e privacidade",
+    "subtitle": "Leia e aceite os dois documentos para continuar.",
+    "documents": {
+      "terms": "Termos de Uso",
+      "privacy": "Política de Privacidade"
+    },
+    "status": {
+      "pending": "Pendente",
+      "accepted": "Concluído"
+    },
+    "lastUpdated": "Última atualização: {{date}}",
+    "scrollHint": "Leia até o fim para ativar Aceitar.",
+    "mustAcceptNote": "Aceite os dois documentos para continuar, ou feche o LastSave.",
+    "accept": "Aceitar",
+    "continue": "Continuar",
+    "reconsent": {
+      "titleBoth": "Termos de Uso e Política de Privacidade atualizados",
+      "titleTerms": "Termos de Uso atualizados",
+      "titlePrivacy": "Política de Privacidade atualizada",
+      "subtitleDated": "Atualização de {{date}}. Leia o que mudou e aceite para usar o LastSave. A biblioteca e os ajustes ficam como estão."
+    },
+    "changesHeading": "O que mudou"
+  },
+  "errors": {
+    "accept": "Não foi possível guardar a aceitação. Tente de novo.",
+    "language": "Não foi possível guardar o idioma escolhido. Tente de novo."
+  }
+}

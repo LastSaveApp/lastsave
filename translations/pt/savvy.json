@@ -1,0 +1,166 @@
+{
+  "mascotAlt": "O mascote do LastSave",
+  "shuffle": "Outra frase",
+  "quips": {
+    "q001": {
+      "text": "Psycho Mantis leu o memory card em 1998. Kojima nunca mais parou de se exibir.",
+      "source": "Metal Gear Solid"
+    },
+    "q002": {
+      "text": "A câmera era tão importante que ganhou personagem próprio: o Lakitu.",
+      "source": "Super Mario 64"
+    },
+    "q003": {
+      "text": "É perigoso ir sozinho. Leve um save.",
+      "source": "The Legend of Zelda"
+    },
+    "q004": {
+      "text": "O bolo era mentira. O backlog não é.",
+      "source": "Portal"
+    },
+    "q005": {
+      "text": "Um jogo adiado um dia fica bom. O backlog concorda.",
+      "source": "Shigeru Miyamoto"
+    },
+    "q006": {
+      "text": "Nasceu como pausa entre tiros em alienígenas. Virou o arcade mais jogado da história.",
+      "source": "Pac-Man"
+    },
+    "q007": {
+      "text": "Já rodou num teste de gravidez. Nada está a salvo.",
+      "source": "Doom"
+    },
+    "q008": {
+      "text": "Cada fogueira é uma promessa: vai morrer, e vai voltar.",
+      "source": "Dark Souls"
+    },
+    "q009": {
+      "text": "Sobreviveu à União Soviética, ao Game Boy e a quase todos os consoles da estante.",
+      "source": "Tetris"
+    },
+    "q010": {
+      "text": "Acelerava conforme os inimigos sumiam, porque o hardware engasgava menos. Um bug virou regra.",
+      "source": "Space Invaders"
+    },
+    "q011": {
+      "text": "O primeiro easter egg foi um programador que escondeu o nome no jogo. A Atari não lhe dava crédito.",
+      "source": "Adventure, Atari 2600"
+    },
+    "q012": {
+      "text": "Kojima lançou o jogo com o Raiden e deixou os trailers mentirem. Troll lendário.",
+      "source": "Metal Gear Solid 2"
+    },
+    "q013": {
+      "text": "Cima, cima, baixo, baixo. Ainda a sequência de botões mais famosa do planeta.",
+      "source": "Konami"
+    },
+    "q014": {
+      "text": "Half-Life 3: ainda o jogo mais esperado que não existe.",
+      "source": "Valve"
+    },
+    "q015": {
+      "text": "O Templo da Água ensinou a uma geração o que é pavor.",
+      "source": "The Legend of Zelda: Ocarina of Time"
+    },
+    "q016": {
+      "text": "Foi criado para fazer o Mario parecer lento. O Mario continua aqui.",
+      "source": "Sonic the Hedgehog"
+    },
+    "q017": {
+      "text": "Bastava uma instrução: não deixe a bola passar.",
+      "source": "Pong"
+    },
+    "q018": {
+      "text": "O estúdio nunca tinha feito um shooter. Depois fez O shooter.",
+      "source": "GoldenEye 007"
+    },
+    "q019": {
+      "text": "Dezesseis chefes e nenhum inimigo comum. Dezesseis bastaram.",
+      "source": "Shadow of the Colossus"
+    },
+    "q020": {
+      "text": "Veio com um jogo de cartas tão bom que ganhou um jogo só dele.",
+      "source": "The Witcher 3: Wild Hunt"
+    },
+    "q021": {
+      "text": "Louvado seja o sol. Ou pelo menos o ponto de save.",
+      "source": "Dark Souls"
+    },
+    "q022": {
+      "text": "A primeira versão foi feita em seis dias. O mundo ainda está por terminar.",
+      "source": "Minecraft"
+    },
+    "q023": {
+      "text": "A caixa diz The Legend of Zelda. Não é a Zelda que se joga.",
+      "source": "The Legend of Zelda"
+    },
+    "q024": {
+      "text": "Speedrunners terminam em menos de cinco minutos. Sem pressa por aqui.",
+      "source": "Super Mario Bros."
+    },
+    "q025": {
+      "text": "O PlayStation existe porque a Nintendo largou um acordo com a Sony. Birra histórica, console incrível.",
+      "source": "Sony & Nintendo"
+    },
+    "q026": {
+      "text": "Foi escrito quase todo em assembly. Por uma pessoa só.",
+      "source": "RollerCoaster Tycoon"
+    },
+    "q027": {
+      "text": "Tom Nook nunca cobrou juros. Melhor proprietário dos videogames.",
+      "source": "Animal Crossing"
+    },
+    "q028": {
+      "text": "Demorou tanto que os fãs criaram uma religião em volta.",
+      "source": "Hollow Knight: Silksong"
+    },
+    "q029": {
+      "text": "'Prepare to Die': um desafio. Milhões aceitaram.",
+      "source": "FromSoftware"
+    },
+    "q030": {
+      "text": "MissingNo. dava Rare Candies infinitos. O melhor bug já lançado.",
+      "source": "Pokémon Red"
+    },
+    "q031": {
+      "text": "Nasceu como projeto de faculdade, Narbacular Drop. A Valve contratou o grupo todo.",
+      "source": "Portal"
+    },
+    "q032": {
+      "text": "Treze finais em 1995. Os jogos ainda correm atrás.",
+      "source": "Chrono Trigger"
+    },
+    "q033": {
+      "text": "Os NPCs tinham rotina diária. Também encaravam. Muito.",
+      "source": "The Elder Scrolls IV: Oblivion"
+    },
+    "q034": {
+      "text": "Pôs o nome na caixa porque sabia que seria lembrado.",
+      "source": "Hideo Kojima"
+    },
+    "q035": {
+      "text": "Feito quase todo por uma pessoa, e mesmo assim deu remorso por uma luta.",
+      "source": "Undertale"
+    },
+    "q036": {
+      "text": "Era para ser um jogo de arquitetura. Depois chegaram os moradores.",
+      "source": "The Sims"
+    },
+    "q037": {
+      "text": "Adiaram GTA VI e a internet envelheceu um ano num dia.",
+      "source": "Rockstar Games"
+    },
+    "q038": {
+      "text": "Ensinou velocidade a um gênero que hoje leva o seu nome.",
+      "source": "Super Metroid"
+    },
+    "q039": {
+      "text": "Dava para namorar um urso. Ganhou o Jogo do Ano mesmo assim.",
+      "source": "Baldur's Gate 3"
+    },
+    "q040": {
+      "text": "Um save é um diário escrito com um controle.",
+      "source": "LastSave"
+    }
+  }
+}

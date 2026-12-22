@@ -1,32 +1,81 @@
 {
   "back": {
     "toNamed": "Wróć do {{name}}",
-    "toLibrary": "Wróć do Biblioteki"
+    "toLibrary": "Wróć do Biblioteki",
+    "shelfFallback": "Półka",
+    "previous": "Wróć"
   },
   "sync": {
-    "notSynced": "Nigdy"
+    "notSynced": "Nigdy",
+    "justNow": "Ostatnia synchronizacja przed chwilą",
+    "minutesAgo": "Ostatnia synchronizacja {{count}} min temu",
+    "hoursAgo": "Ostatnia synchronizacja {{count}} godz. temu",
+    "daysAgo": "Ostatnia synchronizacja {{count}} dni temu",
+    "age": {
+      "justNow": "w tej chwili",
+      "minutesAgo": "{{count}} min temu",
+      "hoursAgo": "{{count}} godz. temu",
+      "daysAgo": "{{count}} dni temu"
+    }
   },
   "timeline": {
     "thisWeek": "TEN TYDZIEŃ",
-    "lastWeek": "OSTATNI TYDZIEŃ"
+    "lastWeek": "OSTATNI TYDZIEŃ",
+    "daysAgoRange": "{{newest}} - {{oldest}} dni temu"
+  },
+  "errors": {
+    "notInLibrary": "Gry nie znaleziono w twojej bibliotece.",
+    "loadFailed": "Nie udało się wczytać gry.",
+    "notFound": "Nie znaleziono gry."
   },
   "toasts": {
+    "updatedGame": "Zapisano zmiany w \"{{title}}\".",
+    "deleteLogFailed": "Nie udało się usunąć wpisu.",
     "logDeleted": "Wpis został usunięty.",
+    "syncedFromIgdb": "Zsynchronizowano \"{{title}}\" z IGDB.",
     "previewSyncFailed": "Nie udało się wyświetlić okna synchronizacji ze Steamem.",
+    "alreadyInSync": "Ta gra jest już zsynchronizowana ze Steam.",
+    "syncedHours": "Zsynchronizowano {{hours}} godz. ze Steam.",
+    "syncGameFailed": "Nie udało się zsynchronizować gry ze Steam.",
     "autoSyncEnabled": "Autosynchronizacja ze Steamem włączona.",
     "autoSyncDisabled": "Autosynchronizacja ze Steamem wyłączona.",
+    "steamConnected": "Pomyślnie połączono ze Steam.",
     "steamConnectFailed": "Nie udało się połączyć z kontem Steam.",
+    "alreadyInSyncEpic": "Ta gra jest już zsynchronizowana z Epic.",
+    "syncedHoursEpic": "Zsynchronizowano {{hours}} godz. z Epic.",
+    "syncGameFailedEpic": "Nie udało się zsynchronizować gry z Epic.",
+    "autoSyncEnabledEpic": "Autosynchronizacja z Epic włączona.",
+    "autoSyncDisabledEpic": "Autosynchronizacja z Epic wyłączona.",
+    "epicConnected": "Pomyślnie połaczono z Epic.",
     "epicConnectFailed": "Nie udało się połączyć z kontem Epic.",
+    "alreadyInSyncXbox": "Ta gra jest już zsynchronizowana z Xboxem.",
+    "syncedHoursXbox": "Zsynchronizowano {{hours}} godz. z Xboxa.",
+    "syncGameFailedXbox": "Nie udało się zsynchronizować gry z Xboxem.",
+    "autoSyncEnabledXbox": "Autosynchronizacja z Xboxem włączona.",
+    "autoSyncDisabledXbox": "Autosynchronizacja z Xboxem wyłączona.",
+    "xboxConnected": "Pomyślnie połączono z Xboxem.",
     "xboxConnectFailed": "Nie udało się połączyć z kontem Xbox.",
+    "alreadyInSyncGog": "Ta gra jest już zsynchronizowana z GOGiem.",
+    "syncedHoursGog": "Zsynchronizowano {{hours}} godz. z GOGa.",
+    "syncGameFailedGog": "Nie udało się zsynchronizować gry z GOGiem.",
+    "autoSyncEnabledGog": "Autosynchronizacja z GOGiem włączona.",
+    "autoSyncDisabledGog": "Autosynchronizacja z GOGiem wyłączona.",
+    "gogConnected": "Pomyślnie połączono z GOGiem.",
+    "gogConnectFailed": "Nie udało się połączyć z kontem GOG.",
     "entryDeleted": "Gra {{title}} została usunięta z biblioteki.",
     "entryDeleteFailed": "Nie udało się usunąć gry."
   },
   "header": {
+    "baseGame": "Gra główna",
     "art": "Grafiki",
+    "achievements": "Osiągnięcia",
     "shelves": "Półki",
     "journeys": "Szlaki",
     "shareGame": "Udostępnij",
     "editEntry": "Edytuj",
+    "resumeSession": "Wznów sesję",
+    "pauseSession": "Zatrzymaj sesję",
+    "stopSession": "Zakończ sesję",
     "addLog": "Dodaj wpis",
     "syncSteam": "Synchronizuj",
     "syncing": "Synchronizacja...",
@@ -34,22 +83,36 @@
     "autoSync": "Autosynchronizacja",
     "autoSyncAligned": "Automatycznie synchronizuj czas gry ze Steamem.",
     "openCatalogDetails": "Otwórz katalog szczegółów gry",
+    "coverPlaceholder": "GRA",
+    "syncEpic": "Synchronizuj",
+    "connectEpicFirstSync": "Połącz z Epic, aby zsynchronizować grę.",
+    "connectEpicToEnable": "Wymaga połączenia z Epic",
+    "connectEpicFirstAuto": "Połącz z Epic, aby włączyć automatyczną synchronizację.",
+    "syncXbox": "Synchronizuj",
     "config": "Zarządzaj",
     "deleteEntry": "Usuń",
     "openSteamSyncOptions": "Opcje synchronizacji ze Steamem",
-    "showWholeEntry": "Pokaż wszystkie z {{title}}"
+    "openEpicSyncOptions": "Opcje synchronizacji z Epic",
+    "openXboxSyncOptions": "Opcje synchronizacji z Xbox",
+    "syncGog": "Synchronizuj",
+    "autoSyncAlignedGog": "Automatycznie synchronizuj czas gry z GOG.",
+    "openGogSyncOptions": "Opcje synchronizacji z GOG",
+    "showWholeEntry": "Pokaż wszystkie z {{title}}",
+    "fullPage": "Cała strona"
   },
   "stats": {
     "status": "Status",
     "hours": "Czas",
     "impression": "Wrażenia",
     "achievementBadge": "{{label}} : {{count}}",
+    "reactionTooltip": "{{emoji}} {{label}}",
     "progress": "Postęp",
     "finishedOfTotal": "{{finished}} z {{total}} ukończona"
   },
   "panel": {
     "activity": "Aktywność",
     "platform": "Platforma",
+    "emulator": "Emulator",
     "notOwned": "Nie posiadam",
     "lastPlayed": "Ostatnia rozgrywka",
     "neverPlayed": "Nigdy",
@@ -65,22 +128,21 @@
     "logType": "Rodzaj wpisu",
     "newest": "Najnowsze",
     "oldest": "Najstarsze",
-    "filters": {
-      "all": "Wszystkie",
-      "baseGame": "Gra główna",
-      "other": "Inne",
-      "searchPlaceholder": "Wyszukaj dodatki lub rozszerzenia..."
-    },
+    "addFirstLog": "Dodaj pierwszy wpis",
     "typeFilters": {
-      "achievements": "Osiągnięcia",
+      "achievements": "Wydarzenia",
       "journals": "Dziennik",
       "sessions": "Sesje",
       "status": "Status"
     },
     "empty": {
+      "noLogs": "Brak wpisów",
       "noLogsFilter": "Brak wpisów pod tą pozycją",
+      "noLogsHint": "Monitoruj swoje postępy, reakcje i zmieny statusów",
       "noLogsFilterHint": "Wybierz inny element zestawu lub dodaj wpis."
-    }
+    },
+    "expandAllSessions": "Rozwiń wszystko",
+    "collapseAllSessions": "Zwiń wszystko"
   },
   "logTypes": {
     "addedToLibrary": "Dodano do biblioteki",
@@ -88,7 +150,8 @@
     "sessions": "Sesje",
     "journalEntry": "Wpis w dzienniku",
     "journalEntryFallback": "Wpis w dzienniku",
-    "achievement": "Osiągnięcie",
+    "achievement": "Wydarzenie",
+    "statusUpdated": "Zmieniono status",
     "movedTo": "Oznaczono jako \"{{status}}\"",
     "movedToPrefix": "Oznaczono jako"
   },
@@ -101,6 +164,10 @@
     "expansion_few": "{{count}} rozszerzenia",
     "expansion_many": "{{count}} rozszerzeń",
     "expansion_other": "{{count}} rozszerzenia",
+    "mod_one": "{{count}} mod",
+    "mod_few": "{{count}} mody",
+    "mod_many": "{{count}} modów",
+    "mod_other": "{{count}} modów",
     "sessions_one": "Sesja",
     "sessions_few": "Sesje",
     "sessions_many": "Sesje",
@@ -111,29 +178,64 @@
     "editLog": "Edytuj wpis",
     "deleteLog": "Usuń wpis",
     "shareLog": "Udostępnij wpis",
+    "collapseLog": "Zwiń wpis",
+    "expandLog": "Rozwiń wpis",
     "collapseSessions": "Zwiń sesje",
     "expandSessions": "Rozwiń sesje",
     "expandPlaySession": "Rozwiń sesje",
-    "collapsePlaySession": "Zwiń sesje"
+    "collapsePlaySession": "Zwiń sesje",
+    "readMore": "Czytaj dalej",
+    "showLess": "Pokaż mniej"
   },
   "latest": "Ostatnie",
+  "videoLabel": "Film",
+  "loadingLogs": "Wczytywanie wpisów...",
   "loadMore": "Wyświetl więcej wpisów",
   "radar": {
     "categories": {
+      "journalEntry": "WPIS W DZIENNIKU",
       "added": "Dodano do biblioteki"
     },
-    "achievementCategory": "Osiągnięcie: {{label}}",
+    "achievementCategory": "Wydarzenie: {{label}}",
+    "statusCategory": "Zmiana statusu: {{status}}",
     "tooltip": {
+      "addedWithContent": "Dodano grę główną i zawartość dodatkową",
       "addedBase": "Dodano grę główną",
       "clickToJump": "Kliknij, aby przejść"
     },
     "jumpTo": "Przejdź do {{edge}}",
-    "openLog": "Otwórz {{title}}"
+    "openLog": "Otwórz {{title}}",
+    "sessionCategory": "Sesja · {{duration}}"
+  },
+  "carousel": {
+    "tba": "Data nie ogłoszona"
   },
   "steamPrompt": {
-    "connect": "Połącz ze Steam'em",
+    "reconnect": "Połącz ponownie ze Steam",
+    "connect": "Połącz ze Steam",
     "title": "Połączenie ze Steam",
+    "subtitle": "Połącz ze Steam, aby zsynchronizować czas gry.",
+    "close": "Zamknij okno połączenia ze Steam",
+    "body": "Ręczna i automatyczna synchronizacja wymaga aktywnego połączenia ze Steam. Połącz, a następnie synchronizuj.",
     "connected": "Połączono ze Steam"
+  },
+  "epicPrompt": {
+    "title": "Połączenie z Epic",
+    "subtitle": "Połącz z Epic, aby zsynchronizować czas gry.",
+    "close": "Zamknij okno połączenia z Epic",
+    "body": "Ręczna i automatyczna synchronizacja wymaga aktywnego połączenia z Epic. Połącz, a następnie synchronizuj."
+  },
+  "xboxPrompt": {
+    "title": "Połączenie z Xbox",
+    "subtitle": "Połącz z Zbox, aby zsynchronizować czas gry.",
+    "close": "Zamknij okno połączenia z Xbox",
+    "body": "Ręczna i automatyczna synchronizacja wymaga aktywnego połączenia z Xbox. Połącz, a następnie synchronizuj."
+  },
+  "gogPrompt": {
+    "title": "Połączenie z GOG",
+    "subtitle": "Połącz z GOG, aby zsynchronizować czas gry.",
+    "close": "Zamknij okno połączenia z GOG",
+    "body": "Ręczna i automatyczna synchronizacja wymaga aktywnego połączenia z GOG. Połącz, a następnie synchronizuj."
   },
   "steamSync": {
     "owned": "Twoja biblioteka",
@@ -144,6 +246,7 @@
     "detectedAs": "Wykryto jako",
     "currentHours": "Obecne godziny",
     "detectedInSteam": "Wykryte w Steamie",
+    "lastPlayed": "Ostatnia rozgrywka na Steam: {{date}}",
     "confirm": "Synchronizuj",
     "syncing": "Synchronizowanie..."
   },
@@ -169,19 +272,37 @@
     "confirm": "Synchronizuj",
     "syncing": "Synchronizowanie..."
   },
+  "gogSync": {
+    "badge": "Synchronizacja z GOG",
+    "title": "Synchronizować czas gry z GOG?",
+    "subtitle": "Twój obecny czas gry zostanie zaktualizowany na podstawie danych z GOG.",
+    "close": "Zamknij okno synchronizacji z GOG",
+    "detectedAs": "Wykryte jako",
+    "currentHours": "Obecne godziny",
+    "detectedInGog": "Wykryte w GOG",
+    "confirm": "Synchronizuj",
+    "syncing": "Synchronizacja..."
+  },
   "deleteLog": {
     "title": "Usunąć wpis?",
     "message": "Ten wpis zostanie trwale usunięty, a dane biblioteki przeliczone ponownie, jeśli wpływa na status lub czas gry.",
+    "sessionMessage_one": "Sesja zostanie usunięta wraz z przypisanym czasem. Zawarty w niej wpis, z dziennika lub wydarzenie, pozostanie w aktywnościach gry.",
+    "sessionMessage_few": "Sesja zostanie usunięta wraz z przypisanym czasem. Zawarte w niej {{count}} wpisy, z dziennika lub wydarzenia, pozostaną w aktywnościach gry.",
+    "sessionMessage_many": "Sesja zostanie usunięta wraz z przypisanym czasem. Zawarte w niej {{count}} wpisów, z dziennika lub wydarzenia, pozostaną w aktywnościach gry.",
+    "sessionMessage_other": "Sesja zostanie usunięta wraz z przypisanym czasem. Zawarte w niej {{count}} wpisu, z dziennika lub wydarzenia, pozostaną w aktywnościach gry.",
     "deleting": "Usuwanie...",
     "confirm": "Usuń wpis"
   },
   "deleteEntry": {
     "title": "Usunąć grę?",
-    "message": "Gra {{title}} zostanie usunięta z biblioteki wraz ze wszystkimi wpisami, sesjami i osiągnięciami. Operacji nie można cofnąć.",
+    "message": "Gra {{title}} zostanie usunięta z biblioteki wraz ze wszystkimi wpisami, sesjami i wydarzeniami. Operacji nie można cofnąć.",
+    "deleting": "Usuwanie...",
     "confirm": "Usuń grę"
   },
   "addedDateModal": {
     "title": "Edytowanie daty dodania",
+    "close": "Zamknij",
+    "success": "Data dodania gry została zmieniona.",
     "labels": {
       "date": "Data dodania do biblioteki"
     },
@@ -190,14 +311,24 @@
       "noLaterThanToday": "Wybierz datę dodania gry do biblioteki. Nie może być późniejsza niż dzisiejsza."
     },
     "actions": {
-      "save": "Zapisz zmiany"
+      "save": "Zapisz zmiany",
+      "saving": "Zapisywanie..."
     }
+  },
+  "shelvesDialog": {
+    "title": "Półki"
   },
   "playSession": {
     "lastNote": "Ostatni wpis",
     "entries_one": "{{count}} element",
     "entries_few": "{{count}} elementy",
     "entries_many": "{{count}} elementów",
-    "entries_other": "{{count}} elementu"
+    "entries_other": "{{count}} elementu",
+    "achievements_one": "{{count}} wydarzenie",
+    "achievements_few": "{{count}} wydarzenia",
+    "achievements_many": "{{count}} wydarzeń",
+    "achievements_other": "{{count}} wydarzenia",
+    "moreTiles": "+ {{extra}}",
+    "groupLabel": "{{date}} · {{duration}}"
   }
 }

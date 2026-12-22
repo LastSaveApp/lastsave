@@ -1,0 +1,730 @@
+{
+  "dialog": {
+    "title": "Ajustes",
+    "search": {
+      "placeholder": "Pesquisar ajustes",
+      "clear": "Limpar pesquisa",
+      "emptyTitle": "Nada encontrado para “{{query}}”",
+      "emptyDescription": "Tente uma palavra mais curta, ou o nome do que quer mudar."
+    }
+  },
+  "general": {
+    "title": "Geral",
+    "subtitle": "A aparência do LastSave e como ele se comporta com o Windows.",
+    "groups": {
+      "appearance": "Aparência",
+      "startup": "Inicialização",
+      "window": "Janela",
+      "notifications": "Notificações",
+      "content": "Conteúdo",
+      "tutorials": "Tutoriais e dicas"
+    },
+    "language": {
+      "title": "Idioma",
+      "description": "O idioma em que o LastSave fala. Há mais a caminho.",
+      "keywords": "idioma, língua, tradução, português, inglês, language, locale"
+    },
+    "languageStudio": {
+      "title": "Language Studio",
+      "description": "Melhorar esta tradução ou criar uma para outro idioma, com o LastSave à vista.",
+      "keywords": "traduzir, tradução, idioma, língua, studio, localização, translate, translation, language",
+      "action": "Abrir o Language Studio"
+    },
+    "tray": {
+      "title": "Minimizar para junto do relógio",
+      "description": "Fechar a janela deixa o LastSave aberto junto ao relógio da barra de tarefas, para acompanhar as sessões.",
+      "keywords": "fechar, sair, segundo plano, barra de tarefas, relógio, bandeja, tabuleiro, área de notificação, tray"
+    },
+    "adultGames": {
+      "title": "Mostrar jogos para adultos",
+      "description": "Os jogos eróticos em Explorar, e as capas deles ao pesquisar.",
+      "keywords": "adulto, adultos, maduro, nsfw, erótico, sexual, explícito, +18, 18+, filtro de conteúdo, adult",
+      "confirm": {
+        "title": "Mostrar jogos para adultos?",
+        "message": "Os jogos para adultos podem ter conteúdo sexual e imagens explícitas. Ative apenas se tiver 18 anos ou mais.",
+        "confirm": "Mostrar"
+      }
+    },
+    "releaseNotices": {
+      "title": "Avisos de lançamento",
+      "description": "Quando um jogo dos Desejados ou Para jogar sai ou é adiado, e o que foi pedido com Avisar.",
+      "keywords": "calendário, lançamento, desejados, lista de desejos, para jogar, adiamento, lembrete, avisar, notificação, wishlist, backlog"
+    },
+    "openAtLogin": {
+      "title": "Abrir o LastSave ao iniciar o Windows",
+      "description": "Ao iniciar sessão, o LastSave já está aberto: nada precisa ser aberto antes de acompanhar uma sessão.",
+      "keywords": "inicialização, arranque, iniciar sessão, login, windows, autostart, startup"
+    },
+    "startMinimized": {
+      "title": "Iniciar minimizado",
+      "description": "Ao abrir com o Windows, vai logo para junto do relógio, sem pôr a janela à frente.",
+      "keywords": "oculto, segundo plano, silencioso, relógio, bandeja, tabuleiro, área de notificação"
+    },
+    "startupDevNote": "Versão de desenvolvimento: a preferência fica guardada, mas o Windows só a recebe com o LastSave instalado.",
+    "tips": {
+      "title": "Dicas automáticas",
+      "description": "O guia de introdução, as primeiras dicas e os objetivos da primeira sessão. A Ajuda continua igual.",
+      "keywords": "ajuda, tutorial, tour, introdução, primeiros passos, dicas, guia"
+    },
+    "guide": {
+      "title": "Guia de introdução",
+      "description": "Os seis passos que mostram o básico. Pode trazê-lo de volta se o ocultou.",
+      "keywords": "tutorial, introdução, primeiros passos, ajuda, boas-vindas",
+      "show": "Mostrar o guia",
+      "showing": "Visível"
+    },
+    "resetHelp": {
+      "title": "Reiniciar o progresso da ajuda",
+      "description": "Apaga o que foi marcado como sabido e as dicas já vistas. O que foi feito na biblioteca continua marcado.",
+      "keywords": "tutorial, dicas, reiniciar, recomeçar, ajuda",
+      "action": "Reiniciar",
+      "done": "Progresso da ajuda reiniciado"
+    }
+  },
+  "playing": {
+    "title": "Jogando",
+    "subtitle": "O que acontece ao escolher Jogar. Cada jogo guarda o próprio ajuste, por baixo destes.",
+    "tracking": {
+      "title": "Acompanhar as sessões de jogo",
+      "description": "Cronometra os jogos, percebe quando começam e guarda cada sessão. Desative para só organizar e iniciar. Cada jogo mantém o próprio ajuste para quando voltar a ativar.",
+      "keywords": "cronômetro, sessões, horas, tempo, acompanhamento, acompanhar, detecção, tracking"
+    },
+    "launching": {
+      "title": "Iniciar os jogos pelo LastSave",
+      "description": "Abre o jogo ao escolher Jogar. Desative para iniciar os jogos por conta própria: todos oferecem Iniciar (só o cronômetro). Cada jogo guarda o próprio ajuste para quando voltar a ativar.",
+      "keywords": "iniciar, executar, abrir, jogar, launcher"
+    }
+  },
+  "discord": {
+    "title": "Discord Rich Presence",
+    "subtitle": "Mostre aos amigos no Discord o que está jogando. Escolha aqui o que pode aparecer.",
+    "groups": {
+      "playing": "Durante o jogo",
+      "idle": "Sem nenhum jogo aberto"
+    },
+    "enabled": {
+      "title": "Compartilhar a atividade no Discord",
+      "description": "O interruptor principal: desligado, o Discord não mostra nada do LastSave. Precisa do Discord aberto, com a opção de compartilhar a atividade ativa na privacidade do próprio Discord.",
+      "keywords": "rich presence, estado, status, atividade, amigos, perfil, jogando, activity, friends"
+    },
+    "shareGame": {
+      "title": "Mostrar o jogo em curso",
+      "description": "O nome e a capa. Desligado, aparece como se não houvesse jogo aberto.",
+      "keywords": "jogo, título, capa, ocultar, esconder, privado, jogando, game, private"
+    },
+    "hours": {
+      "title": "Horas jogadas",
+      "description": "O total de horas no jogo, debaixo do nome."
+    },
+    "impression": {
+      "title": "A minha nota ou impressão",
+      "description": "A nota de 0 a 10, ou a última impressão (💎 Obra-prima, ❤️ Ótimo…) quando ainda não há nota."
+    },
+    "progress": {
+      "title": "Os números do jogo",
+      "description": "Conquistas, marcos, entradas de diário e sessões, um de cada vez.",
+      "keywords": "conquistas, marcos, diário, sessões, troféus, achievements, milestones"
+    },
+    "idleGames": {
+      "title": "Jogos na biblioteca",
+      "description": "Quantos jogos há na biblioteca, debaixo de uma frase do Savvy.",
+      "keywords": "inativo, explorar, números, estatísticas, biblioteca, idle, stats"
+    },
+    "idleHours": {
+      "title": "Horas jogadas",
+      "description": "O total de horas em todos os jogos."
+    },
+    "idleCompleted": {
+      "title": "Jogos concluídos",
+      "description": "Quantos jogos foram concluídos."
+    },
+    "idlePlaying": {
+      "title": "Jogando e para jogar",
+      "description": "Quantos jogos estão em curso e quantos esperam no backlog."
+    },
+    "idleLogs": {
+      "title": "Anotações",
+      "description": "Quantas anotações há, com os diários e os marcos.",
+      "keywords": "anotações, histórico, diário, marcos, logs, milestones"
+    },
+    "restoreDefaults": "Restaurar padrão",
+    "preview": {
+      "playing": "Durante o jogo",
+      "idle": "Sem nenhum jogo aberto",
+      "gameTitle": "O jogo",
+      "note": "É assim que os amigos veem. O Discord pode demorar uns segundos a mostrar uma mudança."
+    }
+  },
+  "overlay": {
+    "title": "Overlay",
+    "subtitle": "O painel que o LastSave desenha sobre o jogo durante uma sessão.",
+    "groups": {
+      "placement": "Posição",
+      "behaviour": "Comportamento"
+    },
+    "corner": {
+      "title": "Posição do overlay",
+      "description": "Onde o overlay fica até ser arrastado. Arrastar o painel aberto também move o compacto.",
+      "keywords": "canto, posição, lugar, tela, ecrã, corner"
+    },
+    "cornerPreview": "· prévia",
+    "corners": {
+      "top_left": "Superior esquerdo",
+      "top_center": "Superior, ao centro",
+      "top_right": "Superior direito",
+      "left_center": "Esquerda, ao centro",
+      "right_center": "Direita, ao centro",
+      "bottom_left": "Inferior esquerdo",
+      "bottom_center": "Inferior, ao centro",
+      "bottom_right": "Inferior direito"
+    },
+    "sounds": {
+      "title": "Sons do overlay",
+      "description": "Sinais curtos para capturas, notas, pausa e retomar.",
+      "keywords": "áudio, som, sons, silenciar, mudo, aviso, sound"
+    },
+    "recap": {
+      "title": "A última vez, ao começar a jogar",
+      "description": "Ao começar a jogar, o overlay mostra o que foi feito da última vez, e o modo foco abre nas sessões anteriores.",
+      "keywords": "resumo, última vez, sessões anteriores, lembrar, recordar, recap"
+    }
+  },
+  "gaming": {
+    "title": "Modo Jogo",
+    "subtitle": "A vista da biblioteca pensada para o controle.",
+    "groups": {
+      "controller": "Controle"
+    },
+    "glyphs": {
+      "title": "Ícones dos botões",
+      "description": "De que controle o Modo Jogo desenha os botões. Automático segue o controle que estiver nas mãos.",
+      "keywords": "glifos, ícones, botões, xbox, playstation, switch, controle, comando, gamepad, controller",
+      "options": {
+        "auto": "Automático",
+        "xbox": "Xbox Series / One",
+        "xbox360": "Xbox 360",
+        "ps5": "PlayStation 5",
+        "ps4": "PlayStation 4",
+        "ps3": "PlayStation 3",
+        "switch": "Nintendo Switch"
+      }
+    },
+    "sounds": {
+      "title": "Sons do Modo Jogo",
+      "description": "Sinais curtos ao mover, abrir o menu e entrar ou sair do Modo Jogo.",
+      "keywords": "áudio, som, sons, silenciar, mudo, aviso, sound"
+    },
+    "reduceMotion": {
+      "title": "Reduzir movimento",
+      "description": "Sem zoom, deslizes nem transições, e os clipes só tocam quando são vistos. Sistema segue os efeitos de animação do Windows.",
+      "keywords": "movimento, animação, animações, acessibilidade, reduzir, parado, transições, motion",
+      "options": {
+        "system": "Sistema",
+        "on": "Sim",
+        "off": "Não"
+      }
+    }
+  },
+  "captures": {
+    "title": "Capturas e clipes",
+    "subtitle": "O que o LastSave grava durante o jogo, e onde procura.",
+    "groups": {
+      "screenshots": "Capturas",
+      "clips": "Clipes"
+    },
+    "format": {
+      "title": "Formato das capturas",
+      "description": "O JPEG deixa uma captura 1440p abaixo de 1 MB; o PNG é sem perdas e bem maior.",
+      "keywords": "jpeg, png, imagem, qualidade, formato"
+    },
+    "formats": {
+      "jpeg": "JPEG",
+      "png": "PNG"
+    },
+    "recorder": {
+      "title": "Gravador de clipes",
+      "description": "O LastSave não grava nada sozinho: aciona o atalho do gravador e importa o vídeo que ele guarda.",
+      "keywords": "game bar, nvidia, amd, replay, repetição, gravar, gravação, gravador, record"
+    },
+    "nvidiaFolder": {
+      "title": "Pasta de clipes da NVIDIA",
+      "description": "Onde o overlay da NVIDIA guarda os clipes, se a pasta saiu de Vídeos."
+    },
+    "extraFolder": {
+      "title": "Pasta extra de clipes",
+      "description": "Qualquer outra pasta onde procurar clipes durante o jogo."
+    },
+    "folders": {
+      "choose": "Escolher",
+      "clear": "Remover",
+      "unset": "Padrão"
+    }
+  },
+  "shortcuts": {
+    "title": "Atalhos",
+    "subtitle": "As combinações que o LastSave escuta durante uma sessão, no teclado e no controle.",
+    "groups": {
+      "playing": "Sessão em curso",
+      "controller": "Controle"
+    },
+    "unavailable": "Outro programa usa {{accelerator}} durante o jogo. Escolha outra combinação.",
+    "capture": {
+      "pressKeys": "Pressione as teclas",
+      "notSet": "Não definido",
+      "taken": "Outro programa já usa essa combinação.",
+      "bareKey": "Uma tecla sem modificador deixa de chegar a outros programas durante o jogo.",
+      "pressPad": "Mantenha {{modifier}} e pressione um botão",
+      "padTaken": "Não foi possível guardar essa combinação."
+    },
+    "overlay": {
+      "title": "Mostrar ou minimizar o overlay",
+      "description": "Alterna o overlay entre a pílula e o painel completo."
+    },
+    "focus": {
+      "title": "Modo foco",
+      "description": "Sai do jogo: escurece a imagem, solta o mouse e permite arrumar as capturas ali mesmo. Pressione de novo ou Esc para voltar."
+    },
+    "hide": {
+      "title": "Ocultar ou mostrar o overlay",
+      "description": "Tira o overlay da frente e volta a mostrá-lo. A nota fixada tem o próprio atalho."
+    },
+    "screenshot": {
+      "title": "Captura",
+      "description": "Captura o jogo e junta a imagem à sessão."
+    },
+    "quickJournal": {
+      "title": "Arquivar a última captura",
+      "description": "Logo depois de uma captura ou de um clipe, abre-o sobre o jogo para escolher o que vira: entrada de diário ou marco."
+    },
+    "pause": {
+      "title": "Pausar ou retomar",
+      "description": "Para o relógio sem terminar a sessão."
+    },
+    "stop": {
+      "title": "Terminar a sessão",
+      "description": "Traz o LastSave para a frente e pergunta antes de terminar algo."
+    },
+    "clip": {
+      "title": "Clipe dos últimos segundos",
+      "description": "Pede à Game Bar ou à NVIDIA a repetição que tem guardada."
+    },
+    "record": {
+      "title": "Gravar",
+      "description": "Inicia e para uma gravação com a ferramenta de captura."
+    },
+    "padModifier": "View",
+    "padCaptureDelay": {
+      "title": "Atraso da captura no controle",
+      "description": "Uma captura por combinação do controle espera este tempo, para fechar o que a combinação abriu no jogo. Repetir a combinação captura na hora. Gravações e teclado nunca esperam.",
+      "keywords": "controle comando atraso contagem regressiva cronômetro temporizador captura menu mapa controller delay",
+      "off": "Não",
+      "seconds_one": "{{count}} s",
+      "seconds_many": "{{count}} s",
+      "seconds_other": "{{count}} s"
+    },
+    "notebook": {
+      "title": "Caderno",
+      "description": "Abre o caderno do jogo enquanto se joga. O mesmo atalho, ou Esc, volta ao jogo."
+    },
+    "noteHide": {
+      "title": "Ocultar ou mostrar a nota fixada",
+      "description": "Tira da frente a nota fixada sobre o jogo e volta a mostrá-la onde estava. Continua fixada."
+    }
+  },
+  "games": {
+    "title": "Jogos e procura",
+    "subtitle": "O que o LastSave lê neste PC quando procura os jogos.",
+    "lookupFolders": {
+      "title": "Pastas de procura do Windows",
+      "description": "Mais pastas onde procurar atalhos e executáveis de jogos do Windows, além da Área de Trabalho, do menu Iniciar e das pastas dos launchers.",
+      "keywords": "procurar, pesquisar, analisar, pastas, caminhos, atalhos, scan"
+    },
+    "startupCheck": {
+      "title": "Procurar ao iniciar",
+      "description": "Uma vez por dia, na primeira vez que o LastSave abre, procura jogos que ainda não estão na biblioteca. Só avisa quando encontra algo novo.",
+      "keywords": "jogos novos, procurar, inicialização, automático"
+    },
+    "groups": {
+      "storeSync": "Horas das lojas"
+    },
+    "steamSync": {
+      "title": "Steam",
+      "description": "Mantém as horas de cada jogo da Steam em dia com a conta. Um jogo desligado à mão continua desligado.",
+      "keywords": "sincronização automática, sincronizar, tempo de jogo, horas, steam, auto-sync, sync"
+    },
+    "epicSync": {
+      "title": "Epic Games",
+      "description": "Mantém as horas de cada jogo da Epic em dia com a conta. Um jogo desligado à mão continua desligado.",
+      "keywords": "sincronização automática, sincronizar, tempo de jogo, horas, epic, auto-sync, sync"
+    },
+    "xboxSync": {
+      "title": "Xbox",
+      "description": "Mantém as horas de cada jogo do Xbox em dia com a conta. Um jogo desligado à mão continua desligado.",
+      "keywords": "sincronização automática, sincronizar, tempo de jogo, horas, xbox, microsoft store, auto-sync, sync"
+    },
+    "gogSync": {
+      "title": "GOG",
+      "description": "Mantém as horas de cada jogo da GOG em dia com a conta. Um jogo desligado à mão continua desligado.",
+      "keywords": "sincronização automática, sincronizar, tempo de jogo, horas, gog, auto-sync, sync"
+    },
+    "storeSync": {
+      "summary_one": "Ligado em {{on}} de {{count}} jogo",
+      "summary_many": "Ligado em {{on}} de {{count}} jogos",
+      "summary_other": "Ligado em {{on}} de {{count}} jogos",
+      "noGames": "Ainda não há jogos de {{store}} na biblioteca",
+      "turnedOn": "As horas voltam a sincronizar: {{store}}",
+      "turnedOff": "As horas já não sincronizam: {{store}}",
+      "failed": "Não foi possível mudar a sincronização de horas. Tente de novo.",
+      "off": "Desligado: {{games}}",
+      "stillOff_one": "{{games}} continua desligado, como estava.",
+      "stillOff_many": "Continuam desligados, como estavam: {{games}}.",
+      "stillOff_other": "Continuam desligados, como estavam: {{games}}.",
+      "includeOff_one": "Ligar também",
+      "includeOff_many": "Ligar também",
+      "includeOff_other": "Ligar também",
+      "allOn": "Todos os jogos sincronizam agora as horas: {{store}}"
+    },
+    "configure": "Configurar",
+    "foldersSaved": "Pastas de procura do Windows guardadas.",
+    "foldersRestored": "Pastas de procura do Windows restauradas."
+  },
+  "emulators": {
+    "title": "Emuladores",
+    "subtitle": "Os emuladores com que o LastSave abre as ROMs, e onde encontra essas ROMs.",
+    "romSetup": {
+      "title": "Emuladores e pastas de ROMs",
+      "description": "Indique ao LastSave o executável de cada emulador e as pastas das ROMs dele.",
+      "keywords": "roms, retroarch, cores, emulação, emulador, pcsx2, dolphin, rpcs3, duckstation, ppsspp, bios, sistemas"
+    },
+    "configure": "Configurar",
+    "summary_one": "{{count}} emulador configurado",
+    "summary_many": "{{count}} de emuladores configurados",
+    "summary_other": "{{count}} emuladores configurados",
+    "romPaths_zero": "Nenhum caminho de ROMs",
+    "romPaths_one": "{{count}} caminho de ROMs",
+    "romPaths_many": "{{count}} de caminhos de ROMs",
+    "romPaths_other": "{{count}} caminhos de ROMs",
+    "empty": "Nenhum emulador configurado",
+    "retroAchievements": {
+      "title": "RetroAchievements",
+      "description": "As conquistas dos jogos emulados, lidas com a chave da conta de retroachievements.org.",
+      "keywords": "retroachievements, conquistas, achievements, ra, cheevos, retroarch, pcsx2, emulado, emulados"
+    },
+    "groups": {
+      "retroAchievements": "RetroAchievements"
+    }
+  },
+  "art": {
+    "title": "Arte",
+    "subtitle": "Os banners e logos que o LastSave mostra para os jogos.",
+    "heroes": {
+      "title": "Banners do SteamGridDB",
+      "description": "Arte larga atrás de cada jogo, da comunidade do SteamGridDB ou da loja da Steam. Desativado, os jogos usam a arte do catálogo. A escolha de cada jogo (Opções → Arte) vem primeiro.",
+      "keywords": "banner, hero, fundo, arte, imagem, steamgriddb, steam, igdb, wallpaper, papel de parede"
+    },
+    "logos": {
+      "title": "Logos dos jogos",
+      "description": "O logo de cada jogo no lugar do nome em texto, do SteamGridDB ou da Steam. A escolha de cada jogo (Opções → Arte) vem primeiro.",
+      "keywords": "logo, logotipo, título, nome, arte, steamgriddb, steam"
+    },
+    "visitSteamGridDb": "Visitar o SteamGridDB",
+    "credit": "Os banners e logos vêm do <brand>SteamGridDB</brand>, onde a comunidade os cria e compartilha, e da arte da loja da Steam. O LastSave é independente, sem vínculo nem aval do SteamGridDB, da Valve ou dos estúdios e editoras dos jogos."
+  },
+  "data": {
+    "title": "Dados",
+    "subtitle": "Onde ficam os dados, e como apagá-los.",
+    "groups": {
+      "storage": "Armazenamento",
+      "backups": "Cópias de segurança",
+      "sharing": "Compartilhar",
+      "danger": "Zona de perigo"
+    },
+    "loading": "Carregando…",
+    "openFolder": "Abrir",
+    "database": {
+      "title": "Base de dados",
+      "description": "Onde fica a base de dados SQLite local.",
+      "keywords": "sqlite, base de dados, banco de dados, arquivo, ficheiro, caminho, cópia de segurança, backup"
+    },
+    "mediaFolder": {
+      "title": "Pasta de capturas",
+      "description": "Onde ficam capturas, clipes, imagens das anotações e cartões. A base de dados da biblioteca não muda de lugar.",
+      "keywords": "mídia, média, multimédia, media, pasta, disco, unidade, capturas, clipes, vídeos, armazenamento, espaço, mover, local, caminho",
+      "change": "Mudar…",
+      "useDefault": "Usar a padrão",
+      "open": "Abrir a pasta de capturas",
+      "moveHere": "Mover tudo para cá",
+      "unavailable": "Indisponível. O que for novo fica na pasta padrão até ela voltar.",
+      "others": "Também há capturas anteriores em",
+      "otherUnavailable": "Indisponível",
+      "locate": "Localizar…",
+      "pickTitle": "Escolha uma pasta para as capturas",
+      "locateTitle": "Onde está esta pasta agora?",
+      "chosen": "O que for novo vai ser guardado nesta pasta.",
+      "located": "Encontrada. Essas capturas voltam a aparecer.",
+      "dialog": {
+        "title": "Guardar as capturas novas aqui?",
+        "message": "As novas capturas, clipes, imagens e cartões para compartilhar vão ser guardados em {{folder}}.",
+        "stays": "O que já existe fica onde está e continua visível nas anotações.",
+        "movable_one": "Há {{size}} de capturas em outras pastas ({{count}} item). Também podem ser movidas para cá.",
+        "movable_many": "Há {{size}} de capturas em outras pastas ({{count}} de itens). Também podem ser movidas para cá.",
+        "movable_other": "Há {{size}} de capturas em outras pastas ({{count}} itens). Também podem ser movidas para cá.",
+        "noSpace": "Este disco tem {{free}} livres, o que não chega para mover tudo.",
+        "onlyNew": "Só as novas",
+        "moveAll": "Mover tudo para cá",
+        "confirm": "Usar esta pasta",
+        "moveTitle": "Mover tudo para cá?",
+        "moveMessage_one": "{{size}} em {{count}} item vai ser copiado para {{folder}}, verificado e depois removido de onde está agora.",
+        "moveMessage_many": "{{size}} em {{count}} de itens vão ser copiados para {{folder}}, verificados e depois removidos de onde estão agora.",
+        "moveMessage_other": "{{size}} em {{count}} itens vão ser copiados para {{folder}}, verificados e depois removidos de onde estão agora.",
+        "moveSafe": "Nada muda até tudo estar copiado. É possível pausar ou cancelar a qualquer momento, e se o LastSave fechar, continua na próxima vez."
+      },
+      "move": {
+        "copying": "Movendo as capturas",
+        "paused": "Transferência em pausa",
+        "finishing": "Verificando as cópias",
+        "cleanup": "Esvaziando a pasta antiga",
+        "done": "Todas as capturas estão agora nesta pasta.",
+        "cancelled": "Transferência cancelada. As capturas ficaram onde estavam.",
+        "bytes": "{{done}} de {{total}}",
+        "files_one": "{{done}} de {{count}} item",
+        "files_many": "{{done}} de {{count}} de itens",
+        "files_other": "{{done}} de {{count}} itens",
+        "etaSoon": "Falta menos de um minuto",
+        "eta": "Faltam cerca de {{duration}}",
+        "pause": "Pausar",
+        "resume": "Retomar",
+        "cancel": "Cancelar",
+        "dismiss": "Fechar",
+        "retry": "Tentar de novo",
+        "failed": {
+          "noSpace": "Sem espaço: a transferência precisa de {{size}} livres nesse disco. Nada foi alterado.",
+          "conflict": "Esta pasta já tem outro item com o mesmo nome, por isso a transferência parou. Nada foi alterado.",
+          "copyFailed": "Não foi possível copiar alguns itens. Nada foi alterado. Tente de novo.",
+          "destinationMissing": "A pasta já não está disponível. Conecte o disco de novo e tente outra vez. Nada foi alterado."
+        }
+      },
+      "refusal": {
+        "notWritable": "O LastSave não consegue guardar nada nessa pasta.",
+        "insideAppData": "Essa pasta fica dentro dos dados do próprio LastSave. Escolha outra.",
+        "nested": "Essa pasta fica dentro de outra pasta de capturas, ou contém uma. Escolha outra.",
+        "moveRunning": "Espere a transferência terminar, ou cancele-a primeiro.",
+        "sessionLive": "Termine primeiro a sessão em curso.",
+        "importRunning": "Ainda há uma importação em curso. Deixe-a terminar primeiro.",
+        "alreadyRunning": "Já há uma transferência em curso.",
+        "nothingToMove": "Não há nada para mover. Todas as capturas já estão aqui.",
+        "notRecognized": "Essa pasta não parece ser esta pasta de capturas. Escolha a pasta que foi movida."
+      },
+      "failed": "Não funcionou. Tente de novo."
+    },
+    "local": {
+      "title": "Armazenamento de dados",
+      "description": "Onde ficam os dados.",
+      "badge": "Só local"
+    },
+    "backups": {
+      "title": "Restaurar uma cópia",
+      "description": "O LastSave guarda uma cópia da biblioteca antes de cada atualização e uma vez por dia, aqui no PC.",
+      "keywords": "cópia de segurança, cópia, backup, restaurar, desfazer, recuperar, reverter, atualização",
+      "empty": "Ainda não há cópias",
+      "action": "Restaurar",
+      "restoring": "Reiniciando…",
+      "openFolder": "Abrir a pasta das cópias",
+      "kind": {
+        "update": "Antes de atualizar a partir da {{version}}",
+        "updateUnknown": "Antes de uma atualização",
+        "daily": "Cópia diária",
+        "beforeRestore": "Antes de restaurar"
+      },
+      "confirmTitle": "Restaurar esta cópia?",
+      "confirmMessage": "O LastSave vai reiniciar com a biblioteca como estava em {{date}}.",
+      "replaces": "Tudo o que foi feito depois é substituído: jogos, anotações, sessões e ajustes.",
+      "keeps": "Antes, a biblioteca atual é guardada como cópia, para poder voltar a ela.",
+      "media": "As capturas e os clipes ficam no disco como estão agora.",
+      "refusal": {
+        "missing": "Essa cópia já não existe.",
+        "invalid": "Essa cópia não pode ser lida, por isso não foi restaurada.",
+        "tooNew": "Essa cópia é de um LastSave mais recente. Atualize o LastSave para restaurá-la."
+      },
+      "failed": "Não foi possível restaurar a cópia."
+    },
+    "igdbCache": {
+      "title": "Cache do IGDB",
+      "description": "Apaga do cache os carrosséis, o seletor e os detalhes do IGDB.",
+      "keywords": "cache, igdb, atualizar, capas",
+      "action": "Limpar cache do IGDB",
+      "clearing": "Limpando…",
+      "cleared_one": "{{count}} item em cache do IGDB apagado.",
+      "cleared_many": "{{count}} de itens em cache do IGDB apagados.",
+      "cleared_other": "{{count}} itens em cache do IGDB apagados.",
+      "empty": "Não havia nada do IGDB em cache.",
+      "failed": "Não foi possível limpar os dados do IGDB em cache."
+    },
+    "usageCounts": {
+      "title": "Contar esta instalação",
+      "description": "Junta um ID anônimo aos pedidos de dados e arte de jogos do LastSave, para contarmos as instalações e encontrarmos problemas. A biblioteca e a atividade nunca são enviadas.",
+      "keywords": "telemetria, análises, uso, estatísticas, privacidade, anônimo, anónimo, id, rastreamento, desativar, telemetry, analytics"
+    },
+    "resetLibrary": {
+      "title": "Reiniciar a biblioteca",
+      "description": "Apaga cada jogo, anotação, sessão, nota, captura e estante, e deixa o LastSave como no dia da instalação, com o perfil.",
+      "keywords": "recomeçar, começar de novo, apagar, apagar biblioteca, esvaziar, limpar, reset",
+      "action": "Reiniciar a biblioteca",
+      "confirmTitle": "Reiniciar a biblioteca?",
+      "confirmMessage": "Isto não pode ser desfeito. O LastSave reinicia a janela quando terminar.",
+      "keeps": "Mantidos: o perfil e o nome de jogador, cada ajuste destas páginas e as conexões com Steam, Epic e Xbox.",
+      "removes": "Apagados: os jogos, anotações, sessões, entradas de diário, marcos, capturas, clipes e estantes.",
+      "acknowledge": "Entendo que isto não pode ser desfeito.",
+      "done_one": "Biblioteca reiniciada: {{count}} linha removida.",
+      "done_many": "Biblioteca reiniciada: {{count}} de linhas removidas.",
+      "done_other": "Biblioteca reiniciada: {{count}} linhas removidas.",
+      "failed": "Não foi possível reiniciar a biblioteca."
+    },
+    "clearEverything": {
+      "title": "Apagar tudo",
+      "description": "Apaga a base de dados inteira, o perfil e tudo o que foi guardado, e reinicia o LastSave como uma instalação nova.",
+      "keywords": "restaurar de fábrica, repor, desinstalar, apagar, começar do zero, factory reset",
+      "action": "Apagar tudo",
+      "confirmTitle": "Apagar tudo e começar do zero?",
+      "confirmMessage": "O LastSave vai fechar, apagar os dados dele e abrir de novo na página de boas-vindas.",
+      "removes": "Apagados: o perfil, a biblioteca, cada ajuste, as conexões com Steam, Epic e Xbox, cada captura e clipe que o LastSave guarda, e as cópias de segurança.",
+      "acknowledge": "Entendo que isto apaga tudo, incluindo o meu perfil.",
+      "failed": "O LastSave não conseguiu apagar os dados."
+    },
+    "refusal": {
+      "sessionLive": "Termine primeiro a sessão em curso: ainda não foi guardada.",
+      "importRunning": "Ainda há uma importação em curso. Deixe-a terminar primeiro.",
+      "mediaMoving": "A transferência das capturas está em curso. Espere que termine, ou cancele-a primeiro."
+    }
+  },
+  "about": {
+    "title": "Sobre e ajuda",
+    "subtitle": "Que versão é esta, e onde obter ajuda.",
+    "groups": {
+      "help": "Ajuda",
+      "legal": "Legal",
+      "credits": "Créditos"
+    },
+    "loading": "Carregando…",
+    "versionPrefix": "v{{version}}",
+    "legalVersion": "v{{version}}",
+    "readDocument": "Ler",
+    "application": {
+      "title": "Programa",
+      "description": "Nome e versão do programa.",
+      "keywords": "novidades, notas da versão, o que há de novo, versão, build, changelog, aplicativo, aplicação, app"
+    },
+    "updates": {
+      "title": "Atualizações",
+      "description": "As atualizações chegam em segundo plano e entram no próximo reinício.",
+      "keywords": "atualizar, atualização, versão, upgrade, mais recente, update"
+    },
+    "autoDownload": {
+      "title": "Downloads automáticos",
+      "description": "Obtém as atualizações em segundo plano.",
+      "keywords": "download, transferência, obter, automático, segundo plano, dados"
+    },
+    "feedback": {
+      "title": "Bugs e sugestões",
+      "description": "Conte um problema, deixe um comentário ou sugira uma ideia.",
+      "keywords": "bug, erro, relatar, reportar, ideia, sugestão, suporte, comentário, feedback"
+    },
+    "community": {
+      "title": "Comunidade",
+      "description": "Obtenha ajuda e acompanhe o desenvolvimento no Discord.",
+      "keywords": "discord, chat, ajuda, comunidade"
+    },
+    "logs": {
+      "title": "Logs",
+      "description": "Onde o LastSave escreve o log de diagnóstico.",
+      "keywords": "diagnóstico, registro, registo, arquivo de registro, logs, problemas, resolução de problemas"
+    },
+    "terms": {
+      "title": "Termos de uso"
+    },
+    "privacy": {
+      "title": "Política de privacidade"
+    },
+    "translations": {
+      "title": "Traduções",
+      "description": "O LastSave no idioma de cada um, feito por quem o traduz.",
+      "keywords": "créditos, tradutores, traduzir, idioma, idiomas, colaboradores, translators",
+      "action": "Ver créditos",
+      "dialog": {
+        "title": "Créditos da tradução",
+        "subtitle": "As pessoas por trás de cada idioma do LastSave.",
+        "source": "Original",
+        "official": "Oficial",
+        "community": "Comunidade",
+        "github": "Abrir {{login}} no GitHub",
+        "footer": "Qualquer idioma pode ser melhorado, no GitHub ou com o Language Studio.",
+        "help": "Ajudar a traduzir",
+        "helpHint": "Abre o guia de tradução no GitHub"
+      }
+    },
+    "igdb": {
+      "title": "IGDB",
+      "description": "Informação dos jogos, capas e capturas.",
+      "keywords": "créditos, atribuição, igdb, metadados, capas, dados"
+    },
+    "steamgriddb": {
+      "title": "SteamGridDB",
+      "description": "Banners e logos criados e compartilhados pela comunidade, junto com a arte da loja da Steam.",
+      "keywords": "créditos, atribuição, steamgriddb, steam, arte, banners, logos"
+    },
+    "retroachievements": {
+      "title": "RetroAchievements",
+      "description": "Conquistas para jogos clássicos, criadas pela comunidade.",
+      "keywords": "créditos, atribuição, retroachievements, conquistas, retrô, emuladores, credits, achievements"
+    },
+    "visitProvider": "Visitar {{name}}",
+    "visit": "Visitar"
+  },
+  "support": {
+    "title": "Apoiar o LastSave",
+    "subtitle": "Grátis, feito por uma só pessoa e mantido por quem o usa.",
+    "groups": {
+      "spread": "Ajude a divulgar"
+    },
+    "tip": {
+      "title": "Gosta do LastSave?",
+      "description": "Feito por uma só pessoa, uma atualização de cada vez. Se ajuda a terminar o backlog ou a reviver os jogos favoritos, uma assinatura mensal ou uma contribuição única mantém o projeto vivo e significa muito.",
+      "keywords": "doar, doação, gorjeta, contribuição, café, pague-me um café, buy me a coffee, apoiar, patrocinar, patreon, ko-fi, dinheiro, contribuir, ajudar o desenvolvedor, donate, tip",
+      "action": "Apoiar o LastSave",
+      "oneTime": "Contribuição única",
+      "via": "Abre {{membership}} ou {{tip}} no navegador"
+    },
+    "star": {
+      "title": "Dar uma estrela no GitHub",
+      "description": "Uma estrela ajuda outros jogadores a encontrar o LastSave.",
+      "keywords": "github, estrela, repositório, compartilhar, star",
+      "action": "Estrela no GitHub"
+    },
+    "discord": {
+      "title": "Entrar na comunidade",
+      "description": "Falar de jogos, compartilhar ideias e ajudar a decidir o que vem a seguir.",
+      "keywords": "discord, comunidade, chat, servidor"
+    },
+    "follow": {
+      "title": "Acompanhar as novidades",
+      "description": "Notícias, primeiras imagens e o que vem a seguir.",
+      "keywords": "redes, redes sociais, x, twitter, bluesky, instagram, threads, youtube, tiktok, twitch, reddit, site, website, social",
+      "open": "LastSave em {{network}}"
+    }
+  },
+  "closeBehavior": {
+    "dialog": {
+      "title": "Manter o LastSave aberto?",
+      "description": "Só consegue acompanhar as sessões enquanto está aberto. Ao minimizar, fica junto ao relógio.",
+      "minimize": "Minimizar",
+      "quit": "Fechar de vez",
+      "hint": "Pode mudar isto depois em Ajustes."
+    },
+    "tray": {
+      "open": "Abrir o LastSave",
+      "quit": "Sair do LastSave",
+      "playing": "Jogando {{title}}",
+      "paused": "Em pausa: {{title}}"
+    }
+  }
+}

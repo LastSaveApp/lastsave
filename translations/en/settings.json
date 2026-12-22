@@ -286,15 +286,15 @@
     },
     "hide": {
       "title": "Hide or show the overlay",
-      "description": "Takes the overlay off the screen, pill included, and brings it back."
+      "description": "Takes the overlay off the screen and brings it back. The pinned note has its own shortcut."
     },
     "screenshot": {
       "title": "Screenshot",
       "description": "Captures the game and keeps it with the session."
     },
     "quickJournal": {
-      "title": "Add a note",
-      "description": "Opens the one-line note on the overlay. Pressed right after a capture, it files that capture instead."
+      "title": "File the last capture",
+      "description": "Right after a screenshot or a clip, opens it over the game to choose what it becomes: a journal entry or a milestone."
     },
     "pause": {
       "title": "Pause or resume",
@@ -320,6 +320,14 @@
       "off": "Off",
       "seconds_one": "{{count}} s",
       "seconds_other": "{{count}} s"
+    },
+    "notebook": {
+      "title": "Notebook",
+      "description": "Opens the game's notebook while you play. Press it again, or Escape, to go back to the game."
+    },
+    "noteHide": {
+      "title": "Hide or show the pinned note",
+      "description": "Takes the note pinned over the game out of the way and brings it back where it was. It stays pinned."
     }
   },
   "games": {
@@ -334,6 +342,43 @@
       "title": "Check on startup",
       "description": "Once a day, the first time LastSave opens, look for games you don't have yet. It only tells you when it finds something new.",
       "keywords": "new games, launch, automatic"
+    },
+    "groups": {
+      "storeSync": "Store hours"
+    },
+    "steamSync": {
+      "title": "Steam",
+      "description": "Keep each Steam game's hours in step with your Steam account. A game you turn off yourself stays off.",
+      "keywords": "auto-sync, sync, playtime, hours, steam"
+    },
+    "epicSync": {
+      "title": "Epic Games",
+      "description": "Keep each Epic game's hours in step with your Epic account. A game you turn off yourself stays off.",
+      "keywords": "auto-sync, sync, playtime, hours, epic"
+    },
+    "xboxSync": {
+      "title": "Xbox",
+      "description": "Keep each Xbox game's hours in step with your Xbox account. A game you turn off yourself stays off.",
+      "keywords": "auto-sync, sync, playtime, hours, xbox, microsoft store"
+    },
+    "gogSync": {
+      "title": "GOG",
+      "description": "Keep each GOG game's hours in step with your GOG account. A game you turn off yourself stays off.",
+      "keywords": "auto-sync, sync, playtime, hours, gog"
+    },
+    "storeSync": {
+      "summary_one": "On for {{on}} of {{count}} game",
+      "summary_other": "On for {{on}} of {{count}} games",
+      "noGames": "No {{store}} games in your library yet",
+      "turnedOn": "Hours sync with {{store}} again",
+      "turnedOff": "Hours no longer sync with {{store}}",
+      "failed": "Couldn't change hours sync. Try again.",
+      "off": "Off for {{games}}",
+      "stillOff_one": "{{games}} stays off, as you left it.",
+      "stillOff_other": "These stay off, as you left them: {{games}}.",
+      "includeOff_one": "Turn it on too",
+      "includeOff_other": "Turn them on too",
+      "allOn": "Every {{store}} game syncs its hours now"
     },
     "configure": "Configure",
     "foldersSaved": "Windows lookup folders saved.",
@@ -631,10 +676,11 @@
     },
     "tip": {
       "title": "Enjoying LastSave?",
-      "description": "It's built by one developer, one update at a time. If it's helping you finish your backlog or relive the games you love, a tip keeps development moving, and means a lot to the person behind it.",
+      "description": "It's built by one developer, one update at a time. If it's helping you finish your backlog or relive the games you love, a monthly membership or a one-time tip keeps development moving, and means a lot to the person behind it.",
       "keywords": "donate, donation, tip, coffee, buy me a coffee, extra life, sponsor, patreon, ko-fi, money, contribute, help the developer",
-      "action": "Support LastSave",
-      "via": "Opens {{platform}} in your browser"
+      "action": "Become a supporter",
+      "oneTime": "One-time tip",
+      "via": "Opens {{membership}} or {{tip}} in your browser"
     },
     "star": {
       "title": "Star it on GitHub",

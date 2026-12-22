@@ -13,7 +13,7 @@
       "description": "Gram obecnie"
     },
     "paused": {
-      "label": "Wstrzymana",
+      "label": "Wstrzymane",
       "description": "Czasowo wstrzymana"
     },
     "played": {
@@ -74,6 +74,7 @@
     "base": "Gra główna",
     "dlc": "Dodatek",
     "expansion": "Rozszerzenie",
+    "mod": "Mod",
     "dlcOrExpansion": "Dodatek / rozszerzenie",
     "attachedContent": "Dołączona zawartość",
     "included": "W pakiecie"
@@ -81,62 +82,72 @@
   "achievements": {
     "trophy": {
       "label": "Trofeum",
-      "chip": "Osiągnięcie: Trofeum",
+      "chip": "Wydarzenie: Trofeum",
       "description": "Ważny etap, osiągnięcie lub zdobyte trofeum."
     },
     "boss_combat": {
-      "label": "Walka z bossem",
-      "chip": "Osiągnięcie: Boss",
-      "description": "Trudna walka, pokonanie potwora lub wyzwanie bojowe."
+      "label": "Boss",
+      "chip": "Wydarzenie: Boss",
+      "description": "Boss, którego spotkałeś lub pokonałeś, ukończony loch."
     },
-    "dungeon": {
-      "label": "Poziom",
-      "chip": "Osiągnięcie: Poziom",
-      "description": "Loch, rajd, poziom lub trudny obszar."
+    "upgrade": {
+      "label": "Ulepszenie",
+      "chip": "Wydarzenie: Ulepszenie",
+      "description": "Nowa umiejętność, więcej zdrowia, lepszy silnik."
     },
     "treasure_loot": {
-      "label": "Skarb",
-      "chip": "Osiągnięcie: Łup",
-      "description": "Ukryty szczegół, tajemnica lub nieoczekiwane odkrycie."
+      "label": "Przedmiot",
+      "chip": "Osiągnięcie: Przedmiot",
+      "description": "Coś, co zdobyłeś: skarb, broń, zbroja, samochód, karta."
     },
     "easter_egg_secret": {
-      "label": "Smaczek",
-      "chip": "Osiągnięcie: Sekret",
+      "label": "Sekret",
+      "chip": "Wydarzenie: Sekret",
       "description": "Ukryty szczegół, nawiązanie kulturowe lub odkrycie tajemnicy."
     },
     "record_high_score": {
       "label": "Rekord",
-      "chip": "Osiągnięcie: Rekord",
-      "description": "Czas przejścia, wysoki wynik, seria sukcesów lub własny rekord."
+      "chip": "Wydarzenie: Rekord",
+      "description": "Najlepszy czas, wysoki wynik, seria lub pokonane wyzwanie."
     },
     "rank_level": {
-      "label": "Ranga / Poziom",
-      "chip": "Osiągnięcie: Ranga",
+      "label": "Ranga / Poz.",
+      "chip": "Wydarzenie: Ranga",
       "description": "Maksymalny poziom postaci, miejsce w rankingu lub ranga w rywalizacji."
     },
-    "upgrade": {
-      "label": "Ulepszenie",
-      "chip": "Osiągnięcie: Ulepszenie",
-      "description": "Nowa umiejętność, broń, narzędzie lub zestaw umiejętności zmieniający sposób gry."
-    },
     "chapter": {
-      "label": "Rozdział",
-      "chip": "Osiągnięcie: Rozdział",
-      "description": "Ukończony rozdział, akt, świat lub etap gry."
-    },
-    "challenge": {
-      "label": "Wyzwanie",
-      "chip": "Osiągnięcie: Wyzwanie",
-      "description": "Ukończenie gry w trudniejszy sposób: bez otrzymania obrażeń, na najwyższym poziomie trudności lub bez utraty życia."
+      "label": "Zadanie",
+      "chip": "Osiągnięcie: Zadanie",
+      "description": "Ukończone zadanie, rozdział lub zlecenie."
     },
     "discovery": {
-      "label": "Odkrycie",
-      "chip": "Osiągnięcie: Odkrycie",
-      "description": "Odkryte miejsce: nowy region, charakterystyczny punkt lub cała mapa."
+      "label": "Obszar",
+      "chip": "Osiągnięcie: Obszar",
+      "description": "Strefa, loch, świat lub planeta, do której dotarłeś."
+    },
+    "character": {
+      "label": "Postać",
+      "chip": "Osiągnięcie: Postać",
+      "description": "Ktoś, kogo poznałeś, zwerbowałeś lub odblokowałeś."
+    },
+    "moment": {
+      "label": "Moment",
+      "chip": "Osiągnięcie: Moment",
+      "description": "Scena, która zapadła w pamięć: odkrycie, zwrot akcji."
+    },
+    "choice": {
+      "label": "Wybór",
+      "chip": "Osiągnięcie: Wybór",
+      "description": "Twój wybór, który zmienił historię."
+    },
+    "ending": {
+      "label": "Zakończenie",
+      "chip": "Osiągnięcie: Zakończenie",
+      "description": "Zakończenie: prawdziwe, sekretne, zakończenie B."
     },
     "other": {
       "label": "Inne",
-      "chip": "Osiągnięcie: Inne",
+      "chip": "Wydarzenie: Inne",
       "description": "Wszystko, co warte zapamiętania."
     }
   },
@@ -150,9 +161,13 @@
   },
   "scanWarnings": {
     "already_in_library": "Już znajduje się w bibliotece",
+    "no_catalog_match": "Nie zidentyfikowano",
+    "catalog_lookup_failed": "Nie udało się połączyć z katalogiem, aby sprawdzić tę pozycję",
     "shortcut_missing": "Nie znaleziono skrótu",
     "executable_missing": "Nie znaleziono pliku wykonywalnego",
     "emulator_unresolved": "Nie można odnaleźć pliku wykonywalnego emulatora.",
+    "parent_unresolved": "Nie udało się rozpoznać gry głównej",
+    "disc_incomplete": "Niekompletna płyta: brakuje danych wymienionych w pliku .cue.",
     "launcher_without_executable": "Znaleziono przez launcher, bez pliku wykonywalnego.",
     "found_on_multiple_stores": "Dostępna w kilku sklepach",
     "in_bundle": "Z pakietu - dodaj tylko gdy masz osobną kopię"

@@ -1,0 +1,515 @@
+{
+  "title": "Biblioteca",
+  "installState": {
+    "installed": "Instalado",
+    "notInstalled": "Não instalado",
+    "missing": "Não está neste PC",
+    "offline": "Unidade desconectada",
+    "startupToast_one": "{{count}} jogo já não está neste PC.",
+    "startupToast_many": "{{count}} jogos já não estão neste PC.",
+    "startupToast_other": "{{count}} jogos já não estão neste PC.",
+    "review": "Revisar",
+    "storeUninstalled": {
+      "single": "{{title}} foi desinstalado",
+      "singleDetail": "Os caminhos antigos foram limpos.",
+      "many_one": "{{count}} jogo foi desinstalado",
+      "many_many": "{{count}} jogos foram desinstalados",
+      "many_other": "{{count}} jogos foram desinstalados",
+      "more_one": "mais {{count}}",
+      "more_many": "mais {{count}}",
+      "more_other": "mais {{count}}"
+    },
+    "markUninstalled": {
+      "title_one": "Marcar como desinstalado?",
+      "title_many": "Marcar {{count}} jogos como desinstalados?",
+      "title_other": "Marcar {{count}} jogos como desinstalados?",
+      "message_one": "O LastSave esquece onde estavam os arquivos em falta deste jogo, que passa a aparecer como não instalado. As sessões, as anotações e o estado ficam. É possível definir um caminho de novo a qualquer momento em Editar.",
+      "message_many": "O LastSave esquece onde estavam os arquivos em falta destes jogos, que passam a aparecer como não instalados. As sessões, as anotações e o estado ficam. Os caminhos que ainda estão no PC, ou numa unidade desconectada, ficam como estão.",
+      "message_other": "O LastSave esquece onde estavam os arquivos em falta destes jogos, que passam a aparecer como não instalados. As sessões, as anotações e o estado ficam. Os caminhos que ainda estão no PC, ou numa unidade desconectada, ficam como estão.",
+      "confirm": "Marcar como desinstalado",
+      "confirmBusy": "Marcando…",
+      "done_one": "{{count}} jogo marcado como desinstalado.",
+      "done_many": "{{count}} jogos marcados como desinstalados.",
+      "done_other": "{{count}} jogos marcados como desinstalados.",
+      "skipped_one": "{{count}} jogo ficou como estava: os arquivos voltaram ou a unidade não está conectada.",
+      "skipped_many": "{{count}} jogos ficaram como estavam: os arquivos voltaram ou a unidade não está conectada.",
+      "skipped_other": "{{count}} jogos ficaram como estavam: os arquivos voltaram ou a unidade não está conectada.",
+      "error": "Não foi possível marcar estes jogos como desinstalados."
+    }
+  },
+  "subtitle": {
+    "collection": {
+      "games_zero": "Nenhum jogo na coleção",
+      "games_one": "{{count}} jogo na coleção",
+      "games_many": "{{count}} jogos na coleção",
+      "games_other": "{{count}} jogos na coleção",
+      "gamesFiltered_zero": "{{filtered}} de {{count}} jogos na coleção",
+      "gamesFiltered_one": "{{filtered}} de {{count}} jogo na coleção",
+      "gamesFiltered_many": "{{filtered}} de {{count}} jogos na coleção",
+      "gamesFiltered_other": "{{filtered}} de {{count}} jogos na coleção",
+      "items_zero": "Nenhum item na coleção",
+      "items_one": "{{count}} item na coleção",
+      "items_many": "{{count}} itens na coleção",
+      "items_other": "{{count}} itens na coleção",
+      "itemsFiltered_zero": "{{filtered}} de {{count}} itens na coleção",
+      "itemsFiltered_one": "{{filtered}} de {{count}} item na coleção",
+      "itemsFiltered_many": "{{filtered}} de {{count}} itens na coleção",
+      "itemsFiltered_other": "{{filtered}} de {{count}} itens na coleção"
+    },
+    "shelf": {
+      "games_zero": "Nenhum jogo nesta estante",
+      "games_one": "{{count}} jogo nesta estante",
+      "games_many": "{{count}} jogos nesta estante",
+      "games_other": "{{count}} jogos nesta estante",
+      "gamesFiltered_zero": "{{filtered}} de {{count}} jogos nesta estante",
+      "gamesFiltered_one": "{{filtered}} de {{count}} jogo nesta estante",
+      "gamesFiltered_many": "{{filtered}} de {{count}} jogos nesta estante",
+      "gamesFiltered_other": "{{filtered}} de {{count}} jogos nesta estante",
+      "items_zero": "Nenhum item nesta estante",
+      "items_one": "{{count}} item nesta estante",
+      "items_many": "{{count}} itens nesta estante",
+      "items_other": "{{count}} itens nesta estante",
+      "itemsFiltered_zero": "{{filtered}} de {{count}} itens nesta estante",
+      "itemsFiltered_one": "{{filtered}} de {{count}} item nesta estante",
+      "itemsFiltered_many": "{{filtered}} de {{count}} itens nesta estante",
+      "itemsFiltered_other": "{{filtered}} de {{count}} itens nesta estante"
+    }
+  },
+  "actions": {
+    "addGame": "Adicionar jogo",
+    "importGames": "Importar jogos",
+    "openImportOptions": "Abrir opções de importação direta",
+    "importInstalledGames": "Importar jogos instalados",
+    "importEmulatedGames": "Importar jogos emulados",
+    "importSteamGames": "Importar jogos da Steam",
+    "stopImportJob": "Parar importação",
+    "removeEntry": "Remover da biblioteca",
+    "removeFromShelf": "Remover da estante"
+  },
+  "order": {
+    "top": "Mandar para o topo",
+    "up": "Subir",
+    "down": "Descer",
+    "bottom": "Mandar para o fim"
+  },
+  "attachedMode": {
+    "contained": "Agrupado",
+    "separated": "Separado"
+  },
+  "importJob": {
+    "addingGames": "Adicionando jogos…",
+    "phase": {
+      "resolvingGames": "Identificando jogos",
+      "fetchingMetadata": "Obtendo dados",
+      "savingEntries": "Guardando jogos",
+      "attachingDlcs": "Associando DLCs",
+      "creatingLogs": "Criando anotações",
+      "cancelled": "Cancelada",
+      "failed": "Falhou",
+      "finishing": "Finalizando"
+    }
+  },
+  "bulk": {
+    "selectedCount_zero": "{{count}} selecionados",
+    "selectedCount_one": "{{count}} selecionado",
+    "selectedCount_many": "{{count}} selecionados",
+    "selectedCount_other": "{{count}} selecionados",
+    "selectAll": "Selecionar tudo",
+    "unselect": "Desmarcar",
+    "clear": "Limpar",
+    "status": "Estado",
+    "changeStatus": "Mudar estado",
+    "actions": "Ações",
+    "attachedContent": "Conteúdo adicional",
+    "launchOn": "Abrir o jogo: sim",
+    "launchOnHint": "Jogar abre e acompanha.",
+    "launchOff": "Abrir o jogo: não",
+    "launchOffHint": "Iniciar só conta o tempo.",
+    "markUninstalled": "Marcar como desinstalado",
+    "shelves": "Estantes",
+    "journeys": "Missões",
+    "noAttachedContent": "Nenhum conteúdo adicional na seleção.",
+    "noShelves": "Ainda não há estantes.",
+    "noJourneys": "Ainda não há missões."
+  },
+  "contextMenu": {
+    "bulkActions": "Ações em grupo",
+    "quickActions": "Ações rápidas",
+    "launchSettings": "Execução",
+    "launchPanelTitle": "Execução e acompanhamento",
+    "launchDisabledGlobally": "Iniciar jogos está desativado nos Ajustes.",
+    "order": "Ordem",
+    "current": "Atual",
+    "active": "Ativo"
+  },
+  "card": {
+    "selectCard": "Selecionar cartão",
+    "deselectCard": "Desmarcar cartão",
+    "addLog": "Anotar",
+    "moreActions": "Mais ações"
+  },
+  "list": {
+    "columns": {
+      "game": "Jogo",
+      "status": "Estado",
+      "platform": "Plataforma",
+      "totalPlaytime": "Tempo total",
+      "lastActivity": "Atividade",
+      "actions": "Ações"
+    },
+    "noMetadata": "Sem dados",
+    "selectRow": "Selecionar linha",
+    "deselectRow": "Desmarcar linha"
+  },
+  "board": {
+    "itemCount": "{{count}} itens",
+    "dropHere": "Soltar aqui",
+    "selection": "Seleção",
+    "cardCount": "{{count}} cartões",
+    "scrollLeft": "Colunas anteriores",
+    "scrollRight": "Colunas seguintes"
+  },
+  "grouping": {
+    "none": "Nenhum",
+    "status": "Estado",
+    "source": "Origem",
+    "genre": "Gênero",
+    "releaseYear": "Ano de lançamento",
+    "developer": "Estúdio",
+    "publisher": "Editora",
+    "collection": "Saga",
+    "availability": "Disponibilidade",
+    "shelf": "Estante",
+    "journey": "Missão"
+  },
+  "groupKey": {
+    "allGames": "Todos os jogos",
+    "unknownYear": "Ano desconhecido",
+    "installed": "Instalados",
+    "notInstalled": "Não instalados",
+    "notOwned": "Não tenho",
+    "noShelf": "Sem estante",
+    "noJourney": "Sem missão"
+  },
+  "toolbar": {
+    "searchPlaceholder": "Pesquisar jogos, gêneros, estúdios…",
+    "filter": "Filtrar",
+    "view": "Vista",
+    "collection": "Coleção",
+    "collectionHint": "Como esta coleção aparece.",
+    "reset": "Redefinir",
+    "viewMode": "Modo de vista",
+    "modes": {
+      "cards": "Grade",
+      "list": "Lista",
+      "board": "Quadro",
+      "panel": "Painel"
+    },
+    "grouping": "Agrupamento",
+    "sort": "Ordenar",
+    "sortFields": {
+      "title": "Título",
+      "releaseYear": "Ano de lançamento",
+      "dateAdded": "Data de adição",
+      "lastUpdated": "Última atualização",
+      "totalPlaytime": "Tempo total",
+      "lastActivity": "Última atividade",
+      "lastPlayed": "Última partida",
+      "myRating": "A minha nota",
+      "custom": "Personalizado"
+    },
+    "direction": "Direção",
+    "asc": "Asc",
+    "desc": "Desc",
+    "attachedContent": "Conteúdo adicional",
+    "custom": "Personalizado",
+    "chooseMode": "Escolher modo",
+    "attachedModes": {
+      "contained": "Agrupado",
+      "separated": "Separado"
+    },
+    "overridesActive_one": "{{count}} jogo com ajuste próprio.",
+    "overridesActive_many": "{{count}} jogos com ajuste próprio.",
+    "overridesActive_other": "{{count}} jogos com ajuste próprio.",
+    "containedHint": "Mostra os DLCs e expansões dentro de cada jogo base.",
+    "separatedHint": "Mostra os DLCs e expansões como itens à parte.",
+    "boardColumns": "Colunas do quadro",
+    "boardColumnsHint": "Arraste para reordenar. Clique para ocultar ou mostrar.",
+    "quickStatusAll": "Todos",
+    "sections": {
+      "layout": "Disposição",
+      "display": "Exibição"
+    },
+    "visibleColumnsCount": "{{visible}}/{{total}} visíveis",
+    "resultCount_zero": "Nenhum jogo",
+    "resultCount_one": "{{count}} jogo",
+    "resultCount_many": "{{count}} jogos",
+    "resultCount_other": "{{count}} jogos",
+    "clearSearch": "Limpar pesquisa",
+    "removeFilter": "Remover filtro: {{filter}}",
+    "clearAllFilters": "Limpar tudo",
+    "savedFilter": {
+      "save": "Guardar filtro",
+      "nameLabel": "Nome deste filtro",
+      "namePlaceholder": "Por exemplo, RPGs para jogar",
+      "confirm": "Guardar filtro",
+      "cancel": "Cancelar",
+      "unfold": "Mostrar do que é feito este filtro",
+      "fold": "Ocultar do que é feito este filtro",
+      "takeOff": "Tirar {{name}}"
+    },
+    "group": "Agrupar",
+    "groupBy": "Agrupar por",
+    "sortBy": "Ordenar por",
+    "groupByField": "Agrupar por: {{field}}",
+    "groupOffInBoard": "O quadro já agrupa por estado",
+    "moreGroupings": "Mais agrupamentos",
+    "sortByField": "Ordenar por: {{field}}",
+    "displayOptions": "Opções de vista",
+    "installed": "Instalados",
+    "installedHint": "Só os jogos instalados neste PC",
+    "scrollBack": "Recuar",
+    "scrollForward": "Avançar",
+    "searchPlaceholderShort": "Pesquisar…"
+  },
+  "filters": {
+    "title": "Filtros",
+    "subtitle": "Reduza a estante ao que procura.",
+    "reset": "Redefinir",
+    "clear": "Limpar",
+    "match": {
+      "label": "Combinar",
+      "any": "Qualquer",
+      "all": "Todos",
+      "hints": {
+        "any": "Jogos com qualquer um destes",
+        "all": "Jogos com todos estes"
+      }
+    },
+    "more": "Mais filtros",
+    "sections": {
+      "status": "Estado",
+      "source": "Origem",
+      "shelves": "Estantes",
+      "journeys": "Missões",
+      "genres": "Gêneros e modos",
+      "releaseYear": "Ano de lançamento",
+      "playtime": "Tempo de jogo",
+      "availableOn": "Disponível em",
+      "developers": "Estúdios",
+      "publishers": "Editoras",
+      "collections": "Sagas",
+      "otherEmulator": "Outro emulador",
+      "myRating": "A minha nota",
+      "quick": "Filtros rápidos"
+    },
+    "toggles": {
+      "installed": "Instalados",
+      "notFound": "Não encontrados",
+      "hasPlaytime": "Com tempo de jogo",
+      "withAttachedContent": "Com DLC"
+    },
+    "playtimeBuckets": {
+      "under1": "Menos de 1h",
+      "1to10": "1 - 10h",
+      "10to50": "10 - 50h",
+      "over50": "Mais de 50h"
+    },
+    "chips": {
+      "yearRange": "{{from}} - {{to}}",
+      "yearFrom": "Desde {{from}}",
+      "yearTo": "Até {{to}}"
+    },
+    "allGenres": "Todos os gêneros",
+    "allStatuses": "Todos os estados",
+    "allShelves": "Todas as estantes",
+    "searchShelves": "Pesquisar estantes",
+    "allJourneys": "Todas as missões",
+    "searchJourneys": "Pesquisar missões",
+    "allPlatforms": "Todas as plataformas",
+    "allDevelopers": "Todos os estúdios",
+    "allPublishers": "Todas as editoras",
+    "allCollections": "Todas as sagas",
+    "searchGenres": "Pesquisar gêneros…",
+    "searchPlatforms": "Pesquisar plataformas…",
+    "searchCompanies": "Pesquisar empresas…",
+    "searchCollections": "Pesquisar sagas…",
+    "allSources": "Todas as origens",
+    "sourcesSelected_one": "{{count}} origem",
+    "sourcesSelected_many": "{{count}} origens",
+    "sourcesSelected_other": "{{count}} origens",
+    "expandSourceGroup": "Mostrar origens de {{source}}",
+    "collapseSourceGroup": "Ocultar origens de {{source}}",
+    "myRating": {
+      "any": "Qualquer",
+      "anyHint": "Todos os jogos com análise",
+      "atLeast": "{{value}}+",
+      "atLeastHint": "Nota {{value}} ou mais",
+      "chipAny": "Com análise",
+      "chipAtLeast": "Nota {{value}}+"
+    },
+    "quick": {
+      "none": "Nenhum",
+      "count_one": "{{count}} ativo",
+      "count_many": "{{count}} ativos",
+      "count_other": "{{count}} ativos",
+      "builtIn": "Incluídos",
+      "yours": "Os meus filtros",
+      "yoursEmpty": "Escolha alguns filtros e clique em Guardar filtro, ao lado de Limpar tudo, para que fiquem aqui.",
+      "editing": "Em edição: {{name}}. O que mudar aqui fica guardado nele.",
+      "edit": "Mudar o nome ou apagar {{name}}",
+      "renameLabel": "Nome do filtro",
+      "saveName": "Guardar nome",
+      "cancelRename": "Cancelar",
+      "delete": "Apagar",
+      "confirmDelete": "Sim, apagar"
+    },
+    "save": {
+      "taken": "Já existe um filtro com esse nome."
+    },
+    "completion": "Tipo de conclusão",
+    "anyCompletion": "Qualquer tipo"
+  },
+  "emptyState": {
+    "search": {
+      "title": "Nenhum jogo corresponde à pesquisa",
+      "subtitle": "Tente outra palavra ou limpe a pesquisa."
+    },
+    "filter": {
+      "title": "Nada corresponde a estes filtros",
+      "subtitle": "Tente limpar os filtros, mudar a vista ou redefinir tudo."
+    },
+    "library": {
+      "title": "A biblioteca está vazia",
+      "description": "Pode adicionar o primeiro jogo à mão, importar os jogos instalados no PC, procurar os jogos emulados ou trazer os jogos e o progresso do <steam>Steam</steam>, da <epic>Epic</epic> e do <xbox>Xbox</xbox>.",
+      "addFirstGame": "Adicionar o primeiro jogo"
+    }
+  },
+  "errorState": {
+    "title": "Não foi possível carregar a biblioteca",
+    "retry": "Tentar de novo"
+  },
+  "fallback": {
+    "thisGame": "este jogo",
+    "thisAttachedContent": "este conteúdo adicional",
+    "thisLibraryEntry": "este jogo",
+    "attachedContent": "conteúdo adicional"
+  },
+  "confirm": {
+    "bulkLaunch": {
+      "title": "Mudar como os jogos abrem?",
+      "willEnable_one": "“Abrir o jogo” vai ser ativado em {{count}} jogo.",
+      "willEnable_many": "“Abrir o jogo” vai ser ativado em {{count}} jogos.",
+      "willEnable_other": "“Abrir o jogo” vai ser ativado em {{count}} jogos.",
+      "willDisable_one": "“Abrir o jogo” vai ser desativado em {{count}} jogo (só cronômetro).",
+      "willDisable_many": "“Abrir o jogo” vai ser desativado em {{count}} jogos (só cronômetro).",
+      "willDisable_other": "“Abrir o jogo” vai ser desativado em {{count}} jogos (só cronômetro).",
+      "alreadySet_one": "{{count}} já está assim e não muda.",
+      "alreadySet_many": "{{count}} já estão assim e não mudam.",
+      "alreadySet_other": "{{count}} já estão assim e não mudam.",
+      "skipped_one": "{{count}} não tem nada para abrir e fica de fora.",
+      "skipped_many": "{{count}} não têm nada para abrir e ficam de fora.",
+      "skipped_other": "{{count}} não têm nada para abrir e ficam de fora.",
+      "confirm": "Aplicar",
+      "confirmBusy": "Aplicando…"
+    },
+    "stopImport": {
+      "title": "Parar de adicionar jogos?",
+      "message": "Isto interrompe a importação em curso de “{{label}}”. Os jogos já adicionados ficam na biblioteca, mas os que faltavam não serão importados.",
+      "messageGeneric": "Isto interrompe a importação em curso destes jogos. Os jogos já adicionados ficam na biblioteca, mas os que faltavam não serão importados.",
+      "confirm": "Parar importação",
+      "confirmBusy": "Parando…",
+      "cancel": "Continuar a importação"
+    },
+    "removeFromShelf": {
+      "title": "Remover o jogo da estante?",
+      "message": "Isto remove {{game}} de {{shelf}}. O jogo continua na Biblioteca.",
+      "confirmBusy": "Removendo…"
+    },
+    "bulkDelete": {
+      "title": "Apagar os cartões selecionados?",
+      "titleShelf": "Remover os jogos selecionados da estante?",
+      "message_one": "Isto remove {{count}} item selecionado da biblioteca. Se um jogo base e o conteúdo adicional dele estiverem selecionados, vale a remoção do jogo base. Não é possível desfazer.",
+      "message_many": "Isto remove {{count}} itens selecionados da biblioteca. Se um jogo base e o conteúdo adicional dele estiverem selecionados, vale a remoção do jogo base. Não é possível desfazer.",
+      "message_other": "Isto remove {{count}} itens selecionados da biblioteca. Se um jogo base e o conteúdo adicional dele estiverem selecionados, vale a remoção do jogo base. Não é possível desfazer.",
+      "messageShelf_one": "Isto remove {{count}} item selecionado de {{shelf}}. Os jogos continuam na Biblioteca.",
+      "messageShelf_many": "Isto remove {{count}} itens selecionados de {{shelf}}. Os jogos continuam na Biblioteca.",
+      "messageShelf_other": "Isto remove {{count}} itens selecionados de {{shelf}}. Os jogos continuam na Biblioteca.",
+      "confirmDeletingBusy": "Apagando…",
+      "confirmRemovingBusy": "Removendo…",
+      "confirmDelete": "Apagar seleção"
+    }
+  },
+  "toast": {
+    "launchBehaviorApplied_one": "Execução atualizada em {{count}} jogo.",
+    "launchBehaviorApplied_many": "Execução atualizada em {{count}} jogos.",
+    "launchBehaviorApplied_other": "Execução atualizada em {{count}} jogos.",
+    "launchBehaviorAppliedSkipped_one": "Execução atualizada em {{count}} jogo; sem nada para abrir: {{skipped}}.",
+    "launchBehaviorAppliedSkipped_many": "Execução atualizada em {{count}} jogos; sem nada para abrir: {{skipped}}.",
+    "launchBehaviorAppliedSkipped_other": "Execução atualizada em {{count}} jogos; sem nada para abrir: {{skipped}}.",
+    "launchBehaviorPartial_one": "Execução atualizada em {{count}} jogo; com erro: {{failed}}.",
+    "launchBehaviorPartial_many": "Execução atualizada em {{count}} jogos; com erro: {{failed}}.",
+    "launchBehaviorPartial_other": "Execução atualizada em {{count}} jogos; com erro: {{failed}}.",
+    "launchBehaviorNoneEligible": "Nada para mudar: a seleção já está assim ou não tem nada para abrir.",
+    "launchBehaviorError": "Não foi possível atualizar a execução destes jogos.",
+    "removedAttachedContent": "Removido da biblioteca: {{content}}.",
+    "removeAttachedContentError": "Não foi possível remover este conteúdo adicional.",
+    "removedFromShelf": "Removido de {{shelf}}: {{game}}.",
+    "removeFromShelfError": "Não foi possível remover este jogo da estante.",
+    "movedCardsToStatus_one": "Estado de {{count}} cartão: {{status}}.",
+    "movedCardsToStatus_many": "Estado de {{count}} cartões: {{status}}.",
+    "movedCardsToStatus_other": "Estado de {{count}} cartões: {{status}}.",
+    "movedCardsPartial_one": "{{count}} cartão movido; com erro: {{failed}}.",
+    "movedCardsPartial_many": "{{count}} cartões movidos; com erro: {{failed}}.",
+    "movedCardsPartial_other": "{{count}} cartões movidos; com erro: {{failed}}.",
+    "moveCardsError": "Não foi possível mover os cartões selecionados.",
+    "removedGamesFromShelf_one": "{{count}} jogo removido de {{shelf}}.",
+    "removedGamesFromShelf_many": "{{count}} jogos removidos de {{shelf}}.",
+    "removedGamesFromShelf_other": "{{count}} jogos removidos de {{shelf}}.",
+    "removeGamesFromShelfError": "Não foi possível remover os jogos selecionados desta estante.",
+    "deletedCards_one": "{{count}} cartão apagado.",
+    "deletedCards_many": "{{count}} cartões apagados.",
+    "deletedCards_other": "{{count}} cartões apagados.",
+    "deletedCardsPartial_one": "{{count}} cartão apagado; com erro: {{failed}}.",
+    "deletedCardsPartial_many": "{{count}} cartões apagados; com erro: {{failed}}.",
+    "deletedCardsPartial_other": "{{count}} cartões apagados; com erro: {{failed}}.",
+    "deleteCardsError": "Não foi possível apagar os cartões selecionados.",
+    "appliedContained_one": "Modo Agrupado aplicado a {{count}} jogo.",
+    "appliedContained_many": "Modo Agrupado aplicado a {{count}} jogos.",
+    "appliedContained_other": "Modo Agrupado aplicado a {{count}} jogos.",
+    "appliedSeparated_one": "Modo Separado aplicado a {{count}} jogo.",
+    "appliedSeparated_many": "Modo Separado aplicado a {{count}} jogos.",
+    "appliedSeparated_other": "Modo Separado aplicado a {{count}} jogos.",
+    "attachedModeError": "Não foi possível mudar como aparece o conteúdo adicional.",
+    "shelfOrderError": "Não foi possível mudar a ordem da estante.",
+    "updatedShelves_one": "Estantes atualizadas para {{count}} jogo.",
+    "updatedShelves_many": "Estantes atualizadas para {{count}} jogos.",
+    "updatedShelves_other": "Estantes atualizadas para {{count}} jogos.",
+    "updateShelvesError": "Não foi possível atualizar as estantes.",
+    "shelfGamesError": "Não foi possível atualizar os jogos da estante.",
+    "filterSaved": "{{name}} guardado. Está em Filtrar › Os meus filtros.",
+    "manualCreateFailed": "Não foi possível criar o jogo."
+  },
+  "cleanup": {
+    "offerOne": "{{title}} está na biblioteca só por isso.",
+    "offerMany_one": "{{count}} jogo está na biblioteca só por isso.",
+    "offerMany_many": "{{count}} jogos estão na biblioteca só por isso.",
+    "offerMany_other": "{{count}} jogos estão na biblioteca só por isso.",
+    "description": "Sem estado, marcado como “Não tenho” e sem anotações. Tirar da biblioteca também?",
+    "remove": "Remover da biblioteca",
+    "removed_one": "Removido da biblioteca.",
+    "removed_many": "{{count}} jogos removidos da biblioteca.",
+    "removed_other": "{{count}} jogos removidos da biblioteca.",
+    "failed": "Não foi possível remover da biblioteca."
+  },
+  "groups": {
+    "collapseAll": "Recolher tudo",
+    "expandAll": "Expandir tudo",
+    "collapse": "Recolher {{group}}",
+    "expand": "Expandir {{group}}"
+  },
+  "panel": {
+    "empty": "Nenhum jogo corresponde.",
+    "pick": "Escolha um jogo da lista."
+  }
+}

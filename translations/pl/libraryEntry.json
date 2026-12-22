@@ -3,11 +3,16 @@
     "title": "Usunąć z biblioteki?",
     "confirmQuestion": "Chcesz usunąć <game> {{title}} </game> z biblioteki?",
     "warning": "Ostrzeżenie",
-    "warningBody": "Gra zostanie usunięta z biblioteki oraz powiązane z nią wpisy. Czynności nie będzie można cofnąć.",
+    "warningBody": "Gra zostanie usunięta z biblioteki oraz powiązane z nią wpisy. Czynności nie można cofnąć.",
     "removing": "Usuwanie...",
     "confirm": "Tak, usuń"
   },
   "removeAttached": {
+    "warning": "Działanie nieodwracalne",
+    "warningBody_one": "Dodatek lub rozszerzenie do gry i wszystkie jego wpisy zostaną usunięte z biblioteki. Tego działania nie można cofnąć.",
+    "warningBody_few": "Dodatki lub rozszerzenia do gry i wszystkie ich wpisy zostaną usunięte z biblioteki. Tego działania nie można cofnąć.",
+    "warningBody_many": "Dodatki lub rozszerzenia do gry i wszystkie ich wpisy zostaną usunięte z biblioteki. Tego działania nie można cofnąć.",
+    "warningBody_other": "Dodatki lub rozszerzenia do gry i wszystkie ich wpisy zostaną usunięte z biblioteki. Tego działania nie można cofnąć.",
     "removing": "Usuwanie...",
     "confirm": "Tak, usuń"
   },
@@ -29,7 +34,7 @@
     "count_few": "{{count}} elementy",
     "count_many": "{{count}} elementów",
     "count_other": "{{count}} elementu",
-    "hint": "Zawartość tego wydania. Każdą z tych gier zapisuj osobno po dodaniu do biblioteki."
+    "hint": "Zawartość tego wydania. Aktywność do każdej z tych gier zapisuj osobno po dodaniu do biblioteki."
   },
   "attachedSelector": {
     "loading": "Sprawdzanie...",
@@ -37,11 +42,14 @@
     "available_few": "{{count}} dostępne",
     "available_many": "{{count}} dostępnych",
     "available_other": "{{count}} dostępnych",
-    "selectedOfTotal": "Wybrano {{selected}} z {{total}}",
     "allDlcs": "Wszystkie dodatki",
     "allExpansions": "Wszystkie rozszerzenia",
     "hide": "Ukryj",
-    "showAll": "Pokaż wszystkie"
+    "showAll": "Pokaż wszystkie",
+    "showMore_one": "Pokaż więcej (+ {{count}} element)",
+    "showMore_few": "Pokaż więcej (+ {{count}} elementy)",
+    "showMore_many": "Pokaż więcej (+ {{count}} elementów)",
+    "showMore_other": "Pokaż więcej (+ {{count}} elementu)"
   },
   "add": {
     "title": "Dodaj do biblioteki",
@@ -53,7 +61,8 @@
   },
   "baseGameStatus": {
     "checking": "Sprawdzanie biblioteki...",
-    "alreadyInLibrary": "Jest w bibliotece"
+    "alreadyInLibrary": "Jest w bibliotece",
+    "willBeAdded": "Będzie dodana automatycznie"
   },
   "edit": {
     "title": "Edytowanie wpisu z biblioteki",
@@ -62,6 +71,21 @@
     "notOwnSubtitle": "Dodaj do kolekcji bez informacji o launcherze",
     "save": "Zapisz zmiany",
     "saving": "Zapisywanie..."
+  },
+  "changeGame": {
+    "title": "Zamienić grę?",
+    "keepsHistory": "Twoje wpisy, sesje i dziennik przejdą do tej gry:",
+    "logCount_one": "{{count}} wpis",
+    "logCount_few": "{{count}} wpisy",
+    "logCount_many": "{{count}} wpisów",
+    "logCount_other": "{{count}} wpisu",
+    "confirm": "Zamień grę",
+    "startOver": "Zamień i usuń wpisy",
+    "startOverTitle": "Usunąć wszystko i zamienić grę?",
+    "startOverMessage": "Zostanie usunięty każdy wpis, sesja, dziennik i wydarzenie zamienianej gry. Czynności nie można cofnąć."
+  },
+  "duplicateWarning": {
+    "heading": "Gra już znajduje się w twojej bibliotece"
   },
   "lookup": {
     "searchTooltip": "Przeskanuj skróty i typowe lokalizacje instalacji, aby automatycznie przypisać grę do platformy.",
@@ -80,12 +104,15 @@
   },
   "actions": {
     "change": "Zmień",
-    "close": "Zamknij"
+    "close": "Zamknij",
+    "discard": "Odrzuć"
   },
   "labels": {
+    "baseGame": "Gra główna",
     "dlcsExpansions": "Dodatki / Rozszerzenia",
     "platform": "Platforma",
     "launcher": "Launcher",
+    "notOwned": "Nieposiadane",
     "optional": "(opcjonalnie)"
   },
   "emptyState": {
@@ -104,8 +131,8 @@
     "notOwnSubtitle": "Umieść w kolekcji bez informacji o launcherze."
   },
   "romPicker": {
-    "chooseFile": "Wybierz plik...",
-    "chooseFolder": "Wybierz katalog..."
+    "chooseFile": "Wskaż plik...",
+    "chooseFolder": "Wskaż katalog..."
   },
   "paths": {
     "shortcutLabel": "Ścieżka do skrótu (.lnk)",
@@ -119,11 +146,47 @@
     "romPlaceholder": "D:\\RetroBat\\romy\\ps2\\God of War.iso",
     "browseRom": "Wybierz plik ROM"
   },
+  "duplicate": {
+    "title": "Ta gra znajduje się już w twojej kolekcji",
+    "description": "Przejrzyj poniższe różnice i zdecyduj, czy chcesz zaktualizować istniejący wpis, czy odrzucić nową konfigurację.",
+    "columns": {
+      "field": "Pole",
+      "current": "Obecnie",
+      "new": "Nowa"
+    },
+    "noChanges": "Nowa konfiguracja jest zgodna z obecnym wpisem, więc nie ma potrzeby wprowadzania zmian.",
+    "update": "Zmień obecny wpis",
+    "fields": {
+      "status": "Status",
+      "launcher": "Launcher"
+    }
+  },
   "dialog": {
     "selectShortcut": "Wybierz skrót do gry",
     "selectExecutable": "Wybierz plik wykonywalny",
+    "selectEmulator": "Wybierz skrót lub plik emulatora",
+    "selectRom": "Wybierz plik ROM",
     "filterShortcuts": "Skróty",
-    "filterExecutables": "Pliki wykonywalne"
+    "filterExecutables": "Pliki wykonywalne",
+    "filterLaunchers": "Launchery"
+  },
+  "errors": {
+    "detailsFailed": "Nie udało się wczytać szczegółów gry.",
+    "detailsLoading": "Szczegóły gry wciąż są wczytywane.",
+    "addFailed": "Nie udało się dodać gry do biblioteki.",
+    "addAttachedFailed": "Nie udało się dodać dodatku lub rozszerzenia do biblioteki."
+  },
+  "pathValidation": {
+    "shortcutExtension": "Ścieżka do skrótu musi wskazywać plik .lnk lub .url.",
+    "executableInvalid": "Ścieżka do pliku wykonywalnego musi być poprawna.",
+    "executableExtension": "Ścieżka do pliku wykonywalnego musi wskazywać plik .exe, .bat, .cmd lub .com.",
+    "emulatorInvalid": "Ścieżka do emulatora musi wskazywać działający skrót lub plik wykonywalny.",
+    "directoryInvalid": "Ścieżka do folderu musi być poprawna."
+  },
+  "missingPaths": {
+    "title": "Plików nie ma we wskazanym miejscu",
+    "body": "Zmień ścieżki lub usuń je.",
+    "clear": "Usuń ścieżki"
   },
   "advancedLaunch": {
     "title": "Zaawansowane opcje uruchamiania i wykrywania gry",
@@ -133,7 +196,7 @@
     "detectionSection": "Wykrywanie",
     "commandLine": "Komenda LastSave, która zostanie wykonana",
     "commandAutomatic": "Automatycznie",
-    "commandHint": "Wprowadź własne polecenie, które ma zostać wykonane - zatwierdź Enterem lub kliknięciem poza pole.",
+    "commandHint": "Wprowadź własne polecenie, które ma zostać wykonane - zatwierdź [Enter]em lub kliknięciem poza pole.",
     "commandEmpty": "Nie ma jeszcze nic do uruchomienia — ustaw wyżej ścieżkę lub wpisz tutaj polecenie.",
     "useCustomExecutable": "Użyj wskazanego pliku wykonalnego",
     "useCustomExecutableHint": "Zmienia sposób uruchamiania tej gry. Powyższa ścieżka do pliku wykonywalnego nadal służy do wykrywania gry.",
@@ -175,5 +238,30 @@
       "notSetUp": "Nieskonfigurowane"
     },
     "addAnother": "Dodaj inny emulator"
+  },
+  "romLookup": {
+    "label": "Znajdź",
+    "action": "Znajdź plik ROM po tytule",
+    "placeholder": "Wyszukaj po tytule",
+    "empty": "Żaden plik ROM nie odpowiada temu tytułowi."
+  },
+  "mods": {
+    "title": "Mody",
+    "selected_one": "{{count}} wybrana",
+    "selected_few": "{{count}} wybrane",
+    "selected_many": "{{count}} wybranych",
+    "selected_other": "{{count}} wybrane",
+    "available_one": "{{count, number}} dostępne",
+    "available_few": "{{count, number}} dostępne",
+    "available_many": "{{count, number}} dostępnych",
+    "available_other": "{{count, number}} dostępne",
+    "hint": "Poniższe mody są częścią tego wpisu i mają własne statusy oraz czas gry. Aby dodać modyfikację jako osobną grę, wyszukaj ją za pomocą wyszukiwarki.",
+    "actions": {
+      "browse": "Przeglądaj mody",
+      "browseCount_one": "Przeglądaj {{count, number}} mod",
+      "browseCount_few": "Przeglądaj {{count, number}} mody",
+      "browseCount_many": "Przeglądaj {{count, number}} modów",
+      "browseCount_other": "Przeglądaj {{count, number}} moda"
+    }
   }
 }

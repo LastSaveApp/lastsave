@@ -1,0 +1,472 @@
+{
+  "detectionPrompt": {
+    "switchGame": {
+      "title": "{{next}} acabou de abrir",
+      "message": "A sessão de {{current}} está em curso. Trocar para {{next}}? Antes, abre a revisão da sessão de {{current}}.",
+      "confirm": "Trocar",
+      "cancel": "Ignorar"
+    },
+    "gameChange": {
+      "title": "Mudança de jogo no emulador",
+      "message": "O LastSave notou atividade de {{title}} em {{process}}. Passar o acompanhamento para este jogo no resto da sessão?",
+      "confirm": "Trocar de jogo",
+      "cancel": "Manter o atual"
+    }
+  },
+  "feedback": {
+    "launchFailed": "O LastSave começou a acompanhar, mas não conseguiu abrir este jogo: {{error}}",
+    "launchedNoTracking": "Aberto, mas não há executável para vigiar: esta sessão vai só com o cronômetro.",
+    "trackingOnlyNoLaunch": "Sessão iniciada. Abra o jogo quando quiser e o LastSave acompanha assim que o encontrar.",
+    "trackingOnlyNoConfig": "Sessão iniciada sem dados para abrir o jogo. O LastSave segue só com o cronômetro.",
+    "launchOnlyNoConfig": "O acompanhamento está desativado para este jogo e não há como abri-lo.",
+    "launchOnlyFailed": "Não foi possível abrir este jogo: {{error}}",
+    "detectOnlyEntry": "Este jogo nunca abre pelo LastSave. O acompanhamento começou: abra o jogo e o LastSave acompanha.",
+    "launchDisabledGlobally": "Iniciar os jogos pelo LastSave está desativado nos Ajustes.",
+    "emulatorNoCore": "O RetroArch abriu sem o jogo: não há core definido para este sistema. Escolha um em Ajustes → Emuladores.",
+    "emulatorStillOpen": "{{emulator}} ainda está aberto. Feche-o e escolha Jogar de novo.",
+    "discTrackMissing": "O disco deste jogo está incompleto: {{file}} não está na pasta. Coloque-o de volta ao lado do .cue e tente de novo.",
+    "entryNotFound": "Não foi possível encontrar este jogo na Biblioteca.",
+    "unknown": "Algo inesperado aconteceu ao iniciar esta sessão.",
+    "practiceBusy": "Termine primeiro a sessão em curso."
+  },
+  "sessionButton": {
+    "play": "Jogar",
+    "start": "Iniciar",
+    "paused": "Em pausa",
+    "playing": "Jogando",
+    "resume": "Retomar sessão",
+    "queued": "{{title}} começa assim que terminar a revisão da sessão atual.",
+    "starting": "Iniciando…",
+    "startingSession": "Iniciando a sessão",
+    "yourGame": "o jogo",
+    "menu": "Opções da sessão",
+    "playAndTrack": "Jogar (abrir e acompanhar)",
+    "launchOnly": "Jogar (sem acompanhar)",
+    "timerOnly": "Só o cronômetro",
+    "launchGame": "Abrir o jogo",
+    "launchGameHintOn": "Abre e acompanha.",
+    "launchGameHintOnUntracked": "Só abre.",
+    "launchGameHintOff": "Só cronômetro.",
+    "launchGameHintUnavailable": "Nada para abrir.",
+    "launchGameHintNotOwned": "Não adquirido.",
+    "launchGameHintNotInstalled": "Não instalado.",
+    "launchGameHintMissing": "Não está no disco.",
+    "filesMissing": "Não está neste PC",
+    "findAgain": "Encontrar de novo",
+    "findAgainHint": "Mostrar ao LastSave onde está agora.",
+    "markUninstalled": "Marcar como desinstalado",
+    "markUninstalledHint": "Já não está. O histórico fica.",
+    "launchGameHintOffline": "Unidade desconectada.",
+    "recordOnlyTitle": "Jogado em console",
+    "recordOnlyHint": "O LastSave guarda o histórico, mas não pode iniciá-lo.",
+    "launchGameHintGloballyOff": "Desativado em Ajustes.",
+    "behaviorUpdateFailed": "Não foi possível mudar como este jogo abre.",
+    "trackGame": "Acompanhar o jogo",
+    "trackGameHintOn": "Acompanha as sessões.",
+    "trackGameHintOff": "Nunca acompanhado.",
+    "trackGameHintUnavailable": "Nada para acompanhar.",
+    "trackGameHintGloballyOff": "Desativado em Ajustes.",
+    "trackingUpdateFailed": "Não foi possível mudar o acompanhamento deste jogo.",
+    "fullscreenHint": {
+      "title": "{{title}} abriu em tela cheia exclusiva da última vez",
+      "description": "O overlay não pode aparecer por cima. Nas opções de vídeo do jogo, escolha tela cheia sem bordas ou em janela; o LastSave acompanha de qualquer forma.",
+      "dismiss": "Não lembrar para este jogo"
+    },
+    "startBlocked": "Não foi possível iniciar uma sessão acompanhada.",
+    "startFailed": "Não foi possível iniciar esta sessão."
+  },
+  "confirm": {
+    "replaceActive": {
+      "title": "Já há outra sessão ativa",
+      "message": "O LastSave acompanha {{active}} agora. Terminar essa sessão, revisá-la e depois iniciar {{next}}?",
+      "confirm": "Terminar e trocar"
+    },
+    "closeEmulator": {
+      "title": "{{emulator}} já está aberto",
+      "message": "Para abrir {{next}}, o LastSave fecha {{emulator}} e volta a abri-lo com o jogo. Se houver algo não guardado, o emulador pergunta antes.",
+      "confirm": "Fechar e abrir"
+    }
+  },
+  "dashboard": {
+    "playingMode": "Partida em curso",
+    "trackingLine": "Sessão de <target>{{title}}</target> · {{source}}",
+    "source": {
+      "detected": "início automático",
+      "manual": "início manual"
+    },
+    "liveSession": "Sessão ao vivo",
+    "paused": "Em pausa",
+    "borderlessTitle": "O overlay não pode aparecer sobre este jogo agora.",
+    "borderlessBody": "O jogo está em tela cheia nativa. O acompanhamento segue em segundo plano; ponha o jogo sem bordas ou em janela para usar o overlay. Os atalhos e esta janela continuam ativos.",
+    "actions": {
+      "pause": "Pausar",
+      "resume": "Retomar",
+      "stop": "Parar",
+      "screenshot": "Captura",
+      "clip": "Clipe",
+      "record": "Gravar",
+      "stopRecording": "Parar gravação"
+    },
+    "thisSession": {
+      "title": "Esta sessão",
+      "empty": "As capturas e notas feitas durante o jogo aparecem aqui."
+    },
+    "overlay": {
+      "title": "Overlay",
+      "compact": "Compacto",
+      "expanded": "Expandido",
+      "hidden": "Oculto",
+      "resetPosition": "Restaurar posição",
+      "shortcuts": {
+        "overlay": "Mostrar / minimizar overlay",
+        "focus": "Modo foco",
+        "hide": "Ocultar / mostrar overlay",
+        "screenshot": "Captura",
+        "quickJournal": "Arquivar a última captura",
+        "pause": "Pausar / retomar",
+        "stop": "Terminar sessão",
+        "clip": "Clipe dos últimos segundos",
+        "record": "Gravar",
+        "notebook": "Caderno",
+        "noteHide": "Ocultar / mostrar a nota"
+      },
+      "shortcutUnavailable": "Em uso por outro app",
+      "unavailable": "Indisponível com o jogo em tela cheia nativa.",
+      "unbound": "Não definido"
+    },
+    "presentationMode": {
+      "nativeFullscreen": "Tela cheia nativa",
+      "borderless": "Sem bordas",
+      "windowed": "Em janela",
+      "detecting": "Verificando"
+    },
+    "liveOnPid": "PID {{pid}}",
+    "configuredExe": "À espera do executável",
+    "manualTrackingOnly": "Só cronômetro",
+    "unresolvedEmulator": "O LastSave acompanha a sessão do emulador enquanto identifica o jogo exato.",
+    "stopConfirm": {
+      "title": "Terminar esta sessão?",
+      "body": "O tempo em {{title}} fica guardado e a revisão da sessão abre."
+    },
+    "shortcuts": {
+      "title": "Atalhos",
+      "hint": "Clique para mudar"
+    }
+  },
+  "errors": {
+    "screenshotFailed": "Não foi possível fazer a captura.",
+    "missingTrackingData": "Faltam dados de acompanhamento obrigatórios nesta sessão."
+  },
+  "notifications": {
+    "overlayUnavailableFullscreen": {
+      "title": "LastSave",
+      "body": "O overlay não pode aparecer sobre este jogo em tela cheia nativa. O acompanhamento continua; mude para sem bordas para usar o overlay."
+    },
+    "clipNoFileGameBar": {
+      "title": "Nenhum clipe guardado",
+      "body": "A Xbox Game Bar não gravou nada. Ative “Gravar o que aconteceu” em Configurações (Definições) › Jogos › Capturas e tente de novo."
+    },
+    "clipNoFileNvidia": {
+      "title": "Nenhum clipe guardado",
+      "body": "O overlay da NVIDIA não gravou nada. Ative o Instant Replay no overlay da NVIDIA (Alt+Z) e tente de novo."
+    }
+  },
+  "modeHost": {
+    "sessionFallback": "Sessão",
+    "currentTarget": "Jogo atual"
+  },
+  "finalization": {
+    "title": "Terminar sessão",
+    "trackedSession": "Sessão acompanhada",
+    "recordedElapsed": "Tempo contado:",
+    "chooseGame": "Escolher o jogo",
+    "saveSessionTo": "Guardar a sessão em",
+    "playedOn": "Jogado em",
+    "adjustDuration": "Ajustar duração",
+    "hoursSuffix": "h",
+    "minutesSuffix": "min",
+    "endReason": "Motivo do fim",
+    "note": "Nota",
+    "noteOptional": "(opcional)",
+    "notePlaceholder": "Algo desta sessão que valha a pena lembrar?",
+    "discard": "Descartar",
+    "saving": "Guardando…",
+    "saveSession": "Guardar sessão",
+    "durationError": "A duração da sessão tem de ser maior que zero.",
+    "futureDateError": "A data da sessão não pode estar no futuro.",
+    "selectGameError": "Escolha o jogo desta sessão antes de guardar.",
+    "saveFailed": "Não foi possível guardar esta sessão.",
+    "saved": "Sessão guardada.",
+    "confirmDiscardTitle": "Descartar esta sessão?",
+    "confirmDiscardMessage": "A finalização pendente é apagada sem guardar nenhuma anotação de sessão.",
+    "confirmDiscardConfirm": "Descartar sessão",
+    "confirmDiscardCancel": "Manter",
+    "helper": {
+      "recovered": "O LastSave fechou de forma inesperada durante esta sessão. O tempo abaixo é o que foi acompanhado até o último ponto guardado; ajuste se o jogo continuou depois.",
+      "fullscreenSilent": "Este jogo abriu em tela cheia exclusiva, por isso o overlay não pôde aparecer; o LastSave acompanhou a sessão em segundo plano. Para ter o overlay da próxima vez, escolha tela cheia sem bordas ou em janela nas opções de vídeo do jogo.",
+      "unresolvedEmulator": "Acompanhamos esta sessão do emulador, mas não foi possível identificar o jogo. Escolha o jogo jogado antes de guardar.",
+      "emulatorGameChange": "O LastSave notou uma possível troca de ROM ou de disco nesta sessão do emulador. Escolha o jogo que melhor corresponde antes de guardar.",
+      "attachedOptions": "Escolha se esta sessão fica no jogo base ou num dos DLC ou expansões.",
+      "editionOptions": "Escolha a que jogo ou expansão desta edição vai esta sessão."
+    }
+  },
+  "followUp": {
+    "title": "Sessão guardada",
+    "logged": "Anotado: {{duration}}",
+    "updateStatus": "Mudar estado",
+    "updateStatusHint": "Ajustar o progresso.",
+    "achievement": "Marco",
+    "achievementHint": "Anotar um marco desta sessão.",
+    "addJournal": "Adicionar entrada de diário",
+    "addJournalHint": "Guardar uma memória ou nota desta sessão.",
+    "noThanks": "Agora não"
+  },
+  "overlay": {
+    "playing": "Jogando",
+    "paused": "Em pausa",
+    "minimize": "Minimizar",
+    "resume": "Retomar",
+    "pause": "Pausar",
+    "stop": "Parar",
+    "notebook": "Nota",
+    "screenshot": "Captura",
+    "dragHint": "Arrastar",
+    "note": {
+      "placeholder": "Nota rápida…"
+    },
+    "clip": "Clipe",
+    "record": "Gravar",
+    "stopRecording": "Parar",
+    "compactHint": "Abrir o overlay com <shortcut>{{shortcut}}</shortcut>",
+    "hideOverlay": "Ocultar overlay",
+    "recording": "Gravando",
+    "screenshotLong": "Captura",
+    "clipLong": "Clipe de 30 s",
+    "focus": {
+      "close": "Voltar ao jogo",
+      "closeHint": "<shortcut/> ou <esc/> volta ao jogo"
+    },
+    "focusMode": "Foco",
+    "minimizeHint": "{{shortcut}} para minimizar",
+    "hide": "Ocultar",
+    "toNote": "Para nota",
+    "toJournal": "Para diário",
+    "pad": {
+      "compactHint": "<chord></chord> painel · segure para o modo foco",
+      "keepHolding": "Segure mais para o modo foco",
+      "foldHint": "Toque em <fold></fold> para recolher"
+    },
+    "countdown": {
+      "screenshot_one": "Captura em {{count}}",
+      "screenshot_many": "Captura em {{count}}",
+      "screenshot_other": "Captura em {{count}}",
+      "hint": "feche o menu do jogo"
+    },
+    "recap": {
+      "title": "Da última vez",
+      "recallKeyboard": "<shortcut>{{shortcut}}</shortcut> Relembrar",
+      "recallPad": "<chord></chord> Relembrar"
+    }
+  },
+  "captures": {
+    "toast": {
+      "screenshot": "Captura guardada",
+      "clip": "Clipe guardado",
+      "note": "Nota guardada",
+      "file": "Decidir",
+      "tagHint": "{{chord}} para arquivar"
+    },
+    "strip": {
+      "count_zero": "Nenhum item",
+      "count_one": "{{count}} item",
+      "count_many": "{{count}} de itens",
+      "count_other": "{{count}} itens",
+      "edit": "Editar",
+      "discard": "Descartar",
+      "discardConfirmTitle": "Descartar esta captura?",
+      "discardConfirmMessage": "Sai da lista agora e é apagada quando a sessão for guardada.",
+      "discardConfirm": "Descartar",
+      "view": "Abrir"
+    },
+    "discarded": "Captura descartada.",
+    "errors": {
+      "fileFailed": "Não foi possível arquivar esta captura."
+    },
+    "chip": {
+      "journal": "Diário",
+      "achievement": "Marco",
+      "filed": "Guardado"
+    },
+    "plan": {
+      "title": {
+        "screenshot": "O que é esta captura?",
+        "clip": "O que é este clipe?",
+        "note": "Editar esta nota"
+      },
+      "choices": {
+        "journal": "Diário",
+        "achievement": "Marco"
+      },
+      "save": "Manter",
+      "discard": "Descartar",
+      "achievementTitle": "Título *",
+      "problems": {
+        "emptyJournal": "Uma entrada de diário precisa de uma nota."
+      }
+    }
+  },
+  "consolidation": {
+    "kicker": "Sessão terminada",
+    "nextUp": "A seguir: {{title}}. Começa quando esta sessão for guardada ou descartada.",
+    "items": {
+      "title": "Reunido nesta sessão",
+      "empty": "Nada foi capturado nesta sessão.",
+      "captionPlaceholder": "Algo a dizer sobre isto (opcional)",
+      "descriptionPlaceholder": "Detalhes (opcional)"
+    },
+    "problems": {
+      "emptyJournal": "Uma entrada de diário precisa de uma nota, imagem ou vídeo."
+    },
+    "saved_zero": "Sessão guardada.",
+    "saved_one": "Sessão guardada com {{count}} anotação.",
+    "saved_many": "Sessão guardada com {{count}} de anotações.",
+    "saved_other": "Sessão guardada com {{count}} anotações.",
+    "partialFailure_one": "Sessão guardada, mas {{count}} item não pôde ser arquivado. Fica nas capturas.",
+    "partialFailure_many": "Sessão guardada, mas {{count}} de itens não puderam ser arquivados. Ficam nas capturas.",
+    "partialFailure_other": "Sessão guardada, mas {{count}} itens não puderam ser arquivados. Ficam nas capturas.",
+    "confirmDiscardMessage": "O tempo acompanhado é descartado, nada é anotado e o jogo não aparece entre os jogados recentemente. O que esta sessão reuniu fica no disco, sem arquivar.",
+    "toBeLogged": "por anotar",
+    "close": "Fechar e guardar",
+    "tally": {
+      "screenshots_one": "{{count}} captura",
+      "screenshots_many": "{{count}} de capturas",
+      "screenshots_other": "{{count}} capturas",
+      "clips_one": "{{count}} clipe",
+      "clips_many": "{{count}} de clipes",
+      "clips_other": "{{count}} clipes",
+      "notes_one": "{{count}} nota",
+      "notes_many": "{{count}} de notas",
+      "notes_other": "{{count}} notas",
+      "achievementBadge": "{{label}}: {{count}}",
+      "journals_one": "{{count}} entrada de diário",
+      "journals_many": "{{count}} de entradas de diário",
+      "journals_other": "{{count}} entradas de diário",
+      "achievements_zero": "{{count}} marcos",
+      "achievements_one": "{{count}} marco",
+      "achievements_many": "{{count}} marcos",
+      "achievements_other": "{{count}} marcos"
+    }
+  },
+  "clips": {
+    "recorders": {
+      "gamebar": "Xbox Game Bar",
+      "nvidia": "NVIDIA App",
+      "none": "nenhum gravador",
+      "amd": "AMD Adrenalin"
+    },
+    "unavailable": {
+      "noRecorder": "Nenhum gravador de clipes encontrado. Ative a Xbox Game Bar ou o overlay da NVIDIA para gravar clipes daqui.",
+      "gameBarOff": "A captura da Xbox Game Bar está desativada em Configurações (Definições) › Jogos › Capturas do Windows.",
+      "nvidiaOverlayOff": "O NVIDIA App não está aberto.",
+      "amdSoftwareOff": "O AMD Adrenalin não está aberto."
+    },
+    "failed": {
+      "clip": "O último clipe não guardou nada. Talvez falte ativar uma opção no gravador.",
+      "record": "A última gravação não guardou nada. Talvez falte ativar uma opção no gravador.",
+      "both": "O último clipe e a última gravação não guardaram nada. Talvez falte ativar uma opção no gravador.",
+      "check": "Verificar"
+    },
+    "setUp": "Configurar",
+    "pending": {
+      "clip": "Guardando os últimos segundos…",
+      "record": "Iniciando a gravação…",
+      "test-clip": "Testando o clipe…",
+      "test-record": "Testando a gravação…"
+    },
+    "notice": {
+      "recorderNoFile": "O gravador não guardou nenhum clipe. Verifique pelo overlay.",
+      "recorderNoRecording": "O gravador não guardou nenhuma gravação. Verifique pelo overlay.",
+      "fullscreenBlocked": "A tela cheia exclusiva esconde o overlay. Ponha este jogo sem bordas para vê-lo.",
+      "recorderUnavailable": "O gravador não responde agora.",
+      "clipBecameScreenshot": "Nenhum gravador conseguiu fazer o clipe, por isso ficou uma captura do momento.",
+      "clipKeptScreenshot": "O clipe não foi guardado. Ficou uma captura do momento.",
+      "noNotePinned": "Ainda não há nota para mostrar"
+    },
+    "changeRecorder": "Mudar",
+    "recorderLabel": "Clipes e gravação:"
+  },
+  "setup": {
+    "title": "Clipes e gravação",
+    "subtitle": "Opcional. A Xbox Game Bar, o NVIDIA App ou o AMD Adrenalin gravam o vídeo; o LastSave encontra o vídeo e guarda-o com a sessão.",
+    "recorderStep": "Gravador",
+    "recorders": {
+      "autoWith": "Auto: {{recorder}}",
+      "off": "Desativado"
+    },
+    "detection": {
+      "checking": "Procurando um gravador…",
+      "found": "Pronto para usar {{recorder}}.",
+      "none": "Ainda não há gravador neste PC."
+    },
+    "howTo": {
+      "title": "O que ativar",
+      "gamebar": {
+        "clip": "Clipe: em Configurações (Definições) › Jogos › Capturas do Windows, ative “Gravar o que aconteceu”.",
+        "record": "Gravar: funciona assim que a captura da Game Bar estiver ativa."
+      },
+      "nvidia": {
+        "clip": "Clipe: abra o overlay da NVIDIA (Alt+Z) e ative o Instant Replay.",
+        "record": "Gravar: funciona assim que o overlay da NVIDIA estiver ativo no NVIDIA App."
+      },
+      "amd": {
+        "clip": "Clipe: no AMD Software, Record & Stream, ative o Instant Replay.",
+        "record": "Gravar: no AMD Software, Record & Stream, ative a gravação."
+      }
+    },
+    "testStep": "Verificar que funciona",
+    "clear": "Limpar resultados",
+    "tests": {
+      "clip": "Clipe dos últimos segundos",
+      "record": "Gravar alguns segundos",
+      "run": "Testar",
+      "retry": "Tentar de novo"
+    },
+    "testsCleanUpInGame": "O jogo vem para a frente por alguns segundos para o gravador o capturar, e depois este painel volta. O vídeo é apagado logo a seguir.",
+    "testsNeedGame": "O teste precisa de um jogo à frente do gravador, por isso é feito durante o jogo: use Clipe ou Gravar no overlay e a primeira vez é o teste. Se nada for guardado, o overlay avisa e abre esta página de novo.",
+    "fix": {
+      "title": "Nada voltou",
+      "folder": "Se as capturas vão para uma pasta própria, adicione-a em Ajustes, Capturas e clipes.",
+      "openWindows": "Abrir as opções de captura do Windows",
+      "openRecorder": "Abrir {{recorder}}"
+    },
+    "done": "Concluído",
+    "unavailable": {
+      "gamebar": "A captura da Xbox Game Bar está desativada em Configurações (Definições), Jogos, Capturas do Windows.",
+      "nvidia": "O NVIDIA App não está aberto neste PC.",
+      "amd": "O AMD Software: Adrenalin Edition não está aberto neste PC."
+    }
+  },
+  "history": {
+    "tabs": {
+      "thisSession": "Esta sessão",
+      "previousSessions": "Sessões anteriores"
+    },
+    "searchPlaceholder": "Escreva para pesquisar",
+    "clearSearch": "Limpar pesquisa",
+    "found_zero": "Nenhum resultado",
+    "found_one": "{{count}} resultado",
+    "found_many": "{{count}} de resultados",
+    "found_other": "{{count}} resultados",
+    "nothingFound": "Nada nas sessões anteriores corresponde a “{{query}}”.",
+    "empty": "Ainda nada de sessões anteriores. O que capturar agora estará aqui da próxima vez.",
+    "olderSessions_one": "Sessões mais antigas · {{count}}",
+    "olderSessions_many": "Sessões mais antigas · {{count}}",
+    "olderSessions_other": "Sessões mais antigas · {{count}}",
+    "session": "Sessão",
+    "noWords": "Sem texto.",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "position": "{{index}} de {{total}}",
+    "searchQuery": "“{{query}}”"
+  }
+}

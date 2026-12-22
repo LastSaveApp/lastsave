@@ -40,7 +40,6 @@
     "loading": "Checking...",
     "available_one": "{{count}} available",
     "available_other": "{{count}} available",
-    "selectedOfTotal": "{{selected}} of {{total}} selected",
     "allDlcs": "All DLCs",
     "allExpansions": "All Expansions",
     "hide": "Hide",
@@ -48,7 +47,9 @@
     "showMore_one": "Show more (+{{count}} item)",
     "showMore_other": "Show more (+{{count}} items)",
     "showLess": "Show less",
-    "alreadyAttached": "Already attached to this entry"
+    "alreadyAttached": "Already attached to this entry",
+    "addedOfTotal": "{{selected}} of {{total}} added",
+    "appliedOnSave": "{{selected}} of {{total}} selected · applied when you save"
   },
   "add": {
     "title": "Add to Library",
@@ -91,7 +92,7 @@
   "attachedContentFallback": "Attached content",
   "lookup": {
     "searchTooltip": "Look through shortcuts and common install locations on this PC to prefill this game.",
-    "searchGame": "Search game",
+    "searchGame": "Find",
     "stopAria": "Stop Windows game lookup",
     "stop": "Stop",
     "configureFolders": "Configure Windows lookup folders",
@@ -317,6 +318,90 @@
       "browse": "Browse mods",
       "browseCount_one": "Browse {{count, number}} mod",
       "browseCount_other": "Browse {{count, number}} mods"
+    },
+    "kept_one": "{{count}} kept",
+    "kept_other": "{{count}} kept",
+    "keptOfAvailable_one": "{{count}} kept · {{available, number}} available",
+    "keptOfAvailable_other": "{{count}} kept · {{available, number}} available",
+    "noneKept": "No mods kept in this entry yet."
+  },
+  "stores": {
+    "finding": "Looking…",
+    "achievements": "{{unlocked}}/{{total}}",
+    "nothingFound": "Not found on your stores.",
+    "misses": {
+      "disconnected": "{{store}} not connected",
+      "expired": "{{store}} needs reconnecting",
+      "failed": "{{store}} didn’t answer"
+    },
+    "errors": {
+      "lookupFailed": "Your stores couldn’t be searched.",
+      "linkFailed": "The game was saved, but its stores couldn’t be linked."
+    },
+    "metrics": {
+      "hours": "Hours",
+      "achievements": "Achievements",
+      "lastPlayed": "Last played"
+    },
+    "sync": {
+      "open": "Sync",
+      "dialogTitle": "Sync with your stores",
+      "from": "Sync from",
+      "refresh": "Search your stores again",
+      "totalChange": "Total {{from}} → {{to}}"
+    },
+    "accounts": {
+      "title": "Your store accounts",
+      "expired": "Sign-in expired"
+    },
+    "settings": {
+      "title": "Search and sync settings",
+      "description": "Where LastSave looks for this game: extra folders on this PC, and your store accounts."
+    },
+    "line": {
+      "playthrough": "{{store}}'s {{hours}} · kept as their own playthrough",
+      "add": "{{store}}'s {{hours}} · added to {{home}}'s hours",
+      "ignore": "{{store}}'s {{hours}} · left out"
+    },
+    "hint": {
+      "disconnected": "{{store}} isn't connected: its hours and achievements won't sync.",
+      "expired": "Your {{store}} sign-in expired: its hours and achievements won’t sync.",
+      "settings": "Settings"
+    },
+    "launcher": {
+      "inYourStores": "In your stores",
+      "other": "Other launchers",
+      "inLibrary": "· in your {{store}} library",
+      "inLibraryHours": "· in your {{store}} library · {{hours}}",
+      "placeholder": "Choose a launcher"
+    },
+    "hours": {
+      "playthrough": "Keep {{store}}'s hours as their own playthrough",
+      "add": "Add {{store}}'s hours to {{home}}'s",
+      "ignore": "Count only {{home}}'s hours",
+      "theGame": "the game",
+      "manyPlaythrough": "Keep each store's hours as its own playthrough",
+      "manyAdd": "Add the other stores' hours to {{home}}'s"
     }
+  },
+  "storeHours": {
+    "now": "Now",
+    "headingOne": "Hours on {{store}}",
+    "headingMany": "Hours on the other stores",
+    "formula": {
+      "part": "{{store}} <b>{{hours}}</b>",
+      "runPart": "{{store}} playthrough <b>{{hours}}</b>",
+      "inAll": "{{hours}} in all",
+      "leftOut": "{{store}} {{hours}} not counted",
+      "leftOutNoHours": "{{store}} not counted"
+    }
+  },
+  "connections": {
+    "connected": "Connected",
+    "expired": "Expired",
+    "disconnected": "Not connected",
+    "unavailable": "Not in this build",
+    "connect": "Connect",
+    "reconnect": "Reconnect"
   }
 }

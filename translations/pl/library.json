@@ -2,9 +2,14 @@
   "title": "Biblioteka",
   "installState": {
     "installed": "Zainstalowana",
-    "notInstalled": "Nie zainstalowana",
-    "missing": "Nie znaleziono na tym komputerze",
-    "review": "Recenzja",
+    "notInstalled": "Niezainstalowana",
+    "missing": "Nie znaleziono na komputerze",
+    "offline": "Brak połączenia z dyskiem",
+    "startupToast_one": "{{count}} gry nie ma już na komputerze.",
+    "startupToast_few": "{{count}} gier nie ma już na komputerze.",
+    "startupToast_many": "{{count}} gier nie ma już na komputerze.",
+    "startupToast_other": "{{count}} gry nie ma już na komputerze.",
+    "review": "Przejrzyj",
     "storeUninstalled": {
       "single": "{{title}} została odinstalowana",
       "singleDetail": "Poprzednie ścieżki zostały wyczyszczone",
@@ -22,7 +27,17 @@
       "title_few": "Oznaczyć {{count}} gry jako niezainstalowane?",
       "title_many": "Oznaczyć {{count}} gier jako niezainstalowane?",
       "title_other": "Oznaczyć {{count}} gry jako niezainstalowane?",
-      "confirmBusy": "Oznaczanie..."
+      "message_one": "LastSave zapomniał lokalizację brakujących plików gry i oznaczył ją jako niezainstalowaną. Sesje, dzienniki i status gry pozostają bez zmian. W każdej chwili możesz ponownie wskazać ścieżkę w opcji «Edytuj».",
+      "message_few": "LastSave zapomniał lokalizację brakujących plików gier i oznaczył je jako niezainstalowane. Sesje, dzienniki i status gry pozostają bez zmian. W każdej chwili możesz ponownie wskazać ścieżkę w opcji «Edytuj».",
+      "message_many": "LastSave zapomniał lokalizację brakujących plików gier i oznaczył je jako niezainstalowane. Sesje, dzienniki i status gry pozostają bez zmian. W każdej chwili możesz ponownie wskazać ścieżkę w opcji «Edytuj».",
+      "message_other": "LastSave zapomniał lokalizację brakujących plików gier i oznaczył je jako niezainstalowane. Sesje, dzienniki i status gry pozostają bez zmian. W każdej chwili możesz ponownie wskazać ścieżkę w opcji «Edytuj».",
+      "confirm": "Oznacz jako niezainstalowaną",
+      "confirmBusy": "Oznaczanie...",
+      "done_one": "{{count}} gra oznaczona jako niezainstalowana.",
+      "done_few": "{{count}} gry oznaczone jako niezainstalowane.",
+      "done_many": "{{count}} gier oznaczonych jako niezainstalowane.",
+      "done_other": "{{count}} gry oznaczone jako niezainstalowane.",
+      "error": "Nie udało się oznaczyć gier jako niezainstalowanych."
     }
   },
   "subtitle": {
@@ -56,13 +71,20 @@
       "items_one": "{{count}} element na półce",
       "items_few": "{{count}} elementy na półce",
       "items_many": "{{count}} elementów na półce",
-      "items_other": "{{count}} elementu na półce"
+      "items_other": "{{count}} elementu na półce",
+      "itemsFiltered_one": "{{filtered}} z {{count}} elementu na półce",
+      "itemsFiltered_few": "{{filtered}} z {{count}} elementów na półce",
+      "itemsFiltered_many": "{{filtered}} z {{count}} elementów na półce",
+      "itemsFiltered_other": "{{filtered}} z {{count}} elementów na półce"
     }
   },
   "actions": {
     "addGame": "Dodaj grę",
     "importGames": "Importuj gry",
     "importInstalledGames": "Zaimportuj zainstalowane gry",
+    "importEmulatedGames": "Importuj emulowane gry",
+    "importSteamGames": "Importuj gry ze Steam",
+    "stopImportJob": "Zatrzymaj import",
     "removeEntry": "Usuń grę",
     "removeFromShelf": "Usuń z półki"
   },
@@ -99,25 +121,34 @@
     "clear": "Wyczyść",
     "status": "Status",
     "changeStatus": "Zmień status",
-    "actions": "Akcje",
+    "actions": "Działania",
     "attachedContent": "Powiązana zawartość",
-    "launchOffHint": "Start uruchamia tylko stoper.",
+    "launchOn": "Uruchom grę: Włącz",
+    "launchOnHint": "«Graj» uruchamia i śledzi sesję.",
+    "launchOff": "Uruchom grę: Wyłącz",
+    "launchOffHint": "«Start» uruchamia tylko stoper.",
+    "markUninstalled": "Oznacza jako odinstalowane",
     "shelves": "Półki",
     "journeys": "Szlaki",
-    "noAttachedContent": "Brak powiązanej zawartości w bieżącym wyborze."
+    "noAttachedContent": "Brak powiązanej zawartości w bieżącym wyborze.",
+    "noShelves": "Brak półek.",
+    "noJourneys": "Brak szlaków."
   },
   "contextMenu": {
+    "bulkActions": "Działania grupowe",
     "quickActions": "Podręczne opcje",
     "launchSettings": "Uruchom",
     "launchPanelTitle": "Uruchamianie i śledzenie",
+    "launchDisabledGlobally": "Uruchamianie jest wyłączone w Ustawieniach.",
     "order": "Kolejność",
     "current": "Wybrane",
-    "active": "Wybrano"
+    "active": "Wybrane"
   },
   "card": {
     "selectCard": "Wybierz kartę",
     "deselectCard": "Odznacz kartę",
-    "addLog": "Dodaj wpis"
+    "addLog": "Dodaj wpis",
+    "moreActions": "Więcej działań"
   },
   "list": {
     "columns": {
@@ -127,10 +158,15 @@
       "totalPlaytime": "Łączny czas gry",
       "lastActivity": "Ostatnia aktywność",
       "actions": "Działania"
-    }
+    },
+    "noMetadata": "Brak metadanych",
+    "selectRow": "Wybierz wiersz",
+    "deselectRow": "Odznacz wiersz"
   },
   "board": {
     "itemCount": "Pozycji: {{count}}",
+    "dropHere": "Przeciągnij tutaj",
+    "selection": "Wybór",
     "scrollLeft": "Poprzednie kolumny",
     "scrollRight": "Następne kolumny"
   },
@@ -142,14 +178,23 @@
     "releaseYear": "Rok wydania",
     "developer": "Twórca",
     "publisher": "Wydawca",
-    "collection": "Kolekcja"
+    "collection": "Kolekcja",
+    "availability": "Dostępność",
+    "shelf": "Półka",
+    "journey": "Szlak"
   },
   "groupKey": {
-    "allGames": "Wszystkie gry"
+    "allGames": "Wszystkie gry",
+    "unknownYear": "Rok nieznany",
+    "installed": "Zainstalowane",
+    "notInstalled": "Niezainstalowane",
+    "notOwned": "Nieposiadane",
+    "noShelf": "Nie z półki",
+    "noJourney": "Poza szlakiem"
   },
   "toolbar": {
     "searchPlaceholder": "Wyszukaj według tytułu, gatunku, twórcy...",
-    "filter": "Filtr",
+    "filter": "Filtruj",
     "view": "Widok",
     "collection": "Kolekcja",
     "collectionHint": "Widok, grupowanie i sortowanie",
@@ -158,7 +203,8 @@
     "modes": {
       "cards": "Karty",
       "list": "Lista",
-      "board": "Tablice"
+      "board": "Tablice",
+      "panel": "Panel"
     },
     "grouping": "Grupowanie",
     "sort": "Sortowanie",
@@ -205,18 +251,41 @@
       "confirm": "Zapisz filtr",
       "cancel": "Anuluj",
       "unfold": "Pokaż kryteria tego filtra",
-      "fold": "Ukryj kryteria tego filtra"
-    }
+      "fold": "Ukryj kryteria tego filtra",
+      "takeOff": "Usuń {{name}}"
+    },
+    "group": "Grupuj",
+    "groupBy": "Grupuj według",
+    "sortBy": "Sortuj według",
+    "groupByField": "Grupuj według: {{field}}",
+    "groupOffInBoard": "Tablice są pogrupowane według statusu",
+    "moreGroupings": "Więcej grupowań",
+    "sortByField": "Sortuj według: {{field}}",
+    "displayOptions": "Wyświetl opcje",
+    "installed": "Zainstalowane",
+    "installedHint": "Tylko gry zainstalowane na tym komputerze",
+    "scrollBack": "Przewiń do tyłu",
+    "scrollForward": "Przewiń do przodu",
+    "searchPlaceholderShort": "Wyszukaj..."
   },
   "filters": {
     "title": "Filtry",
     "subtitle": "Zawęź listę gier, aby szybciej znaleźć to, czego szukasz.",
     "reset": "Resetuj",
     "clear": "Wyczyść",
+    "match": {
+      "any": "Jedno z",
+      "all": "Każde",
+      "hints": {
+        "any": "Gry pasujące do przynajmniej jednego wybranego",
+        "all": "Gra pasujące do każdego z wybranych"
+      }
+    },
     "more": "Więcej filtrów",
     "sections": {
       "status": "Status",
       "source": "Źródło",
+      "shelves": "Półki",
       "genres": "Gatunki i tryby gry",
       "releaseYear": "Rok wydania",
       "playtime": "Czas gry",
@@ -230,6 +299,7 @@
     },
     "toggles": {
       "installed": "Zainstalowane",
+      "notFound": "Nieznalezione",
       "hasPlaytime": "Z czasem gry",
       "withAttachedContent": "Zawierające dodatki"
     },
@@ -239,8 +309,14 @@
       "10to50": "10 - 50 godz.",
       "over50": "Powyżej 50 godz."
     },
+    "chips": {
+      "yearRange": "{{from}} - {{to}}",
+      "yearFrom": "Od {{from}}",
+      "yearTo": "Do {{to}}"
+    },
     "allGenres": "Dowolny gatunek",
     "allStatuses": "Dowolny status",
+    "allShelves": "Wszytkie półki",
     "allPlatforms": "Dowolna platforma",
     "allDevelopers": "Dowolny twórca",
     "allPublishers": "Dowolny wydawca",
@@ -250,11 +326,19 @@
     "searchCompanies": "Wyszukaj firmę...",
     "searchCollections": "Wyszukaj kolekcję...",
     "allSources": "Dowolne źródło",
+    "sourcesSelected_one": "{{count}} źródło",
+    "sourcesSelected_few": "{{count}} źródła",
+    "sourcesSelected_many": "{{count}} źródeł",
+    "sourcesSelected_other": "{{count}} źródła",
+    "expandSourceGroup": "Rozwiń źródła {{source}}",
+    "collapseSourceGroup": "Zwiń źródła {{source}}",
     "myRating": {
       "any": "Każda",
       "anyHint": "Gry, które zrecenzowałeś",
       "atLeast": "{{value}}+",
-      "atLeastHint": "Ocenione na {{value}} lub wyżej"
+      "atLeastHint": "Ocenione na {{value}} lub wyżej",
+      "chipAny": "Zrecenzowane",
+      "chipAtLeast": "Ocenione na  {{value}} +"
     },
     "quick": {
       "none": "Brak",
@@ -268,47 +352,100 @@
       "cancelRename": "Anuluj",
       "delete": "Usuń",
       "confirmDelete": "Usuń go"
+    },
+    "save": {
+      "taken": "Istnieje już filtr o tej nazwie."
     }
   },
   "emptyState": {
+    "search": {
+      "title": "Żadna gra nie pasuje do szukanego klucza"
+    },
     "filter": {
       "title": "Żadna gra nie spełnia wybranych kryteriów",
       "subtitle": "Spróbuj wyczyścić filtry, zmienić widok lub przywrócić ustawienia domyślne."
     },
     "library": {
-      "title": "Biblioteka jest pusta"
+      "title": "Biblioteka jest pusta",
+      "addFirstGame": "Dodaj swoją pierwszą grę"
     }
+  },
+  "errorState": {
+    "title": "Nie udało się załadować biblioteki",
+    "retry": "Spróbuj ponownie"
+  },
+  "fallback": {
+    "attachedContent": "powiązana zawartość"
   },
   "confirm": {
     "bulkLaunch": {
       "title": "Zmienić opcje uruchamiania?",
-      "confirm": "Zatwierdź"
+      "willEnable_one": "Opcja «Uruchom grę» zostanie włączona dla {{count}} gry.",
+      "willEnable_few": "Opcja «Uruchom grę» zostanie włączona dla {{count}} gier.",
+      "willEnable_many": "Opcja «Uruchom grę» zostanie włączona dla {{count}} gier.",
+      "willEnable_other": "Opcja «Uruchom grę» zostanie włączona dla {{count}} gier.",
+      "willDisable_one": "Opcja «Uruchom grę» zostanie wyłączona dla {{count}} gry.",
+      "willDisable_few": "Opcja «Uruchom grę» zostanie wyłączona dla {{count}} gier.",
+      "willDisable_many": "Opcja «Uruchom grę» zostanie wyłączona dla {{count}} gier.",
+      "willDisable_other": "Opcja «Uruchom grę» zostanie wyłączona dla {{count}} gier.",
+      "confirm": "Zatwierdź",
+      "confirmBusy": "Zatwierdzanie..."
     },
     "stopImport": {
+      "title": "Przerwać import gier?",
       "confirm": "Zatrzymaj importowanie",
+      "confirmBusy": "Zatrzymywanie...",
       "cancel": "Kontynuuj importowanie"
     },
     "removeFromShelf": {
       "title": "Usunąć grę z półki?",
-      "message": "{{game}} zostanie usunięty z {{shelf}}. Gra pozostanie w Bibliotece."
+      "message": "{{game}} zostanie usunięty z {{shelf}}. Gra pozostanie w Bibliotece.",
+      "confirmBusy": "Usuwanie..."
     },
     "bulkDelete": {
       "title": "Usunąć wybrane karty?",
       "titleShelf": "Usunąć grę z półki?",
-      "messageShelf_one": "Spowoduje usunięcie {{count}} gry z półki \"{{shelf}}\". Gra pozostanie w bibliotece.",
-      "messageShelf_few": "Spowoduje usunięcie {{count}} gier z półki \"{{shelf}}\". Gry pozostaną w bibliotece.",
-      "messageShelf_many": "Spowoduje usunięcie {{count}} gier z półki \"{{shelf}}\". Gry pozostaną w bibliotece.",
-      "messageShelf_other": "Spowoduje usunięcie {{count}} gier z półki \"{{shelf}}\". Gry pozostaną w bibliotece.",
+      "message_one": "Z biblioteki zostanie usunięta {{count}} wybrana pozycja. Jeśli zaznaczono jednocześnie grę główną i jej zawartość dodatkową, pierwszeństwo ma usunięcie gry głównej. Tej operacji nie można cofnąć.",
+      "message_few": "Z biblioteki zostaną usunięte {{count}} wybrane pozycje. Jeśli zaznaczono jednocześnie grę główną i jej zawartość dodatkową, pierwszeństwo ma usunięcie gry głównej. Tej operacji nie można cofnąć.",
+      "message_many": "Z biblioteki zostanie usuniętych {{count}} wybranych pozycji. Jeśli zaznaczono jednocześnie grę główną i jej zawartość dodatkową, pierwszeństwo ma usunięcie gry głównej. Tej operacji nie można cofnąć.",
+      "message_other": "Z biblioteki zostanie usuniętych {{count}} wybranych pozycji. Jeśli zaznaczono jednocześnie grę główną i jej zawartość dodatkową, pierwszeństwo ma usunięcie gry głównej. Tej operacji nie można cofnąć.",
+      "messageShelf_one": "Spowoduje usunięcie {{count}} gry z półki {{shelf}}. Gra pozostanie w bibliotece.",
+      "messageShelf_few": "Spowoduje usunięcie {{count}} gier z półki {{shelf}}. Gry pozostaną w bibliotece.",
+      "messageShelf_many": "Spowoduje usunięcie {{count}} gier z półki {{shelf}}. Gry pozostaną w bibliotece.",
+      "messageShelf_other": "Spowoduje usunięcie {{count}} gier z półki {{shelf}}. Gry pozostaną w bibliotece.",
+      "confirmDeletingBusy": "Usuwanie...",
       "confirmRemovingBusy": "Usuwanie...",
       "confirmDelete": "Usuń wybrane"
     }
   },
   "toast": {
+    "launchBehaviorApplied_one": "Zmieniono opcje uruchomienia dla {{count}} gry.",
+    "launchBehaviorApplied_few": "Zmieniono opcje uruchomienia dla {{count}} gier.",
+    "launchBehaviorApplied_many": "Zmieniono opcje uruchomienia dla {{count}} gier.",
+    "launchBehaviorApplied_other": "Zmieniono opcje uruchomienia dla {{count}} gier.",
+    "removeFromShelfError": "Nie udało się usunąć gry z półki.",
+    "moveCardsError": "Nie udało się przesunąć wybranej karty.",
+    "removedGamesFromShelf_one": "Usunięto {{count}} grę z półki {{shelf}}.",
+    "removedGamesFromShelf_few": "Usunięto {{count}} gry z półki {{shelf}}.",
+    "removedGamesFromShelf_many": "Usunięto {{count}} gier z półki {{shelf}}.",
+    "removedGamesFromShelf_other": "Usunięto {{count}} gry z półki {{shelf}}.",
+    "removeGamesFromShelfError": "Nie udało się usunąć wybranych gier z tej półki.",
+    "shelfOrderError": "Nie udało się zmienić kolejności na półce.",
+    "updatedShelves_one": "Zaktualizowano półkę o {{count}} grę.",
+    "updatedShelves_few": "Zaktualizowano półkę o {{count}} gry.",
+    "updatedShelves_many": "Zaktualizowano półkę o {{count}} gier.",
+    "updatedShelves_other": "Zaktualizowano półkę o {{count}} gry.",
     "filterSaved": "Filtr zapisano jako \"{{name}}\". Znajdziesz go w sekcji «Twoje filtry» -> «Filtr»."
   },
   "cleanup": {
     "offerOne": "{{title}} nadal jest w twojej bibliotece.",
     "description": "Gra bez statusu, nie oznaczona jako posiadana, brak wpisów. Usunąć ją również z biblioteki?",
     "remove": "Usuń z biblioteki"
+  },
+  "groups": {
+    "collapseAll": "Zwiń wszystko",
+    "expandAll": "Rozwiń wszystko",
+    "collapse": "Zwiń {{group}}",
+    "expand": "Rozwiń {{group}}"
   }
 }

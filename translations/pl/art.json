@@ -27,14 +27,18 @@
       "hero": "Wybierz baner",
       "logo": "Wybierz logo"
     },
-    "description": "Od społeczności SteamGridDB oraz z oficjalnego sklepu Steam.",
+    "description": "Ze zbiorów społeczności SteamGridDB oraz z oficjalnego sklepu Steam.",
     "loading": "Wyszukiwanie grafik...",
     "byAuthor": "autor: {{author}}",
+    "selected": "Obecnie",
     "empty": {
+      "hero": "Nie ma banerów dla tej gry.",
       "logo": "Brak logotypów dla tej gry."
     },
     "errors": {
-      "noMatch": "Na SteamGridDB nie ma grafik z tej gry."
-    }
+      "noMatch": "Na SteamGridDB nie ma grafik z tej gry.",
+      "failed": "Nie udało się wczytać grafiki."
+    },
+    "retry": "Spróbuj ponownie"
   }
 }

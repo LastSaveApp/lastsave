@@ -21,6 +21,10 @@
       "neverSynced": "Never synced.",
       "sync": "Sync",
       "hide": "Hide on this game"
+    },
+    "completion": {
+      "question": "Completed at 100%?",
+      "mark": "Mark as 100%"
     }
   },
   "achievement": {
@@ -159,6 +163,7 @@
   "syncResult": {
     "none": "{{platform}} lists no achievements for this game.",
     "notFound": "Couldn't find this game on {{platform}} to read its achievements.",
+    "notInLibrary": "This game isn't in your {{platform}} library. If you own it on another store, pick that store in Edit.",
     "unavailable": "{{platform}} didn't answer. Check you're signed in and try again.",
     "failed": "Couldn't read the achievements from {{platform}}. Try again in a moment.",
     "noSource": "This game isn't on a platform with achievements."

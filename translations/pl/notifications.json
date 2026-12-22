@@ -24,7 +24,17 @@
     "hoursAgo": "{{count}} godz. temu"
   },
   "providerSync": {
-    "gamesTwo": "{{first}} i {{second}}"
+    "updated_one": "Czas rozgrywki na {{provider}} dla {{count}} gry został zmieniony ",
+    "updated_few": "Czas rozgrywki na {{provider}}  dla {{count}} gier został zmieniony",
+    "updated_many": "Czas rozgrywki na {{provider}}  dla {{count}} gier został zmieniony",
+    "updated_other": "Czas rozgrywki na {{provider}}  dla {{count}} gry został zmieniony",
+    "gamesTwo": "{{first}} i {{second}}",
+    "gamesMore_one": "{{first}}, {{second}} i {{count}} więcej",
+    "gamesMore_few": "{{first}}, {{second}} i {{count}} więcej",
+    "gamesMore_many": "{{first}}, {{second}} i {{count}} więcej",
+    "gamesMore_other": "{{first}}, {{second}} i {{count}} więcej",
+    "failed": "Synchronizacja z {{provider}} nie została ukończona.",
+    "failedDescription": "Dane z aktywności zostały niezmienione. Spróbujemy ponownie następnym razem."
   },
   "sessionSaved": {
     "description": "{{title}} · {{duration}}",

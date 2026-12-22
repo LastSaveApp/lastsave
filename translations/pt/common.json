@@ -1,0 +1,77 @@
+{
+  "app": {
+    "name": "LastSave",
+    "description": "Um arquivo pessoal da vida de jogador. Anote as sessões, escreva enquanto joga e acompanhe de vez aquele backlog que um dia vai terminar.",
+    "descriptionShort": "Um arquivo pessoal da vida de jogador. Anote as sessões, escreva enquanto joga e termine o backlog.",
+    "logoAlt": "Logotipo do LastSave"
+  },
+  "actions": {
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "delete": "Apagar",
+    "upload": "Enviar",
+    "back": "Voltar",
+    "continue": "Continuar",
+    "skip": "Pular",
+    "change": "Mudar",
+    "close": "Fechar",
+    "done": "Concluído"
+  },
+  "back": {
+    "toNamed": "Voltar a {{name}}"
+  },
+  "labels": {
+    "never": "Nunca",
+    "unknown": "Desconhecido",
+    "yes": "Sim",
+    "no": "Não",
+    "unknownGame": "Jogo desconhecido",
+    "unknownYear": "Ano desconhecido",
+    "unknownDeveloper": "Estúdio desconhecido",
+    "releaseDateUnknown": "Data de lançamento desconhecida",
+    "searchingGames": "Procurando jogos…",
+    "notSet": "Não definido"
+  },
+  "errors": {
+    "unknown": "Erro desconhecido"
+  },
+  "duration": {
+    "hoursMinutes": "{{hours}}h {{minutes}}m",
+    "hours": "{{hours}}h",
+    "minutes": "{{minutes}}m",
+    "hoursSpaced": "{{value}} h",
+    "minutesSpaced": "{{value}} m"
+  },
+  "splash": {
+    "title": "Preparando tudo",
+    "message": "A biblioteca, as sessões e o que vem a seguir."
+  },
+  "offline": {
+    "title": "Sem conexão",
+    "message": "Isto precisa de internet. Volta sozinho assim que a conexão voltar.",
+    "chip": "Offline · mostrando o que viu por último",
+    "localOnly": "Sem conexão, só aparecem os jogos que já estão no LastSave."
+  },
+  "language": {
+    "community": "{{name}} · Comunidade {{percent}}%",
+    "draft": "{{name}} · Rascunho {{percent}}%",
+    "beta": "{{name}} · Beta",
+    "info": {
+      "community": "Traduzido por jogadores. Se algo soar estranho, conte pelo feedback e melhoramos juntos.",
+      "draft": "Uma tradução ainda em andamento: algum texto pode aparecer em inglês ou mudar. Só as versões de desenvolvimento a oferecem.",
+      "beta": "Traduzido pelo LastSave e ainda em revisão por falantes nativos. Se algo soar estranho, conte pelo feedback.",
+      "personal": "A versão própria, feita no Language Studio. Só este PC a usa."
+    },
+    "personal": "{{name}} · A minha versão"
+  },
+  "tagInput": {
+    "remove": "Remover {{value}}",
+    "addNew": "Adicionar “{{value}}”"
+  },
+  "catalogSearch": {
+    "showMore": "Ver mais resultados",
+    "loadingMore": "Carregando mais resultados…",
+    "exhausted": "Ainda não apareceu? Tente um título mais específico."
+  }
+}

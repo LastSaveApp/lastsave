@@ -16,6 +16,15 @@
     "title": "Actualiza LastSave para abrir esta biblioteca",
     "message": "Esta biblioteca la abrió por última vez una versión más reciente de LastSave, y las versiones anteriores no pueden leerla con seguridad.\n\nInstala la última versión de LastSave e inténtalo de nuevo. Tus datos no cambiaron.\n\n(Formato de biblioteca {{databaseVersion}}; esta versión lee hasta {{supportedVersion}}.)"
   },
+  "startupFailed": {
+    "message": "LastSave no pudo abrirse",
+    "detailWithCopy": "Tu biblioteca sigue en este PC, y LastSave guarda una copia.\n\nReinicia el PC e inténtalo de nuevo. Si vuelve a pasar, instala la última versión desde lastsave.app o pide ayuda en Discord.\n\n{{error}}",
+    "detail": "Tu biblioteca no se ha borrado: sigue en este PC.\n\nReinicia el PC e inténtalo de nuevo. Si vuelve a pasar, instala la última versión desde lastsave.app o pide ayuda en Discord.\n\n{{error}}",
+    "help": "Pedir ayuda en Discord",
+    "openCopies": "Ver la copia",
+    "openFolder": "Abrir la carpeta de datos",
+    "close": "Cerrar"
+  },
   "scanRoots": {
     "desktop": "Escritorio",
     "oneDriveDesktop": "Escritorio de OneDrive",
@@ -67,7 +76,8 @@
         "memories": "Recordando 💭",
         "backlog": "Pendientes 📋",
         "saving": "Guardando 💾",
-        "respawn": "Reviviendo ⏳"
+        "respawn": "Reviviendo ⏳",
+        "coffee": "Un cafecito ☕"
       },
       "stats": {
         "games_one": "🎮 {{value}} juego",
@@ -107,5 +117,9 @@
       "filter": "Archivos de logros",
       "all": "Todos los archivos"
     }
+  },
+  "defaultShelves": {
+    "honor": "Estantería de honor",
+    "archive": "Archivo"
   }
 }

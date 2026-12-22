@@ -1,0 +1,193 @@
+{
+  "statuses": {
+    "wishlist": {
+      "label": "Desejado",
+      "description": "Para ter ou jogar"
+    },
+    "backlog": {
+      "label": "Para jogar",
+      "description": "Para jogar um dia"
+    },
+    "playing": {
+      "label": "Jogando",
+      "description": "Em jogo agora"
+    },
+    "paused": {
+      "label": "Em pausa",
+      "description": "Parado por um tempo"
+    },
+    "played": {
+      "label": "Jogado",
+      "description": "Jogado, sem terminar nem abandonar"
+    },
+    "completed": {
+      "label": "Concluído",
+      "description": "História principal terminada"
+    },
+    "endless": {
+      "label": "Sem fim",
+      "description": "Jogos sem final: joga-se, não se termina"
+    },
+    "dropped": {
+      "label": "Abandonado",
+      "description": "Deixado de lado"
+    },
+    "unstatus": {
+      "label": "Sem estado",
+      "description": "Na biblioteca, ainda sem estado"
+    }
+  },
+  "labels": {
+    "noStatus": "Sem estado"
+  },
+  "launcher": {
+    "steam": "Steam",
+    "epic": "Epic",
+    "xbox": "Xbox",
+    "microsoft_store": "Microsoft Store",
+    "gog": "GOG",
+    "local": "Local",
+    "other": "Outro"
+  },
+  "platformType": {
+    "windows_pc": "Windows / PC",
+    "emulator": "Emulador",
+    "playstation_console": "Console PlayStation",
+    "xbox_console": "Console Xbox",
+    "nintendo_console": "Console Nintendo",
+    "other_console": "Outro console"
+  },
+  "reactions": {
+    "garbage": "Lixo",
+    "bad": "Fraco",
+    "ok": "OK",
+    "great": "Ótimo",
+    "masterpiece": "Obra-prima"
+  },
+  "companyStatus": {
+    "0": "Ativa",
+    "1": "Extinta",
+    "2": "Fundida",
+    "3": "Renomeada"
+  },
+  "relationType": {
+    "base": "Jogo base",
+    "dlc": "DLC",
+    "expansion": "Expansão",
+    "mod": "Mod",
+    "dlcOrExpansion": "DLC / Expansão",
+    "attachedContent": "Conteúdo adicional",
+    "included": "Incluído"
+  },
+  "achievements": {
+    "trophy": {
+      "label": "Troféu",
+      "chip": "Marco: Troféu",
+      "description": "Um troféu, uma façanha, tudo o que mereça ser marcado."
+    },
+    "boss_combat": {
+      "label": "Chefe",
+      "chip": "Marco: Chefe",
+      "description": "Um chefe encontrado ou vencido, uma masmorra limpa."
+    },
+    "upgrade": {
+      "label": "Melhoria",
+      "chip": "Marco: Melhoria",
+      "description": "Mais força: uma habilidade nova, mais vida, um motor afinado."
+    },
+    "treasure_loot": {
+      "label": "Item",
+      "chip": "Marco: Item",
+      "description": "Algo que se obteve: um tesouro, uma arma, um carro, uma carta."
+    },
+    "easter_egg_secret": {
+      "label": "Segredo",
+      "chip": "Marco: Segredo",
+      "description": "Um detalhe escondido, um easter egg ou um segredo descoberto."
+    },
+    "record_high_score": {
+      "label": "Recorde",
+      "chip": "Marco: Recorde",
+      "description": "Um tempo, uma pontuação, uma sequência, um desafio vencido."
+    },
+    "rank_level": {
+      "label": "Rank / Nível",
+      "chip": "Marco: Rank",
+      "description": "Um nível máximo, uma tabela ou um rank competitivo."
+    },
+    "chapter": {
+      "label": "Objetivo",
+      "chip": "Marco: Objetivo",
+      "description": "Um objetivo, um capítulo ou um contrato cumprido."
+    },
+    "discovery": {
+      "label": "Área",
+      "chip": "Marco: Área",
+      "description": "Uma zona, uma masmorra, um mundo ou um planeta alcançado."
+    },
+    "character": {
+      "label": "Personagem",
+      "chip": "Marco: Personagem",
+      "description": "Alguém que apareceu, se juntou ou foi desbloqueado."
+    },
+    "moment": {
+      "label": "Momento",
+      "chip": "Marco: Momento",
+      "description": "Uma cena que ficou: uma revelação, uma morte, uma reviravolta."
+    },
+    "choice": {
+      "label": "Escolha",
+      "chip": "Marco: Escolha",
+      "description": "Uma escolha que mudou o rumo da história."
+    },
+    "ending": {
+      "label": "Final",
+      "chip": "Marco: Final",
+      "description": "Um final alcançado: o verdadeiro, um secreto, o final B."
+    },
+    "other": {
+      "label": "Outro",
+      "chip": "Marco: Outro",
+      "description": "Qualquer coisa memorável."
+    }
+  },
+  "platform": {
+    "windows_pc": "Windows / PC",
+    "emulator": "Emulador",
+    "playstation_console": "Console PlayStation",
+    "xbox_console": "Console Xbox",
+    "nintendo_console": "Console Nintendo",
+    "other_console": "Outro"
+  },
+  "scanWarnings": {
+    "already_in_library": "Já está na biblioteca",
+    "no_catalog_match": "Não foi possível identificar",
+    "catalog_lookup_failed": "Não foi possível consultar o catálogo para este",
+    "shortcut_missing": "Nenhum atalho encontrado",
+    "executable_missing": "Executável não encontrado",
+    "emulator_unresolved": "Não foi possível localizar o executável do emulador",
+    "parent_unresolved": "Não foi possível localizar o jogo base",
+    "disc_incomplete": "O disco está incompleto: falta na pasta uma faixa que o .cue indica",
+    "launcher_without_executable": "Encontrado pelo launcher, sem executável direto",
+    "found_on_multiple_stores": "Encontrado em mais de uma loja",
+    "in_bundle": "Já faz parte de outro jogo da biblioteca — adicione só se for uma cópia à parte"
+  },
+  "completion": {
+    "main": {
+      "label": "História principal",
+      "description": "A história principal, terminada",
+      "withStatus": "Concluído · História principal"
+    },
+    "extras": {
+      "label": "História + extras",
+      "description": "A história principal e o conteúdo secundário",
+      "withStatus": "Concluído · História + extras"
+    },
+    "full": {
+      "label": "100%",
+      "description": "Tudo: todas as conquistas ou troféus, uma platina",
+      "withStatus": "Concluído · 100%"
+    },
+    "none": "Sem definir"
+  }
+}

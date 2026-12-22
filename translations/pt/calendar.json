@@ -1,0 +1,119 @@
+{
+  "title": "Calendário",
+  "toolbar": {
+    "previousMonth": "Mês anterior",
+    "nextMonth": "Mês seguinte",
+    "pickMonth": "Escolher mês",
+    "previousYear": "Ano anterior",
+    "nextYear": "Ano seguinte",
+    "today": "Hoje",
+    "scope": "Jogos mostrados",
+    "scopes": {
+      "all": "Todos",
+      "mine": "Meus",
+      "notable": "Destaques"
+    },
+    "view": "Vista",
+    "views": {
+      "month": "Mês",
+      "timeline": "Cronologia",
+      "agenda": "Agenda"
+    },
+    "events": "Eventos"
+  },
+  "month": {
+    "undated": "{{month}}, sem dia certo",
+    "more": "+{{count}}",
+    "undatedCount_one": "{{count}} jogo",
+    "undatedCount_many": "{{count}} jogos",
+    "undatedCount_other": "{{count}} jogos"
+  },
+  "timeline": {
+    "more_one": "+{{count}} lançamento",
+    "more_many": "+{{count}} lançamentos",
+    "more_other": "+{{count}} lançamentos"
+  },
+  "agenda": {
+    "empty": "Nada sai este mês.",
+    "unannounced": "A anunciar"
+  },
+  "milestones": {
+    "release": "Lançamento",
+    "onePointOh": "Versão 1.0",
+    "earlyAccess": "Acesso antecipado",
+    "advancedAccess": "Acesso adiantado",
+    "beta": "Beta",
+    "alpha": "Alfa"
+  },
+  "precision": {
+    "quarter": "T{{quarter}} {{year}}",
+    "tbd": "A anunciar"
+  },
+  "marks": {
+    "owned": "Na biblioteca",
+    "addOn": "Expansão de {{title}}",
+    "content": "Em {{title}}",
+    "reminded": "Aviso ativado",
+    "notify": "Avisar"
+  },
+  "detail": {
+    "close": "Fechar",
+    "empty": "Nada sai neste dia.",
+    "otherDates": "Outras datas",
+    "actions": {
+      "notify": "Avisar",
+      "notifying": "Vamos avisar"
+    },
+    "notifyAutoHint": "Os jogos Desejados ou Para jogar avisam quando saem.",
+    "hints": {
+      "onePointOh": "Sai do acesso antecipado: o lançamento completo.",
+      "earlyAccess": "Jogável antes do lançamento completo, ainda em produção.",
+      "advancedAccess": "Para quem reservou uma edição especial: jogar antes."
+    },
+    "event": {
+      "games_zero": "{{count}} jogos",
+      "games_one": "{{count}} jogo",
+      "games_many": "{{count}} jogos",
+      "games_other": "{{count}} jogos",
+      "open": "Detalhes do evento"
+    }
+  },
+  "empty": {
+    "mine": {
+      "title": "Nada dos meus jogos sai este mês",
+      "body": "Marque um jogo como Desejado e ele aparece aqui com a data. Por agora, estes são os destaques.",
+      "action": "Ver destaques"
+    }
+  },
+  "states": {
+    "error": "O calendário não conseguiu carregar este mês.",
+    "retry": "Tentar de novo"
+  },
+  "notices": {
+    "today": {
+      "release": "{{title}} sai hoje",
+      "onePointOh": "{{title}} chega hoje à versão 1.0",
+      "earlyAccess": "{{title}} entra hoje em acesso antecipado",
+      "advancedAccess": "O acesso adiantado a {{title}} começa hoje",
+      "beta": "A beta de {{title}} começa hoje"
+    },
+    "tomorrow": {
+      "release": "{{title}} sai amanhã",
+      "onePointOh": "{{title}} chega amanhã à versão 1.0",
+      "earlyAccess": "{{title}} entra amanhã em acesso antecipado",
+      "advancedAccess": "O acesso adiantado a {{title}} começa amanhã",
+      "beta": "A beta de {{title}} começa amanhã"
+    },
+    "delayed": "{{title}} foi adiado",
+    "delayedFromTo": "De {{from}} para {{to}}.",
+    "eventToday": "Hoje: {{title}} às {{time}}",
+    "eventStarting": "{{title}} começa agora",
+    "reasons": {
+      "wishlist": "Está nos Desejados.",
+      "backlog": "Está em Para jogar.",
+      "reminder": "Com aviso ativado."
+    },
+    "open": "Abrir calendário",
+    "watch": "Ver transmissão"
+  }
+}

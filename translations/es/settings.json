@@ -286,15 +286,15 @@
     },
     "hide": {
       "title": "Ocultar o mostrar el overlay",
-      "description": "Quita el overlay de la pantalla, píldora incluida, y lo devuelve."
+      "description": "Quita el overlay de la pantalla y lo devuelve. La nota fijada tiene su propio atajo."
     },
     "screenshot": {
       "title": "Captura",
       "description": "Captura el juego y la guarda con la sesión."
     },
     "quickJournal": {
-      "title": "Añadir una nota",
-      "description": "Abre la nota de una línea en el overlay. Si lo presionas justo después de una captura, te deja ordenarla."
+      "title": "Archivar la última captura",
+      "description": "Justo después de una captura o un clip, te la abre sobre el juego para elegir en qué se convierte: una entrada de diario o un hito."
     },
     "pause": {
       "title": "Pausar o reanudar",
@@ -321,6 +321,14 @@
       "seconds_one": "{{count}} s",
       "seconds_many": "{{count}} s",
       "seconds_other": "{{count}} s"
+    },
+    "notebook": {
+      "title": "Notebook",
+      "description": "Abre el notebook del juego mientras juegas. Presiónalo otra vez, o Esc, para volver al juego."
+    },
+    "noteHide": {
+      "title": "Ocultar o mostrar la nota fijada",
+      "description": "Quita de en medio la nota fijada sobre el juego y la devuelve donde estaba. Sigue fijada."
     }
   },
   "games": {
@@ -335,6 +343,46 @@
       "title": "Revisar al iniciar",
       "description": "Una vez al día, la primera vez que abres LastSave, busca juegos que aún no tienes. Solo te avisa cuando encuentra algo nuevo.",
       "keywords": "juegos nuevos, revisar, inicio, automático"
+    },
+    "groups": {
+      "storeSync": "Horas de las tiendas"
+    },
+    "steamSync": {
+      "title": "Steam",
+      "description": "Mantén las horas de cada juego de Steam al día con tu cuenta de Steam. Los juegos que apagues a mano se quedan apagados.",
+      "keywords": "sincronizar, sincronización, horas, tiempo de juego, steam"
+    },
+    "epicSync": {
+      "title": "Epic Games",
+      "description": "Mantén las horas de cada juego de Epic al día con tu cuenta de Epic. Los juegos que apagues a mano se quedan apagados.",
+      "keywords": "sincronizar, sincronización, horas, tiempo de juego, epic"
+    },
+    "xboxSync": {
+      "title": "Xbox",
+      "description": "Mantén las horas de cada juego de Xbox al día con tu cuenta de Xbox. Los juegos que apagues a mano se quedan apagados.",
+      "keywords": "sincronizar, sincronización, horas, tiempo de juego, xbox, microsoft store"
+    },
+    "gogSync": {
+      "title": "GOG",
+      "description": "Mantén las horas de cada juego de GOG al día con tu cuenta de GOG. Los juegos que apagues a mano se quedan apagados.",
+      "keywords": "sincronizar, sincronización, horas, tiempo de juego, gog"
+    },
+    "storeSync": {
+      "summary_one": "Activo en {{on}} de {{count}} juego",
+      "summary_many": "Activo en {{on}} de {{count}} juegos",
+      "summary_other": "Activo en {{on}} de {{count}} juegos",
+      "noGames": "Aún no tienes juegos de {{store}} en tu biblioteca",
+      "turnedOn": "Las horas vuelven a sincronizarse con {{store}}",
+      "turnedOff": "Las horas ya no se sincronizan con {{store}}",
+      "failed": "No se pudo cambiar la sincronización de horas. Inténtalo de nuevo.",
+      "off": "Apagado en {{games}}",
+      "stillOff_one": "{{games}} sigue apagado, como lo dejaste.",
+      "stillOff_many": "Estos siguen apagados, como los dejaste: {{games}}.",
+      "stillOff_other": "Estos siguen apagados, como los dejaste: {{games}}.",
+      "includeOff_one": "Encenderlo también",
+      "includeOff_many": "Encenderlos también",
+      "includeOff_other": "Encenderlos también",
+      "allOn": "Todos tus juegos de {{store}} sincronizan sus horas"
     },
     "configure": "Configurar",
     "foldersSaved": "Carpetas de búsqueda de Windows guardadas.",
@@ -639,10 +687,11 @@
     },
     "tip": {
       "title": "¿Te gusta LastSave?",
-      "description": "Lo hace un solo desarrollador, una actualización a la vez. Si te ayuda a terminar tus pendientes o a revivir tus juegos favoritos, una propina lo mantiene en marcha y significa mucho.",
+      "description": "Lo hace un solo desarrollador, una actualización a la vez. Si te ayuda a terminar tus pendientes o a revivir tus juegos favoritos, apoyarlo cada mes o con una propina lo mantiene en marcha y significa mucho.",
       "keywords": "donar, donación, propina, café, invítame un café, apoyar, patrocinar, patreon, ko-fi, dinero, contribuir, ayudar al desarrollador",
-      "action": "Apoyar LastSave",
-      "via": "Abre {{platform}} en tu navegador"
+      "action": "Apoya cada mes",
+      "oneTime": "Propina única",
+      "via": "Abre {{membership}} o {{tip}} en tu navegador"
     },
     "star": {
       "title": "Dale una estrella en GitHub",

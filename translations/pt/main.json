@@ -1,0 +1,125 @@
+{
+  "signIn": {
+    "steam": "Conectar Steam",
+    "epic": "Conectar Epic Games",
+    "xbox": "Conectar Xbox",
+    "gog": "Conectar GOG"
+  },
+  "uninstall": {
+    "title": "Desinstalar o LastSave",
+    "message": "Manter os dados do LastSave?",
+    "detail": "Jogos, anotações e capturas ficam guardados, a menos que sejam apagados.\nAo apagar, vão para a Lixeira (Reciclagem).",
+    "keep": "Manter os meus dados",
+    "delete": "Apagar tudo"
+  },
+  "databaseTooNew": {
+    "title": "Atualize o LastSave para abrir esta biblioteca",
+    "message": "Esta biblioteca foi aberta por último numa versão mais recente do LastSave, e as versões anteriores não conseguem lê-la com segurança.\n\nInstale a versão mais recente do LastSave e tente de novo. Os dados não foram alterados.\n\n(Formato da biblioteca {{databaseVersion}}; esta versão lê até {{supportedVersion}}.)"
+  },
+  "startupFailed": {
+    "message": "Não foi possível abrir o LastSave",
+    "detailWithCopy": "A biblioteca continua neste PC, e o LastSave guarda uma cópia dela.\n\nReinicie o PC e tente de novo. Se voltar a acontecer, instale a versão mais recente em lastsave.app ou peça ajuda no Discord.\n\n{{error}}",
+    "detail": "A biblioteca não foi apagada: continua neste PC.\n\nReinicie o PC e tente de novo. Se voltar a acontecer, instale a versão mais recente em lastsave.app ou peça ajuda no Discord.\n\n{{error}}",
+    "help": "Pedir ajuda no Discord",
+    "openCopies": "Ver a cópia",
+    "openFolder": "Abrir a pasta de dados",
+    "close": "Fechar"
+  },
+  "scanRoots": {
+    "desktop": "Área de Trabalho",
+    "oneDriveDesktop": "Área de Trabalho do OneDrive",
+    "publicDesktop": "Área de Trabalho pública",
+    "startMenu": "Programas do menu Iniciar",
+    "commonStartMenu": "Programas do menu Iniciar (todos)",
+    "epicManifests": "Manifestos da Epic",
+    "customFolder": "Pasta de pesquisa própria"
+  },
+  "discord": {
+    "playing": {
+      "headline": "LastSave | {{title}}",
+      "hours": "{{hours}} h",
+      "justStarted": "Começando agora",
+      "rating": "⭐ {{rating}}/10",
+      "reactions": {
+        "garbage": "💩 Lixo",
+        "bad": "👎 Fraco",
+        "ok": "👍 OK",
+        "great": "❤️ Ótimo",
+        "masterpiece": "💎 Obra-prima"
+      },
+      "achievements": "🏆 {{unlocked}}/{{total}} conquistas",
+      "milestones_one": "🚩 {{count}} marco",
+      "milestones_many": "🚩 {{count}} marcos",
+      "milestones_other": "🚩 {{count}} marcos",
+      "journals_one": "📝 {{count}} entrada de diário",
+      "journals_many": "📝 {{count}} entradas de diário",
+      "journals_other": "📝 {{count}} entradas de diário",
+      "sessions_one": "⏱️ {{count}} sessão",
+      "sessions_many": "⏱️ {{count}} sessões",
+      "sessions_other": "⏱️ {{count}} sessões",
+      "paused": "Em pausa",
+      "badge": "Acompanhando com o LastSave"
+    },
+    "idle": {
+      "name": "LastSave | {{line}}",
+      "moods": {
+        "picking": "Qual o próximo? 🎲",
+        "warmup": "Aquecendo 🔥",
+        "journal": "No diário 📝",
+        "chilling": "Na calma 🎧",
+        "adventure": "Em aventura 🐉",
+        "collection": "Na biblioteca 📚",
+        "nap": "Recarregando 💤",
+        "oneMore": "Só mais uma? 🎮",
+        "grinding": "Farmando ✨",
+        "trophies": "Caça-troféus 🏆",
+        "memories": "Relembrando 💭",
+        "backlog": "Vida de backlog 📋",
+        "saving": "Guardando 💾",
+        "respawn": "Respawn em 3, 2… ⏳",
+        "coffee": "Hora do café ☕"
+      },
+      "stats": {
+        "games_one": "🎮 {{value}} jogo",
+        "games_many": "🎮 {{value}} jogos",
+        "games_other": "🎮 {{value}} jogos",
+        "hours_one": "⏱️ {{hours}} hora jogada",
+        "hours_many": "⏱️ {{hours}} horas jogadas",
+        "hours_other": "⏱️ {{hours}} horas jogadas",
+        "completed_one": "✅ {{value}} jogo concluído",
+        "completed_many": "✅ {{value}} jogos concluídos",
+        "completed_other": "✅ {{value}} jogos concluídos",
+        "playing_one": "🕹️ {{value}} jogando",
+        "playing_many": "🕹️ {{value}} jogando",
+        "playing_other": "🕹️ {{value}} jogando",
+        "backlog_one": "🎯 {{value}} para jogar",
+        "backlog_many": "🎯 {{value}} para jogar",
+        "backlog_other": "🎯 {{value}} para jogar",
+        "logs_one": "📖 {{value}} anotação",
+        "logs_many": "📖 {{value}} anotações",
+        "logs_other": "📖 {{value}} anotações",
+        "journals_one": "📝 {{value}} diário",
+        "journals_many": "📝 {{value}} diários",
+        "journals_other": "📝 {{value}} diários",
+        "milestones_one": "🚩 {{value}} marco",
+        "milestones_many": "🚩 {{value}} marcos",
+        "milestones_other": "🚩 {{value}} marcos"
+      },
+      "avatar": "lastsave.app"
+    },
+    "buttons": {
+      "getLastSave": "💾 Obter o LastSave!"
+    }
+  },
+  "achievements": {
+    "localFile": {
+      "title": "Escolha o arquivo de conquistas",
+      "filter": "Arquivos de conquistas",
+      "all": "Todos os arquivos"
+    }
+  },
+  "defaultShelves": {
+    "honor": "Estante de honra",
+    "archive": "Arquivo"
+  }
+}

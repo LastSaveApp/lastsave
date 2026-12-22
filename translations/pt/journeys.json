@@ -1,0 +1,250 @@
+{
+  "page": {
+    "title": "Missões",
+    "subtitle": "Jogos com um propósito e um fim."
+  },
+  "sections": {
+    "inProgress": "Em curso",
+    "finished": "Cumpridas",
+    "suggestions": "Escondidas na biblioteca",
+    "path": "O caminho",
+    "games": "Jogos",
+    "collapse": "Ocultar {{section}}",
+    "expand": "Mostrar {{section}}",
+    "onHold": "Em espera"
+  },
+  "actions": {
+    "newJourney": "Nova missão",
+    "openJourney": "Abrir {{name}}",
+    "edit": "Editar missão",
+    "delete": "Apagar missão",
+    "share": "Compartilhar",
+    "addGames": "Adicionar jogos",
+    "remove": "Remover da missão",
+    "skip": "Pular",
+    "unskip": "Contar de novo",
+    "addToJourney": "Adicionar a uma missão",
+    "turnIntoJourney": "Transformar em missão",
+    "startJourney": "Começar esta missão",
+    "seeJourney": "Ver a missão",
+    "newWithGame": "Nova missão com este jogo",
+    "back": "Missões",
+    "allJourneys": "Todas as missões",
+    "fromSaga": "De uma saga",
+    "openGameNamed": "Abrir {{title}}",
+    "seeGameNamed": "Ver {{title}}",
+    "reorder": "Arraste para reordenar",
+    "changeStatus": "Mudar estado",
+    "setStatus": "Definir estado",
+    "addToLibrary": "Adicionar à biblioteca",
+    "fromShelf": "De uma estante",
+    "showSuggestions": "Ver sugestões",
+    "showSuggestionsHint": "Mostrar as sugestões de novo",
+    "reorderJourney": "Arraste para reordenar",
+    "fromGoty": "Dos GOTY"
+  },
+  "labels": {
+    "kicker": "Missão",
+    "progress": "{{done}} de {{counted}} concluídos",
+    "progressPlay": "{{done}} de {{counted}} jogados",
+    "percent": "{{percent}}%",
+    "upNext": "Próximo",
+    "nowPlaying": "Jogando agora",
+    "complete": "Cumprida",
+    "finishedOn": "Cumprida em {{date}}",
+    "notInLibrary": "Fora da biblioteca",
+    "skipped": "Pulado",
+    "gameCount_zero": "Nenhum jogo",
+    "gameCount_one": "{{count}} jogo",
+    "gameCount_many": "{{count}} jogos",
+    "gameCount_other": "{{count}} jogos",
+    "position": "{{position}} de {{total}}",
+    "hours": "em toda a missão",
+    "finishedCount_zero": "{{count}} cumpridas",
+    "finishedCount_one": "{{count}} cumprida",
+    "finishedCount_many": "{{count}} cumpridas",
+    "finishedCount_other": "{{count}} cumpridas",
+    "inProgressCount_one": "{{count}} em curso",
+    "inProgressCount_many": "{{count}} em curso",
+    "inProgressCount_other": "{{count}} em curso",
+    "coverAlt": "Capa de {{title}}",
+    "nothingUpNext": "Todos os jogos estão concluídos ou pulados",
+    "started": "iniciada",
+    "upNextPlayed": "Próximo · jogado {{when}}",
+    "nowPlayingPlayed": "Jogando agora · jogado {{when}}",
+    "noHours": "—",
+    "onHold": "Em espera"
+  },
+  "goals": {
+    "finish": {
+      "label": "Concluir todos",
+      "description": "Um jogo conta quando está Concluído ou Sem fim."
+    },
+    "play": {
+      "label": "Jogar todos",
+      "description": "Um jogo conta quando está Jogado, Abandonado ou Sem fim."
+    }
+  },
+  "emptyState": {
+    "title": "Para onde agora?",
+    "body": "Uma missão é um grupo de jogos com um propósito: todos os Zelda, os jogos da infância, os que ficaram pela metade. O LastSave conta cada um que terminar.",
+    "detailGames": "Ainda não há jogos nesta missão."
+  },
+  "editor": {
+    "createTitle": "Nova missão",
+    "editTitle": "Editar missão",
+    "subtitle": "Um nome, um objetivo e os jogos, na ordem em que vai jogar.",
+    "name": "Nome",
+    "namePlaceholder": "Todos os Zelda principais",
+    "purpose": "Motivo",
+    "purposePlaceholder": "Opcional. Por ordem de lançamento, como nunca consegui.",
+    "goal": "Objetivo",
+    "games": "Jogos",
+    "noGames": "Ainda não há jogos. Adicione da biblioteca ou pesquise qualquer jogo.",
+    "create": "Criar missão",
+    "save": "Guardar",
+    "discardTitle": "Descartar esta missão?",
+    "discardMessage": "As alterações feitas aqui serão perdidas.",
+    "discardConfirm": "Descartar",
+    "keepEditing": "Voltar a editar",
+    "onHold": "Em espera",
+    "onHoldHint": "Deixar de lado: mantém o progresso, fora da barra lateral e do Início até ser retomada",
+    "sortBy": "Ordenar por",
+    "sort": {
+      "release": "Data de lançamento",
+      "rating": "Avaliação",
+      "title": "Nome"
+    }
+  },
+  "picker": {
+    "title": "Adicionar jogos",
+    "searchPlaceholder": "Pesquisar na biblioteca ou qualquer jogo",
+    "clearSearch": "Limpar pesquisa",
+    "inLibrary": "Na biblioteca",
+    "moreGames": "Mais jogos",
+    "searching": "Pesquisando…",
+    "noResults": "Nenhum jogo encontrado.",
+    "selected_zero": "Nenhum jogo na missão",
+    "selected_one": "{{count}} jogo na missão",
+    "selected_many": "{{count}} de jogos na missão",
+    "selected_other": "{{count}} jogos na missão"
+  },
+  "suggestions": {
+    "seriesDetail_one": "Tem {{count}}",
+    "seriesDetail_many": "Tem {{count}}",
+    "seriesDetail_other": "Tem {{count}}",
+    "seriesDone_one": "Tem {{count}} · {{done}} terminados",
+    "seriesDone_many": "Tem {{count}} · {{done}} terminados",
+    "seriesDone_other": "Tem {{count}} · {{done}} terminados",
+    "unfinishedName": "Termine o que começou",
+    "unfinishedDetail_one": "{{count}} jogando ou em pausa",
+    "unfinishedDetail_many": "{{count}} jogando ou em pausa",
+    "unfinishedDetail_other": "{{count}} jogando ou em pausa",
+    "playedName": "Jogados, nunca terminados",
+    "playedDetail_one": "{{count}} jogo com horas",
+    "playedDetail_many": "{{count}} jogos com horas",
+    "playedDetail_other": "{{count}} jogos com horas",
+    "expansionsName": "Expansões por jogar",
+    "expansionsDetail_one": "{{count}} para jogos terminados",
+    "expansionsDetail_many": "{{count}} para jogos terminados",
+    "expansionsDetail_other": "{{count}} para jogos terminados",
+    "hide": "Ocultar",
+    "hideHint": "Oculta as sugestões; Ver sugestões traz de volta",
+    "scrollLeft": "Sugestões anteriores",
+    "scrollRight": "Mais sugestões"
+  },
+  "detail": {
+    "notFound": "Esta missão já não existe."
+  },
+  "delete": {
+    "title": "Apagar esta missão?",
+    "message": "{{name}} será apagada. Os jogos e tudo o que foi anotado ficam na biblioteca.",
+    "confirm": "Apagar"
+  },
+  "addTo": {
+    "title": "Adicionar a uma missão",
+    "subtitle": "{{title}} nas missões",
+    "empty": "Ainda não há missões."
+  },
+  "gameDetail": {
+    "title": "Missões"
+  },
+  "finale": {
+    "kicker": "Missão cumprida",
+    "summary_one": "{{count}} jogo · {{hours}}",
+    "summary_many": "{{count}} de jogos · {{hours}}",
+    "summary_other": "{{count}} jogos · {{hours}}",
+    "since": "Iniciada em {{date}}",
+    "close": "Seguir em frente",
+    "open": "Ver a missão"
+  },
+  "toasts": {
+    "created": "{{name}} começou",
+    "saved": "Missão guardada",
+    "deleted": "Missão apagada",
+    "saveFailed": "Não foi possível guardar a missão",
+    "deleteFailed": "Não foi possível apagar a missão",
+    "gameDone": "{{done}} de {{counted}} em {{name}}",
+    "gameDoneUpNext": "Próximo: {{title}}",
+    "addedToJourney": "Adicionado a {{name}}",
+    "removedFromJourney": "Removido de {{name}}",
+    "journeysUpdated": "Missões atualizadas",
+    "addedToLibrary": "{{title}} está na biblioteca"
+  },
+  "saga": {
+    "subtitle": "Todos os jogos da saga, do mais novo ao mais antigo. Os da biblioteca estão marcados.",
+    "filters": {
+      "main": "Principais",
+      "remakes": "Remakes e remasters"
+    },
+    "loading": "Procurando todos os jogos da saga…",
+    "empty": "O IGDB não tem jogos para esta saga.",
+    "error": "Não foi possível falar com o IGDB. Tente de novo daqui a pouco.",
+    "searchPlaceholder": "Pesquisar nesta saga",
+    "noMatch": "Nenhum jogo desta saga encontrado."
+  },
+  "shelfPicker": {
+    "title": "De uma estante",
+    "subtitle": "Escolha uma estante e depois os jogos que quer no caminho.",
+    "empty": "Ainda não há estantes.",
+    "gamesSubtitle": "Na ordem da estante. Marque os desta missão; a estante não muda.",
+    "emptyShelf": "Esta estante ainda não tem jogos.",
+    "searchPlaceholder": "Pesquisar nesta estante",
+    "noMatch": "Nenhum jogo desta estante encontrado."
+  },
+  "share": {
+    "dialogTitle": "Compartilhar missão",
+    "kicker": "Missão",
+    "kickerComplete": "Missão cumprida",
+    "headlineComplete": "{{done}}/{{counted}}",
+    "since": "Desde {{date}}",
+    "period": "{{from}} → {{to}}",
+    "descriptionProgress": "{{name}}: {{done}} de {{counted}} até agora, no LastSave.",
+    "descriptionComplete": "{{name}}: todos os {{count}} concluídos, {{hours}} de jogo. Acompanhado no LastSave.",
+    "hoursChart": "Para onde foram as horas",
+    "hoursChartRest_one": "+{{count}} jogo a mais",
+    "hoursChartRest_many": "+{{count}} jogos a mais",
+    "hoursChartRest_other": "+{{count}} jogos a mais"
+  },
+  "list": {
+    "inLibrary": "Na biblioteca",
+    "selected_zero": "{{count}} escolhidos · {{owned}} na biblioteca",
+    "selected_one": "{{count}} escolhido · {{owned}} na biblioteca",
+    "selected_many": "{{count}} escolhidos · {{owned}} na biblioteca",
+    "selected_other": "{{count}} escolhidos · {{owned}} na biblioteca",
+    "confirm": "Adicionar à missão",
+    "onJourney": "Na missão",
+    "clearSearch": "Limpar pesquisa",
+    "selectAll": "Escolher todos",
+    "selectNone": "Tirar todos"
+  },
+  "goty": {
+    "title": "Jogos do Ano",
+    "subtitle": "O vencedor de cada ano, do mais novo ao mais antigo. Marque os desta missão.",
+    "journeyName": "Jogos do Ano",
+    "loading": "Reunindo todos os Jogos do Ano…",
+    "empty": "Nenhum vencedor para mostrar.",
+    "searchPlaceholder": "Pesquisar entre os vencedores",
+    "noMatch": "Nenhum vencedor encontrado."
+  }
+}

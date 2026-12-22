@@ -1,0 +1,169 @@
+{
+  "page": {
+    "title": "Estantes",
+    "subtitle": "Coleções próprias, como a estante de casa. Fixe até seis na barra lateral.",
+    "addShelf": "Adicionar estante"
+  },
+  "actions": {
+    "openShelf": "Abrir {{name}}",
+    "editShelf": "Editar {{name}}",
+    "reorderShelf": "Arraste para reordenar"
+  },
+  "loadingShelves": "Carregando estantes…",
+  "emptyState": "Ainda não há estantes. Use Adicionar estante para criar a primeira.",
+  "gameCount_zero": "Nenhum jogo",
+  "gameCount_one": "{{count}} jogo",
+  "gameCount_many": "{{count}} jogos",
+  "gameCount_other": "{{count}} jogos",
+  "iconPicker": {
+    "title": "Ícone da estante",
+    "close": "Fechar o seletor de ícones",
+    "searchHint": "Pesquise qualquer coisa (uma estrela, um carro, uma espada) e é provável que haja um ícone.",
+    "searchPlaceholder": "Pesquisar ícones em todos os pacotes…",
+    "currentIcon": "Ícone atual",
+    "starterHint": "Alguns para começar.",
+    "loading": "Carregando ícones…",
+    "noResults": "Nenhum ícone encontrado.",
+    "previewLabel": "Ver o ícone",
+    "closePreview": "Fechar a vista do ícone",
+    "confirm": "Usar este ícone"
+  },
+  "gamePicker": {
+    "title": "Adicionar jogos a {{name}}",
+    "hintWithShelf_zero": "{{count}} escolhidos · ficam ao guardar a estante",
+    "hintWithShelf_one": "{{count}} escolhido · fica ao guardar a estante",
+    "hintWithShelf_many": "{{count}} escolhidos · ficam ao guardar a estante",
+    "hintWithShelf_other": "{{count}} escolhidos · ficam ao guardar a estante",
+    "hintImmediately_one": "{{count}} na estante · guardado ao escolher",
+    "hintImmediately_many": "{{count}} na estante · guardado ao escolher",
+    "hintImmediately_other": "{{count}} na estante · guardado ao escolher"
+  },
+  "manage": {
+    "discardTitle": "Descartar as alterações?",
+    "discardMessage": "As alterações em “{{name}}” não foram guardadas."
+  },
+  "create": {
+    "title": "Nova estante",
+    "subtitle": "Dê um nome, um ícone e uma cor, e adicione jogos agora ou depois.",
+    "close": "Fechar nova estante",
+    "submit": "Criar estante",
+    "discardTitle": "Descartar esta estante?",
+    "discardMessage": "Ainda não foi criada: o nome e os jogos escolhidos serão perdidos.",
+    "discardConfirm": "Descartar",
+    "keepEditing": "Voltar a editar"
+  },
+  "form": {
+    "delete": "Apagar",
+    "name": "Nome",
+    "namePlaceholder": "Nome da estante",
+    "charactersLeft_zero": "Restam {{count}} caracteres",
+    "charactersLeft_one": "Resta {{count}} caractere",
+    "charactersLeft_many": "Restam {{count}} caracteres",
+    "charactersLeft_other": "Restam {{count}} caracteres",
+    "icon": "Ícone",
+    "colorLabel": "Cor",
+    "description": "O que é",
+    "descriptionPlaceholder": "Uma ou duas linhas sobre esta estante: os jogos que me fizeram o jogador que sou…"
+  },
+  "games": {
+    "title": "Jogos",
+    "addGames": "Adicionar jogos",
+    "empty": "Ainda não há jogos nesta estante. Adicione alguns, da biblioteca ou de onde quiser.",
+    "remove": "Remover da estante",
+    "reorder": "Arraste para reordenar"
+  },
+  "delete": {
+    "title": "Apagar a estante?",
+    "message": "Isto apaga “{{name}}” e o agrupamento dos jogos. Os jogos da biblioteca e as anotações continuam intactos.",
+    "confirm": "Apagar estante"
+  },
+  "toasts": {
+    "saveFailed": "Não foi possível guardar a estante.",
+    "updated": "{{name}} atualizada.",
+    "created": "{{name}} criada.",
+    "gamesUpdateFailed": "Não foi possível atualizar os jogos da estante.",
+    "deleted": "Estante apagada.",
+    "deleteFailed": "Não foi possível apagar a estante.",
+    "reorderShelvesFailed": "Não foi possível reordenar as estantes."
+  },
+  "ideas": {
+    "title": "Precisa de uma ideia?",
+    "items": {
+      "withFriends": "Com amigos",
+      "soulslike": "Soulslike",
+      "comfort": "Para relaxar",
+      "retro": "Retrô e emulados",
+      "finished": "Terminados",
+      "endless": "Sempre volto"
+    },
+    "fromLibrary": "Da biblioteca",
+    "fromMood": "Ou comece por um estilo",
+    "kinds": {
+      "rpg": "RPG",
+      "shooter": "Shooters",
+      "strategy": "Estratégia",
+      "horror": "Terror",
+      "survival": "Sobrevivência",
+      "openWorld": "Mundo aberto",
+      "hackAndSlash": "Hack and slash",
+      "fighting": "Luta",
+      "platformer": "Plataforma",
+      "puzzle": "Puzzles",
+      "racing": "Corrida",
+      "sports": "Esportes",
+      "simulation": "Simulação",
+      "sciFi": "Ficção científica",
+      "fantasy": "Fantasia",
+      "stealth": "Furtividade",
+      "indie": "Indies",
+      "cardsAndBoard": "Cartas e tabuleiro"
+    }
+  },
+  "header": {
+    "allShelves": "Todas as estantes",
+    "statusCount_one": "{{status}}: {{count}}",
+    "statusCount_many": "{{status}}: {{count}}",
+    "statusCount_other": "{{status}}: {{count}}",
+    "statusBar": "Os jogos da estante por estado",
+    "edit": "Editar",
+    "addGames": "Adicionar jogos",
+    "share": "Compartilhar",
+    "more": "Ler mais",
+    "less": "Ver menos",
+    "gamesLabel_zero": "jogos",
+    "gamesLabel_one": "jogo",
+    "gamesLabel_many": "jogos",
+    "gamesLabel_other": "jogos"
+  },
+  "editor": {
+    "editTitle": "Editar estante",
+    "editSubtitle": "O nome, o que diz, a cor e os jogos em ordem.",
+    "save": "Guardar estante"
+  },
+  "share": {
+    "dialogTitle": "Compartilhar estante",
+    "description_zero": "{{name}}: {{count}} jogos na minha estante, no LastSave.",
+    "description_one": "{{name}}: {{count}} jogo na minha estante, no LastSave.",
+    "description_many": "{{name}}: {{count}} de jogos na minha estante, no LastSave.",
+    "description_other": "{{name}}: {{count}} jogos na minha estante, no LastSave."
+  },
+  "fanMore": "+{{count}}",
+  "pin": {
+    "label": "Fixar na barra lateral",
+    "count": "{{count}} de {{total}}",
+    "pin": "Fixar na barra lateral",
+    "unpin": "Tirar da barra lateral",
+    "full": "{{count}} de {{count}} fixadas. Tire uma primeiro."
+  },
+  "sections": {
+    "pinned": "Fixadas",
+    "pinnedHint": "na barra lateral",
+    "all": "Todas as estantes",
+    "pinnedEmpty": "Nada fixado. Fixe uma estante para que fique na barra lateral."
+  },
+  "view": {
+    "label": "Vista",
+    "grid": "Cartões",
+    "list": "Lista"
+  }
+}

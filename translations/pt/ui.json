@@ -1,0 +1,150 @@
+{
+  "select": {
+    "placeholder": "Escolher uma opção…",
+    "searchPlaceholder": "Pesquisar…",
+    "noMatches": "Nenhum resultado"
+  },
+  "multiSelect": {
+    "placeholder": "Escolher opções…",
+    "selectedCount_zero": "Nenhuma opção selecionada",
+    "selectedCount_one": "{{count}} opção selecionada",
+    "selectedCount_many": "{{count}} de opções selecionadas",
+    "selectedCount_other": "{{count}} opções selecionadas",
+    "removeTag": "Remover {{label}}"
+  },
+  "checkboxMultiSelect": {
+    "searchPlaceholder": "Pesquisar opções…",
+    "selectedCount_zero": "Nenhuma selecionada",
+    "selectedCount_one": "{{count}} selecionada",
+    "selectedCount_many": "{{count}} selecionadas",
+    "selectedCount_other": "{{count}} selecionadas",
+    "selectAll": "Selecionar tudo",
+    "unselectAll": "Desmarcar tudo",
+    "noMatches": "Nenhum resultado",
+    "clearSearch": "Limpar pesquisa",
+    "openOptions": "Abrir opções",
+    "closeOptions": "Fechar opções"
+  },
+  "datePicker": {
+    "placeholder": "Escolher uma data",
+    "today": "Hoje · {{date}}",
+    "hintPickYear": "Clique num ano e depois num dia",
+    "hintChangeYear": "Clique em {{month}} para mudar o ano"
+  },
+  "timePicker": {
+    "now": "Agora",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "clock": "Relógio",
+    "twelveHour": "12 horas",
+    "twentyFourHour": "24 horas"
+  },
+  "colorPicker": {
+    "placeholder": "#f5c542 ou rgb(245,197,66)",
+    "open": "Abrir seletor de cor",
+    "pickerButton": "Seletor",
+    "saturation": "Saturação e brilho da cor",
+    "hue": "Tom da cor",
+    "selected": "Selecionada",
+    "presets": {
+      "gold": "Dourado",
+      "red": "Vermelho",
+      "orange": "Laranja",
+      "green": "Verde",
+      "emerald": "Esmeralda",
+      "accent": "Destaque",
+      "blue": "Azul",
+      "violet": "Violeta",
+      "pink": "Rosa",
+      "slate": "Ardósia",
+      "gray": "Cinza",
+      "dark": "Escuro"
+    }
+  },
+  "video": {
+    "loading": "Carregando vídeo…",
+    "unavailableTitle": "Pré-visualização indisponível",
+    "unavailableBody": "Não foi possível carregar este conteúdo.",
+    "seek": "Avançar ou recuar o vídeo",
+    "volume": "Ajustar o volume do vídeo",
+    "mute": "Silenciar vídeo",
+    "unmute": "Ativar som do vídeo",
+    "fullscreen": "Abrir vídeo em tela cheia",
+    "play": "Reproduzir vídeo"
+  },
+  "avatar": {
+    "pickTitle": "Clique para escolher uma imagem local",
+    "previewAlt": "Pré-visualização do avatar",
+    "placeholder": "https://... ou C:\\caminho\\para\\imagem.png",
+    "clear": "Limpar imagem",
+    "pickLocalFile": "Escolher no PC",
+    "hint": "Cole o link de uma imagem ou escolha uma no PC."
+  },
+  "gallery": {
+    "screenshotAlt": "Captura {{index}}",
+    "mediaAlt": "Imagem {{index}}",
+    "close": "Fechar galeria",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "goToLog": "Ir para a anotação",
+    "goToReview": "Ir para a análise",
+    "fullscreen": "Ocupar a janela (F)",
+    "exitFullscreen": "Voltar ao tamanho normal (F)",
+    "session": "Sessão · {{label}}"
+  },
+  "timeToBeat": {
+    "rush": "Rápido",
+    "normal": "Normal",
+    "complete": "Completo"
+  },
+  "gameCard": {
+    "edit": "Editar entrada",
+    "remove": "Remover entrada"
+  },
+  "toast": {
+    "dismiss": "Dispensar"
+  },
+  "alert": {
+    "dismiss": "Dispensar aviso"
+  },
+  "yearRange": {
+    "from": "De",
+    "to": "Até",
+    "placeholder": "Ano",
+    "clearFrom": "Limpar ano inicial",
+    "clearTo": "Limpar ano final",
+    "previousDecade": "Década anterior",
+    "nextDecade": "Década seguinte"
+  },
+  "quickLauncher": {
+    "title": "Início rápido",
+    "placeholder": "Pesquisar ou iniciar um jogo",
+    "pill": "Pesquisar ou iniciar um jogo",
+    "noMatch": "Nada na biblioteca corresponde a “{{query}}”.",
+    "noInstalled": "Ainda não há jogos instalados. Escreva para pesquisar na biblioteca inteira.",
+    "sections": {
+      "games": "Jogos",
+      "recent": "Recentes",
+      "catalog": "No catálogo",
+      "igdb": "No IGDB"
+    },
+    "play": "Jogar",
+    "start": "Iniciar cronômetro",
+    "open": "Abrir",
+    "catalogSearching": "Pesquisando no catálogo",
+    "searchInCatalog": "Pesquisar “{{query}}” no IGDB",
+    "catalogEmpty": "Nada no IGDB também.",
+    "searchInExplore": "Pesquisar “{{query}}” em Explorar",
+    "notInstalled": "não instalado",
+    "notOwned": "não tenho",
+    "keys": {
+      "escape": "Esc",
+      "shortcut": "Ctrl K"
+    },
+    "hints": {
+      "play": "Ctrl ↵ Jogar",
+      "openPage": "↵ Abrir página",
+      "move": "↑ ↓ Mover"
+    }
+  }
+}

@@ -8,24 +8,29 @@
   },
   "search": {
     "searching": "Wyszukiwanie...",
-    "clearSearch": "Wyczyść"
+    "clearSearch": "Wyczyść",
+    "removeTag": "Usuń tag {{label}}"
   },
   "company": {
     "logoAlt": "Logotyp {{name}}",
     "foundedYear": "Założona w {{year}}",
+    "foundedUnknown": "Data nieznana",
     "statusUnknown": "Status nieznany",
     "locationUnknown": "Brak danych",
     "summary": "{{founded}} - {{developed}} stworzonych - {{published}} wydanych",
     "openDetails": "Otwórz szczegóły {{name}}"
   },
   "event": {
+    "close": "Zamknij szczegóły wydarzenia",
     "about": "O wydarzeniu",
+    "logoAlt": "Logotyp {{name}}",
     "ongoing": "Trwające",
     "upcoming": "Nadchodzące",
     "upcomingIn": "Rozpoczęcie {{distance}}",
     "dateUnknown": "Data nieznana",
     "ended": "Zakończone",
     "info": "Informacje",
+    "openInfo": "Otwórz informacje p {{name}}",
     "allYears": "Wszystkie lata",
     "filterByYear": "Filtruj wydarzenia według roku",
     "previousDecade": "Poprzednia dekada",
@@ -33,12 +38,16 @@
     "livestream": "Transmisja na żywo",
     "livestreamTitle": "Transmisja na żywo",
     "links": "Odnośniki",
-    "watchYoutube": "Obejrzyj w YouTube"
+    "watchYoutube": "Obejrzyj w YouTube",
+    "watchTwitch": "Obejrzyj na Twitchu",
+    "openStream": "Otwórz transmisję na żywo"
   },
   "eventModal": {
     "title": "Gry według wydarzenia",
     "searchPlaceholder": "Wyszukaj wydarzeń w IGDB...",
     "loadError": "Błąd podczas ładowania wydarzeń z IGDB.",
+    "detailNotFound": "Nie znaleziono szczegółów dotyczących wydarzenia w IGDB.",
+    "detailLoadError": "Nie udało się wczytać szczegółów dotyczących wydarzenia z IGDB.",
     "currentSelection": "Obecny wybór",
     "noneSelected": "Nie wybrano wydarzeń",
     "noMatchFilters": "Żadne wydarzenia nie spełniają wybranych kryteriów",
@@ -46,7 +55,9 @@
   },
   "companyDetail": {
     "title": "Szczegóły firmy",
+    "close": "Zamknij szczegóły firmy",
     "about": "O firmie",
+    "noDescription": "Nie ma jeszcze opisu firmy w bazie IGDB.",
     "formerlyKnownAs": "Wcześniej znana jako",
     "parentCompany": "Firma macierzysta",
     "studiosSubsidiaries": "Studia i spółki zależne",
@@ -56,6 +67,7 @@
     "employees": "{{size}} pracowników",
     "more": "+ {{count}} więcej",
     "selectCompany": "Wybierz (Firmę)",
+    "selectKind": "Wybierz ( {{kind}} )",
     "until": "do {{year}}",
     "since": "od {{year}}",
     "changedTo": {
@@ -63,20 +75,26 @@
       "renamed": "Przemianowano na"
     },
     "relationKinds": {
+      "former": "Dawniej",
+      "parent": "Macierzysta",
       "studio": "Studio"
     },
     "types": {
       "1": "Firma główna",
       "2": "Oddział",
       "3": "Firma zależna",
-      "4": "Firma dominująca"
+      "4": "Firma dominująca",
+      "5": "Samodzielny twórca"
     }
   },
   "companies": {
     "title": "Najlepsze według firmy",
     "searchPlaceholder": "Wyszukaj firm w IGDB...",
+    "loadError": "Nie udało się wczytać firm z IGDB.",
+    "detailLoadError": "Nie udało się wczytać szczegółów firmy.",
     "noResults": "Nie znaleziono żadnej firmy",
     "currentSelection": "Obecny wybór",
+    "clearSelection": "Usuń wybór firmy",
     "noneSelected": "Nie wybrano firmy"
   },
   "sagas": {
@@ -84,14 +102,17 @@
     "searchPlaceholder": "Wyszukaj sag w bazie IGDB...",
     "noResults": "Nie znaleziono żadnej z sag",
     "currentSelection": "Obecny wybór",
+    "clearSelection": "Usuń wybór sagi",
     "noneSelected": "Nie wybrano żadnej sagi",
+    "coverAlt": "Okładka {{name}}",
+    "topCovers": "Okładki z {{name}}",
     "gameCount_one": "{{count}} gra",
     "gameCount_few": "{{count}} gry",
     "gameCount_many": "{{count}} gier",
     "gameCount_other": "{{count}} gier"
   },
   "labels": {
-    "tba": "Zostanie ogłoszona"
+    "tba": "Data nie ogłoszona"
   },
   "gameForm": {
     "titleAdd": "Ręczne dodawanie gry do katalogu",
@@ -129,9 +150,11 @@
     "parentBaseGame": "Pierwowzór / Gra główna",
     "parentHint": "Dodatki i rozszerzenia wymagają gry głównej. Możesz wskazać ją lokalnie lub z bazy IGDB i w razie potrzeby ją utworzymy.",
     "sourceIgdb": "IGDB",
+    "sourceLocal": "Lokalnie",
     "searchParentPlaceholder": "Wyszukiwanie pierwowzoru...",
     "franchise": "Marka",
     "notes": "Notatka",
+    "notSpecified": "Nie podano",
     "saving": "Zapisywanie...",
     "saveChanges": "Zapisz zmiany",
     "addGame": "Dodaj grę",
@@ -169,7 +192,9 @@
       "season": "Sezon",
       "mod": "Modyfikacja",
       "update": "Aktualizacja",
-      "expandedGame": "Wersja rozszerzona"
+      "expandedGame": "Wersja rozszerzona",
+      "pack": "Pakiet",
+      "fork": "Odgałęzienie"
     },
     "statuses": {
       "notSpecified": "Nieokreślony",
@@ -189,6 +214,8 @@
     "gameDetails": "Szczegóły gry"
   },
   "detail": {
+    "loadError": "Nie udało się załadować szczegółów gry.",
+    "fetchingLatest": "Pobieranie najnowszych danych...",
     "alreadyInLibrary": "W bibliotece",
     "addToLibrary": "Dodaj do biblioteki",
     "editLocal": "Edytuj lokalne metadane",
@@ -204,6 +231,7 @@
     "parentGame": "Pierwowzór",
     "noParentGame": "Nie podłączono do pierwowzoru.",
     "dlcsExpansions": "Dodatki / Rozszerzenia",
+    "noDlcs": "Nie powiązano dodatków ani rozszerzeń.",
     "ratings": "Oceny",
     "userRating": "Ocena użytkowników",
     "criticRating": "Ocena krytyków",
@@ -217,21 +245,35 @@
       "developers": "Twórcy",
       "publishers": "Wydawcy",
       "collections": "Kolekcje"
-    }
+    },
+    "inBundle": "Zawarta w {{title}}",
+    "mods": "Mody",
+    "browseMods_one": "Przeglądaj {{count, number}} mod",
+    "browseMods_few": "Przeglądaj {{count, number}} mody",
+    "browseMods_many": "Przeglądaj {{count, number}} modów",
+    "browseMods_other": "Przeglądaj {{count, number}} moda",
+    "modsHint": "Kampanie, całkowite konwersje i modyfikacje ROM-ów tworzone przez graczy."
   },
   "discoverModal": {
     "poweredBy": "Dane dzięki",
     "close": "Zamknij {{title}}",
     "igdbCredits": "Dane i materiały multimedialne pochodzą z API IGDB i służą do identyfikacji gier. Ta aplikacja jest niezależna i nie jest powiązana z żadnym z przedstawionych twórców, wydawców ani marek, ani przez nich sponsorowana czy wspierana."
   },
+  "videoGallery": {
+    "video": "Film",
+    "openOnYoutube": "Otwórz w YouTube"
+  },
   "platforms": {
     "title": "Ikony platform",
     "searchPlaceholder": "Wyszukaj platformy w IGDB...",
+    "clearSearch": "Wyczyść",
+    "loadError": "Nie udało się załadować platform z IGDB.",
     "noResults": "Nie znaleziono platform",
     "currentSelection": "Obecny wybór",
     "clearSelection": "Odznacz wybraną platformę",
     "noneSelected": "Nie wybrano platformy",
-    "generation": "{{number}} generacja"
+    "generation": "{{number}} generacja",
+    "platformFallback": "Platforma"
   },
   "timeMachine": {
     "title": "Wehikuł czasu",
@@ -248,7 +290,21 @@
     "subtitle": "Odkrywaj najnowsze gry, nadchodzące premiery i ponadczasowe klasyki.",
     "addGame": "Dodaj grę",
     "filter": "Filtr",
+    "sort": {
+      "heading": "Sortuj według",
+      "reset": "Resetuj",
+      "options": {
+        "relevance": "Trafność",
+        "newest": "Najnowsze",
+        "oldest": "Najstarsze",
+        "title": "Tytuł",
+        "rating": "Ocena"
+      }
+    },
     "seeMore": "Zobacz więcej",
+    "seeMoreAria": "Zobacz więcej {{title}}",
+    "scrollLeftAria": "Przewiń {{title}} w lewo",
+    "scrollRightAria": "Przewiń {{title}} w prawo",
     "resultCount_one": "{{count}} pozycja",
     "resultCount_few": "{{count}} pozycje",
     "resultCount_many": "{{count}} pozycji",
@@ -271,20 +327,33 @@
       "gamesFromEvent": "Gry pokazane na {{name}}",
       "bestByCompany": "Najlepsze gry od {{name}}",
       "bestForGenre": "Najlepsze gry z {{label}}",
-      "bestInSaga": "Najlepszy gry z serii {{name}}"
+      "bestInSaga": "Najlepszy gry z serii {{name}}",
+      "bestOnPlatform": "Najlepsze gry na {{name}}"
     },
     "sections": {
-      "yourGames": "Twoje gry"
+      "yourGames": "Twoje gry",
+      "searchResults": "Rezultat szukania"
     },
     "empty": {
       "noMatchFilter": "Żadne gry nie pasują do tego filtra",
-      "noMatchFilterHint": "Zmień filtr lub wyczyść bieżący wybór."
+      "noMatchFilterHint": "Zmień filtr lub wyczyść bieżący wybór.",
+      "noGamesFound": "Nie znaleziono gier",
+      "noGamesFoundHint": "Spróbuj innego wyszukiwania lub dodaj grę ręcznie.",
+      "event": "Nie znaleziono gier dla tego wydarzenia",
+      "genre": "Żadna gra nie spełnia wybranych kryteriów"
     },
     "genreSummary": {
       "genre_one": "{{count}} gatunku",
       "genre_few": "{{count}} gatunków",
       "genre_many": "{{count}} gatunków",
       "genre_other": "{{count}} gatunku"
+    },
+    "errors": {
+      "event": "Nie udało się wczytać gier dla tego wydarzenia"
+    },
+    "toasts": {
+      "addedToCatalog": "Gra \"{{title}}\" została dodana do katalogu.",
+      "addedToLibrary": "Gra \"{{title}}\" została dodana do bliblioteki."
     },
     "filters": {
       "title": "Filtry katalogu",
@@ -318,12 +387,13 @@
         "description": "Najlepsze dla danej platformy"
       },
       "events": {
-        "title": "Wydarzenia",
-        "description": "Gry z najważniejszych wydarzeń branżowych"
+        "title": "Imprezy branżowe",
+        "description": "Gry z najważniejszych pokazów branżowych"
       },
       "gotys": {
         "title": "Gry roku",
-        "description": "Zdobywcy nagród"
+        "description": "Zdobywcy nagród",
+        "nominees": "Nominacje {{year}}"
       },
       "sagas": {
         "title": "Najlepsze sagi",
@@ -343,6 +413,29 @@
       "theme": "Tematyka",
       "playerPerspective": "Perspektywa",
       "gameMode": "Tryb gry"
+    }
+  },
+  "gameTypeChip": {
+    "modOf": "Mod · {{title}}"
+  },
+  "mods": {
+    "title": "Mody do {{title}}",
+    "count_one": "{{count, number}} mod",
+    "count_few": "{{count, number}} mody",
+    "count_many": "{{count, number}} modów",
+    "count_other": "{{count, number}} moda",
+    "selected_one": "{{count}} wybrany",
+    "selected_few": "{{count}} wybrane",
+    "selected_many": "{{count}} wybranych",
+    "selected_other": "{{count}} wybrane",
+    "emptyState": {
+      "search": "Brak modów pasujących do wpisanego klucza.",
+      "none": "Nie ma jeszcze modów do tej gry."
+    },
+    "actions": {
+      "showMore": "Pokaż więcej",
+      "loadingMore": "Wczytywanie...",
+      "confirm": "Gotowe"
     }
   }
 }

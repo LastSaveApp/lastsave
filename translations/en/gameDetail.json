@@ -27,12 +27,16 @@
   "errors": {
     "notInLibrary": "Game not found in your library.",
     "loadFailed": "Failed to load game.",
-    "notFound": "Game not found."
+    "notFound": "Game not found.",
+    "markCompletion": "Could not mark it as 100%. Try editing the log instead."
   },
   "toasts": {
     "updatedGame": "Updated \"{{title}}\".",
     "deleteLogFailed": "Failed to delete log.",
     "logDeleted": "Log deleted.",
+    "logsMoved_one": "{{count}} log moved to {{name}}.",
+    "logsMoved_other": "{{count}} logs moved to {{name}}.",
+    "moveLogsFailed": "The logs could not be moved.",
     "noIgdbId": "This remote result has no IGDB id.",
     "materializeFailed": "Failed to materialize remote game.",
     "syncedFromIgdb": "Synced \"{{title}}\" from IGDB.",
@@ -90,6 +94,7 @@
     "baseGame": "Base Game",
     "art": "Art",
     "achievements": "Achievements",
+    "playthroughs": "Playthroughs…",
     "shelves": "Shelves",
     "journeys": "Journeys",
     "shareGame": "Share this game",
@@ -161,11 +166,12 @@
     "newest": "Newest",
     "oldest": "Oldest",
     "addFirstLog": "Add first log",
-    "filters": {
-      "all": "All",
-      "baseGame": "Base Game",
-      "other": "Other...",
-      "searchPlaceholder": "Search DLCs or expansions...",
+    "contentFinder": {
+      "open": "Find content",
+      "searchPlaceholder": "Find content of {{title}}",
+      "all": "All of {{title}}",
+      "logs_one": "{{count}} log",
+      "logs_other": "{{count}} logs",
       "noMatches": "No matches found"
     },
     "typeFilters": {
@@ -174,6 +180,9 @@
       "sessions": "Sessions",
       "status": "Status"
     },
+    "typeFilterCount_one": "{{count}} log type",
+    "typeFilterCount_other": "{{count}} log types",
+    "typeFilterReset": "Reset",
     "empty": {
       "noLogs": "No logs yet",
       "noLogsFilter": "No logs for this filter",
@@ -194,7 +203,12 @@
     "statusUpdated": "Status updated",
     "movedTo": "Moved to {{status}}",
     "movedToPrefix": "Moved to",
-    "libraryImport": "Library import"
+    "libraryImport": "Library import",
+    "movedToCompletion": {
+      "main": "Moved to Completed · Main story",
+      "extras": "Moved to Completed · Main + extras",
+      "full": "Moved to Completed · 100%"
+    }
   },
   "counts": {
     "dlc_one": "{{count}} DLC",
@@ -211,6 +225,8 @@
     "editLog": "Edit log",
     "deleteLog": "Delete log",
     "shareLog": "Share log",
+    "moreLog": "More",
+    "moveToPlaythrough": "Move to playthrough",
     "collapseLog": "Collapse log",
     "expandLog": "Expand log",
     "collapseSessions": "Collapse sessions",

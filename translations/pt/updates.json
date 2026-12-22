@@ -1,0 +1,54 @@
+{
+  "required": {
+    "title": "Atualização necessária",
+    "message": "Esta versão do LastSave já não é suportada. Atualize para poder usá-lo.",
+    "downloading": "Obtendo a atualização…",
+    "installing": "Instalando a atualização…",
+    "ready": "A atualização está pronta. Reinicie o LastSave para aplicá-la.",
+    "restart": "Reiniciar agora",
+    "whatsNew": "Novidades"
+  },
+  "ready": {
+    "title": "Atualização pronta",
+    "message": "Reinicie o LastSave para instalar a versão {{version}}.",
+    "messageUnknownVersion": "Reinicie o LastSave para instalá-la.",
+    "restart": "Reiniciar"
+  },
+  "check": {
+    "action": "Procurar atualizações",
+    "checking": "Procurando…",
+    "upToDate": "O LastSave está atualizado.",
+    "available": "O LastSave {{version}} está disponível.",
+    "failed": "Não foi possível procurar atualizações."
+  },
+  "notes": {
+    "action": "Notas da versão"
+  },
+  "available": {
+    "title": "Atualização disponível",
+    "message": "O LastSave {{version}} está pronto para o download.",
+    "action": "Obter"
+  },
+  "downloading": {
+    "title": "Obtendo a atualização",
+    "message": "O download do LastSave {{version}} está em curso, em segundo plano.",
+    "inline": "Obtendo a {{version}}…",
+    "progress": "{{percent}}%",
+    "progressWithTime": "{{percent}}% · {{remaining}}",
+    "minutesLeft_one": "falta cerca de {{count}} minuto",
+    "minutesLeft_many": "faltam cerca de {{count}} minutos",
+    "minutesLeft_other": "faltam cerca de {{count}} minutos",
+    "lessThanAMinute": "falta menos de um minuto",
+    "cancel": "Cancelar"
+  },
+  "installing": {
+    "title": "Instalando a atualização",
+    "message": "O LastSave {{version}} já foi obtido e a instalação está em curso. Num instante fica pronto para reiniciar.",
+    "inline": "Instalando a {{version}}…"
+  },
+  "failed": {
+    "title": "Não foi possível obter a atualização",
+    "message": "O LastSave vai tentar de novo mais tarde. Também é possível tentar agora.",
+    "action": "Tentar de novo"
+  }
+}

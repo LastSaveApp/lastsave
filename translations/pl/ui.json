@@ -1,7 +1,8 @@
 {
   "select": {
     "placeholder": "Wybierz opcję...",
-    "searchPlaceholder": "Wyszukiwanie..."
+    "searchPlaceholder": "Wyszukiwanie...",
+    "noMatches": "Brak dopasowania"
   },
   "multiSelect": {
     "placeholder": "Wybierz opcje...",
@@ -13,6 +14,10 @@
   },
   "checkboxMultiSelect": {
     "searchPlaceholder": "Wyszukaj opcji...",
+    "selectedCount_one": "{{count}} wybrane",
+    "selectedCount_few": "{{count}} wybrane",
+    "selectedCount_many": "{{count}} wybranych",
+    "selectedCount_other": "{{count}} wybrane",
     "selectAll": "Zaznacz wszystko",
     "unselectAll": "Odznacz wszystko",
     "openOptions": "Otwórz opcje"
@@ -53,6 +58,7 @@
     }
   },
   "video": {
+    "loading": "Wczytywanie filmu...",
     "volume": "Dostosuj głośność",
     "mute": "Wyłącz dźwięk",
     "unmute": "Włącz dźwięk",
@@ -61,11 +67,13 @@
   },
   "avatar": {
     "pickTitle": "Kliknij aby wybrać zdjęcie z dysku",
+    "previewAlt": "Podgląd awatara",
     "placeholder": "http://... lub C:\\sciezka\\do\\zdjecia.png",
     "pickLocalFile": "Wybierz plik z dysku",
     "hint": "Wklej adres URL zdjęcia lub wybierz plik z dysku. Oba posłużą jako zdjęcie awatara."
   },
   "gallery": {
+    "screenshotAlt": "Zrzut ekranu {{index}}",
     "close": "Zamknij galerię",
     "goToLog": "Przejdź do wpisu",
     "fullscreen": "Dopasuj do ekranu (F)",
@@ -86,5 +94,34 @@
     "placeholder": "Rok",
     "previousDecade": "Poprzednia dekada",
     "nextDecade": "Następna dekada"
+  },
+  "quickLauncher": {
+    "title": "Szybkie uruchomienie",
+    "placeholder": "Wyszukaj lub uruchom grę",
+    "pill": "Wyszukaj lub uruchom grę",
+    "noMatch": "Nie znaleziono w bibliotece gry pasującej do \"{{query}}\".",
+    "sections": {
+      "games": "Gry",
+      "recent": "Ostatnie",
+      "catalog": "W katalogu",
+      "igdb": "W IGDB"
+    },
+    "play": "Uruchom",
+    "start": "Włącz stoper",
+    "open": "Przejdź",
+    "catalogSearching": "Przeszukiwanie katalogu",
+    "searchInCatalog": "Wyszukaj \"{{query}}\" w IGDB",
+    "searchInExplore": "Wyszukaj \"{{query}}\" w Odkrywaj",
+    "notInstalled": "Niezainstalowana",
+    "notOwned": "Nie posiadam",
+    "keys": {
+      "escape": "Esc",
+      "shortcut": "Ctrl K"
+    },
+    "hints": {
+      "play": "Ctrl ↵ Uruchom",
+      "openPage": "↵ Otwórz stronę",
+      "move": "↑ ↓ Poruszanie"
+    }
   }
 }

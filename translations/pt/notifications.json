@@ -1,0 +1,40 @@
+{
+  "bell": {
+    "open": "Notificações",
+    "unread_one": "Notificações, {{count}} não lida",
+    "unread_many": "Notificações, {{count}} não lidas",
+    "unread_other": "Notificações, {{count}} não lidas"
+  },
+  "tray": {
+    "title": "Notificações",
+    "markAllRead": "Marcar como lidas",
+    "markAllUnread": "Marcar como não lidas",
+    "markRead": "Marcar como lida",
+    "markUnread": "Marcar como não lida",
+    "clearAll": "Limpar tudo",
+    "dismiss": "Dispensar",
+    "today": "Hoje",
+    "earlier": "Antes",
+    "empty": "Tudo em dia."
+  },
+  "time": {
+    "justNow": "Agora mesmo",
+    "minutesAgo": "há {{count}}m",
+    "hoursAgo": "há {{count}}h"
+  },
+  "providerSync": {
+    "updated_one": "{{provider}} atualizou as horas de {{count}} jogo",
+    "updated_many": "{{provider}} atualizou as horas de {{count}} jogos",
+    "updated_other": "{{provider}} atualizou as horas de {{count}} jogos",
+    "gamesTwo": "{{first}} e {{second}}",
+    "gamesMore_one": "{{first}}, {{second}} e mais {{count}}",
+    "gamesMore_many": "{{first}}, {{second}} e mais {{count}}",
+    "gamesMore_other": "{{first}}, {{second}} e mais {{count}}",
+    "failed": "{{provider}}: a sincronização não terminou",
+    "failedDescription": "As horas ficaram como estavam. Nova tentativa na próxima vez."
+  },
+  "sessionSaved": {
+    "description": "{{title}} · {{duration}}",
+    "open": "Abrir jogo"
+  }
+}

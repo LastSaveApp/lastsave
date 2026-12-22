@@ -1,0 +1,214 @@
+{
+  "title": "Notebook",
+  "notes": "Notes",
+  "card": {
+    "onScreen": "Over the game",
+    "imagePreview": "Image · {{text}}",
+    "imageOnly": "Image",
+    "emptyAction": "Write a note",
+    "openShort": "Open"
+  },
+  "note": {
+    "emptyName": "Empty note",
+    "updated": "Updated {{when}}",
+    "onScreen": "Over the game",
+    "untitledName": "Untitled note",
+    "titleLabel": "Title",
+    "copyTitle": "{{name}} (copy)",
+    "copyTitleN": "{{name}} (copy {{n}})",
+    "pinned": "Pinned"
+  },
+  "dialog": {
+    "label": "{{game}}'s notebook",
+    "newNote": "New note",
+    "close": "Close",
+    "saved": "Saved",
+    "saving": "Saving…",
+    "stale": "This note changed in another window. Showing the newest version.",
+    "showList": "Show the notes",
+    "hideList": "Hide the notes",
+    "empty": {
+      "title": "No notes yet",
+      "body": "Codes, console commands, a build, what is left to do. Start with a new note."
+    },
+    "done": "Done",
+    "deleteConfirmTitle": "Delete “{{name}}”?",
+    "deleteConfirmMessage": "Its text and pictures go with it. You can still undo it right after.",
+    "deleteConfirm": "Delete",
+    "cancel": "Cancel"
+  },
+  "actions": {
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "deleted": "Note deleted",
+    "undo": "Undo",
+    "more": "More for this note",
+    "pinTop": "Pin to top",
+    "unpinTop": "Unpin"
+  },
+  "toolbar": {
+    "label": "Formatting",
+    "undo": "Undo",
+    "redo": "Redo",
+    "bold": "Bold",
+    "italic": "Italic",
+    "underline": "Underline",
+    "strike": "Strikethrough",
+    "code": "Code",
+    "bullets": "Bullets",
+    "numbered": "Numbered list",
+    "task": "Task",
+    "heading": "Heading",
+    "quote": "Quote",
+    "codeBlock": "Code block",
+    "divider": "Divider",
+    "link": "Link",
+    "image": "Image",
+    "pasteImage": "Paste image",
+    "pasteImageEmpty": "No image to paste",
+    "chooseImage": "Choose an image…",
+    "imageFromLink": "From a link…",
+    "captureGame": "Capture the game",
+    "withKeys": {
+      "undo": "Undo ({{keys}})",
+      "redo": "Redo ({{keys}})",
+      "bold": "Bold ({{keys}})",
+      "italic": "Italic ({{keys}})",
+      "underline": "Underline ({{keys}})",
+      "strike": "Strikethrough ({{keys}})",
+      "bullets": "Bullets ({{keys}})",
+      "task": "Task ({{keys}})",
+      "heading": "Heading ({{keys}})",
+      "numbered": "Numbered list ({{keys}})",
+      "quote": "Quote ({{keys}})",
+      "codeBlock": "Code block ({{keys}})",
+      "code": "Code ({{keys}})"
+    },
+    "moreTools": "More formatting"
+  },
+  "editor": {
+    "label": "Note",
+    "placeholder": "Write here. Type - for a list, [] for a task, # for a heading.",
+    "imageLinkPrompt": "Paste the picture's address (https://…)",
+    "removeImage": "Remove image",
+    "copy": "Copy",
+    "copied": "Copied",
+    "linkPrompt": "Link address (https://…)",
+    "imageAlt": "Image in the note",
+    "taskOpen": "Task to do: {{task}}",
+    "taskDone": "Task done: {{task}}"
+  },
+  "crop": {
+    "title": "Crop the picture",
+    "hint": "Drag over the part to keep. The whole picture stays in the note.",
+    "whole": "Whole picture",
+    "apply": "Crop",
+    "open": "Crop"
+  },
+  "window": {
+    "back": "Back to the game (Esc)",
+    "dim": "Dim the game"
+  },
+  "images": {
+    "failed": "The image could not be added.",
+    "addTo": "Add to a note",
+    "addToTitle": "Add to a note",
+    "chooseNote": "Which note?",
+    "newNote": "New note",
+    "removeEntry": "Also delete the journal entry",
+    "removeEntryWords": "Its words go into the note, under the picture.",
+    "add": "Add",
+    "cancel": "Cancel",
+    "added": "Added to {{note}}",
+    "moveTo": "Move to a note",
+    "moved": "Moved to {{note}}",
+    "moveToTitle": "Move to a note",
+    "move": "Move",
+    "addedNew": "Added to a new note",
+    "movedNew": "Moved to a new note"
+  },
+  "deleteEntry": {
+    "notes_one": "Its notebook goes with it: {{count}} note.",
+    "notes_other": "Its notebook goes with it: {{count}} notes."
+  },
+  "overlay": {
+    "widgets": {
+      "pill": "Overlay",
+      "note": "Notebook",
+      "show": "Show while playing",
+      "hide": "Hide while playing",
+      "percent": "{{value}}%",
+      "drag": "Drag to move",
+      "resize": "Drag to resize",
+      "hideShort": "Hide",
+      "showShort": "Show",
+      "linesShort": "Lines",
+      "look": "How it looks while playing",
+      "opacityShort": "Opacity",
+      "on": "On",
+      "off": "Off",
+      "opacity": "Opacity while playing",
+      "linesOn": "Show ruled lines"
+    },
+    "pinEmpty": "This note is empty.",
+    "noNote": "No note to show yet. Click to open the notebook.",
+    "hideHint": "<chord></chord> to hide the note"
+  },
+  "dashboard": {
+    "title": "Notebook",
+    "open": "Open notebook",
+    "empty": "No note to show yet.",
+    "rowNote": "Note over the game",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "plain": "Plain",
+    "ruled": "Ruled"
+  },
+  "gaming": {
+    "more": "Notes",
+    "moreDetail": "Codes, commands, to-dos",
+    "tab": "Notes",
+    "empty": "No notes yet. X adds one.",
+    "emptyNote": "This note is empty. Write its first line.",
+    "image": "Image",
+    "rule": "Divider",
+    "legend": {
+      "tick": "Tick",
+      "open": "Open",
+      "newLine": "New line",
+      "options": "Options",
+      "note": "Change note",
+      "back": "Back",
+      "write": "Write",
+      "view": "View",
+      "spaceKey": "Space"
+    },
+    "options": {
+      "title": "This line",
+      "task": "Task",
+      "bullet": "Bullet",
+      "text": "Text",
+      "heading": "Heading",
+      "delete": "Delete line",
+      "noteSection": "This note",
+      "kind": "Type",
+      "move": "Move line",
+      "place": "Place on screen",
+      "rename": "Rename note",
+      "deleteNote": "Delete note"
+    },
+    "emptyHere": "No notes yet. Write the first one.",
+    "deleteNoteDetail": "Its text and pictures go with it.",
+    "place": {
+      "hint": "Move the note with the D-pad",
+      "done": "Leave it here",
+      "size": "Size",
+      "opacity": "Opacity {{value}}%",
+      "undo": "Undo"
+    }
+  },
+  "session": {
+    "touched_one": "{{count}} note this session",
+    "touched_other": "{{count}} notes this session"
+  }
+}

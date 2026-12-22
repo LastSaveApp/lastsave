@@ -1,0 +1,160 @@
+{
+  "greeting": {
+    "morning": "Bom dia,",
+    "afternoon": "Boa tarde,",
+    "evening": "Boa noite,",
+    "night": "Ainda por aqui,"
+  },
+  "hero": {
+    "kicker": {
+      "latestPlayed": "Último jogado",
+      "recentlyAdded": "Adicionado há pouco",
+      "welcome": "Boas-vindas ao LastSave"
+    },
+    "played": "{{hours}} de jogo",
+    "lastPlayed": "Jogado {{when}}",
+    "addedWhen": "Adicionado {{when}}",
+    "noSessionsYet": "Ainda sem sessões. Clique em Jogar e o LastSave conta desde o primeiro minuto.",
+    "latestLog": {
+      "session": "Última sessão",
+      "journal": "Último diário",
+      "achievement": "Último marco",
+      "status": "Último estado",
+      "added": "Adicionado à biblioteca"
+    },
+    "openDetail": "Abrir a página do jogo",
+    "links": {
+      "library": "Biblioteca",
+      "explore": "Explorar"
+    },
+    "continue": "Continuar"
+  },
+  "recent": {
+    "title": "Jogos recentes",
+    "titleAdded": "Adicionados há pouco",
+    "added": "Adicionado",
+    "addedWhen": "Adicionado {{when}}",
+    "emptyState": {
+      "title": "Nada para mostrar ainda",
+      "description": "Os jogos que jogar ou adicionar no LastSave aparecem aqui."
+    }
+  },
+  "activity": {
+    "title": "Atividade recente",
+    "types": {
+      "session": "Sessão",
+      "achievement": "Marco",
+      "journal": "Diário",
+      "status": "Estado",
+      "added": "Adicionado",
+      "review": "Análise"
+    },
+    "sessionType": {
+      "timer": "cronômetro",
+      "manual": "manual"
+    },
+    "sessionSummary": "{{duration}} · {{type}}",
+    "statusSet": "Estado: {{status}}",
+    "statusCleared": "Estado removido",
+    "addedToLibrary": "Adicionado à biblioteca",
+    "emptyState": {
+      "title": "Nada anotado ainda",
+      "description": "Sessões, diários, marcos e mudanças de estado chegam aqui, do mais novo ao mais antigo."
+    },
+    "media": {
+      "image": "Tem imagem",
+      "video": "Tem vídeo"
+    }
+  },
+  "memories": {
+    "title": "Memórias",
+    "kinds": {
+      "ago": "{{when}}",
+      "random": "Ao acaso",
+      "latest": "Mais recente",
+      "review": "A minha análise · {{rating}}"
+    },
+    "open": "Abrir memória",
+    "kindAria": {
+      "ago": "Uma memória de algum tempo atrás",
+      "random": "Uma memória ao acaso",
+      "latest": "A memória mais recente",
+      "review": "Uma das análises"
+    },
+    "emptyLibrary": {
+      "title": "As memórias precisam de jogos",
+      "description": "Depois de jogar e escrever, este bloco traz de volta momentos de anos atrás."
+    },
+    "emptyLogs": {
+      "title": "Ainda sem memórias",
+      "description": "Os diários e os marcos anotados viram memórias aqui."
+    },
+    "previous": "Memória anterior",
+    "next": "Memória seguinte",
+    "video": "Vídeo"
+  },
+  "stats": {
+    "playing": "Jogando",
+    "backlog": "Para jogar",
+    "completed": "Concluídos",
+    "lastPlayed": "Jogado {{when}}"
+  },
+  "actions": {
+    "play": "Jogar",
+    "openLibrary": "Biblioteca",
+    "openExplore": "Explorar",
+    "details": "Detalhes"
+  },
+  "explore": {
+    "tabs": {
+      "latest": "Novidades",
+      "goty": "GOTY",
+      "upcoming": "Em breve"
+    },
+    "latestOffline": "Os lançamentos recentes aparecem quando o catálogo estiver acessível.",
+    "upcomingOffline": "Os próximos lançamentos aparecem quando o catálogo estiver acessível.",
+    "offlineTitle": "Explorar está offline",
+    "autoRotate": "Alterna entre Novidades e Em breve; passe o cursor ou escolha uma aba para fixar",
+    "autoRotateWithGoty": "Alterna entre Novidades, os indicados a GOTY e Em breve; passe o cursor ou escolha uma aba para fixar",
+    "goty": {
+      "winner": "Vencedor",
+      "winnerTitle": "Jogo do Ano {{year}}",
+      "tooltip": "Indicados a Jogo do Ano no The Game Awards {{year}} · cerimônia em {{date}}"
+    }
+  },
+  "rail": {
+    "scrollLeft": "Rolar {{title}} para a esquerda",
+    "scrollRight": "Rolar {{title}} para a direita"
+  },
+  "week": {
+    "title": "A semana",
+    "thisWeek": "Últimos 7 dias",
+    "chartAria": "Horas jogadas por dia nos últimos 7 dias",
+    "today": "Hoje",
+    "noPlay": "Sem jogo",
+    "sessions": "Sessões",
+    "games": "Jogos",
+    "logs": "Anotações"
+  },
+  "library": {
+    "games_zero": "jogos",
+    "games_one": "jogo",
+    "games_many": "de jogos",
+    "games_other": "jogos",
+    "chartAria": "A coleção por estado",
+    "moreStores": "Mais lojas",
+    "previousStores": "Lojas anteriores",
+    "views": {
+      "collection": "A coleção",
+      "shelves": "As estantes",
+      "journeys": "As missões"
+    },
+    "previousView": "Anterior",
+    "nextView": "Seguinte",
+    "moreShelves_zero": "+{{count}} estantes",
+    "moreShelves_one": "+{{count}} estante",
+    "moreShelves_many": "+{{count}} de estantes",
+    "moreShelves_other": "+{{count}} estantes",
+    "journeyCount": "{{done}}/{{counted}}"
+  }
+}

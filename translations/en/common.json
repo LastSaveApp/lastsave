@@ -56,9 +56,11 @@
   "language": {
     "community": "{{name}} · Community {{percent}}%",
     "draft": "{{name}} · Draft {{percent}}%",
+    "beta": "{{name}} · Beta",
     "info": {
       "community": "Translated by players like you. If something sounds off, tell us through feedback and we'll improve it together.",
       "draft": "A translation still in progress: some text may show in English or change. Only development builds offer it.",
+      "beta": "Translated by the LastSave team and still being read by native speakers. If something reads oddly, tell us through feedback.",
       "personal": "Your own version, made in the Language Studio. Only this PC uses it."
     },
     "personal": "{{name}} · Your version"
@@ -66,5 +68,10 @@
   "tagInput": {
     "remove": "Remove {{value}}",
     "addNew": "Add “{{value}}”"
+  },
+  "catalogSearch": {
+    "showMore": "Show more results",
+    "loadingMore": "Loading more results…",
+    "exhausted": "Still not here? Try a more specific title."
   }
 }

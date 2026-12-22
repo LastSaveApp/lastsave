@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "open": "Relatar um erro ou enviar feedback",
+    "openWithVersion": "Relatar um erro ou enviar feedback · v{{version}}",
+    "version": "v{{version}}"
+  },
+  "dialog": {
+    "title": "Conte o que aconteceu",
+    "subtitle": "Erros, feedback e ideias: uma pessoa lê cada um.",
+    "crashTitle": "Relatar esta falha",
+    "crashSubtitle": "Os detalhes do erro já vão anexados. Tudo o que lembrar ajuda."
+  },
+  "types": {
+    "groupLabel": "Que tipo de relato é este",
+    "bug": "Erro",
+    "feedback": "Feedback",
+    "idea": "Ideia"
+  },
+  "fields": {
+    "title": "Resumo",
+    "titlePlaceholder": {
+      "bug": "O problema, em poucas palavras",
+      "crash": "O que fazia quando falhou?",
+      "feedback": "Sobre o que é?",
+      "idea": "A ideia, em poucas palavras"
+    },
+    "description": "Detalhes",
+    "descriptionPlaceholder": {
+      "bug": "O que fazia, o que esperava e o que aconteceu em vez disso?",
+      "crash": "Em que página estava? Já tinha acontecido antes?",
+      "feedback": "O que funciona bem e o que atrapalha?",
+      "idea": "O que gostaria que o LastSave fizesse, e quando usaria isso?"
+    },
+    "contact": "Contato (opcional)",
+    "contactPlaceholder": "Nome no Discord ou e-mail, se quiser resposta",
+    "contactHint": "Serve para responder. As ideias podem ir para #ideas no Discord, para a comunidade votar.",
+    "useDiscord": "Usar o meu Discord · {{name}}",
+    "useProfileName": "Usar o meu nome no LastSave · {{name}}",
+    "errorTitle": "Falha: {{error}}",
+    "uncleanExitTitle": "O LastSave fechou de repente",
+    "windowReloadedTitle": "A janela falhou e foi recarregada"
+  },
+  "images": {
+    "label": "Capturas",
+    "add": "Adicionar imagem",
+    "paste": "Colar imagem",
+    "hint": "Cole, arraste ou escolha até {{max}} imagens.",
+    "remove": "Remover a captura {{index}}",
+    "preview": "Captura {{index}}",
+    "errors": {
+      "unreadable": "Não foi possível ler essa imagem.",
+      "tooLarge": "Essa imagem é grande demais, mesmo comprimida.",
+      "clipboardEmpty": "Não há nenhuma imagem na área de transferência."
+    }
+  },
+  "diagnostics": {
+    "include": "Incluir o log de diagnóstico",
+    "includeDescription": "O log recente do app, para seguir a pista do problema.",
+    "whatsIncluded": "O que vai junto?",
+    "hide": "Ocultar detalhes",
+    "items": {
+      "log": "As últimas linhas do log do próprio LastSave (até cerca de 1,5 MB).",
+      "crash": "Numa falha: o erro e onde aconteceu no código do LastSave, e como terminou a última execução, se fechou de repente.",
+      "system": "Versão do app, versão do Windows, idioma e a página aberta no momento.",
+      "install": "Um ID aleatório desta instalação, para distinguir vários relatos do mesmo PC. Não está associado a nome, conta nem hardware.",
+      "scrubbed": "O nome da conta e o nome do PC no Windows são substituídos antes do envio, e tokens ou senhas nunca vão para o log.",
+      "never": "Nunca vai junto: a biblioteca, os saves, as capturas nem nada que não tenha anexado."
+    }
+  },
+  "actions": {
+    "send": "Enviar relato",
+    "sending": "Enviando…",
+    "retry": "Tentar de novo",
+    "copyId": "Copiar ID",
+    "copied": "Copiado",
+    "joinDiscord": "Entrar no Discord",
+    "openLogsFolder": "Abrir a pasta de logs"
+  },
+  "sent": {
+    "title": "Relato enviado. Obrigado!",
+    "idLabel": "ID do relato",
+    "followUp": "Os relatos são lidos em privado. Para acompanhar, entre no nosso Discord e mencione este ID.",
+    "noReply": "Sem contato, não há como responder diretamente."
+  },
+  "errors": {
+    "unconfigured": "Esta versão não pode enviar relatos. O Discord continua aberto para conversar.",
+    "offline": "O LastSave não conseguiu chegar ao serviço de relatos. Confira a conexão e tente de novo.",
+    "rateLimited": "São muitos relatos em pouco tempo. Espere um minuto e tente de novo.",
+    "tooLarge": "O relato é grande demais. Remova uma captura e tente de novo.",
+    "rejected": "O serviço recusou o relato. Atualizar o LastSave pode resolver.",
+    "unavailable": "O serviço de relatos está com problemas agora. Tente daqui a pouco."
+  },
+  "crash": {
+    "title": "Algo inesperado aconteceu.",
+    "description": "Encontramos um erro. A biblioteca e os saves estão a salvo.",
+    "details": "Detalhes técnicos",
+    "actions": {
+      "report": "Enviar relato",
+      "reload": "Recarregar",
+      "restart": "Reiniciar o LastSave",
+      "reset": "Restaurar a interface e reiniciar"
+    },
+    "keepsHappening": "Se isto se repetir, tente restaurar a interface ou fale conosco no Discord.",
+    "resetTooltip": "Limpa o estado guardado da interface (barra lateral, filtros, imagens em cache) e reinicia. A biblioteca, as anotações e as capturas ficam intactas."
+  },
+  "notifications": {
+    "backgroundError": {
+      "title": "Algo falhou em segundo plano",
+      "description": "O LastSave não parou. Um relato ajuda a corrigir.",
+      "action": "Relatar"
+    },
+    "uncleanShutdown": {
+      "title": "Da última vez, o LastSave fechou de repente",
+      "description": "Se foi uma falha, um relato com o log ajuda a descobrir a causa.",
+      "action": "Enviar relato"
+    },
+    "windowReloaded": {
+      "title": "A janela do LastSave falhou e foi recarregada",
+      "description": "Nada se perdeu. Um relato com o log ajuda a descobrir a causa.",
+      "action": "Enviar relato"
+    }
+  }
+}

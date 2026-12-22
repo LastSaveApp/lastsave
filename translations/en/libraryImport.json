@@ -17,11 +17,9 @@
     "gamesAdded_other": "{{count}} games added",
     "entriesUpdated_one": "{{count}} library entry updated",
     "entriesUpdated_other": "{{count}} library entries updated",
-    "attachedContent_one": "{{count}} attached content",
-    "attachedContent_other": "{{count}} attached contents",
+    "attachedAdded_one": "{{count}} attached content added",
+    "attachedAdded_other": "{{count}} attached contents added",
     "completed": "Library import completed.",
-    "completedBare": "Library import completed",
-    "withAttached": "{{summary}} with {{attached}}",
     "cancelled_one": "Import cancelled after {{count}} game.",
     "cancelled_other": "Import cancelled after {{count}} games.",
     "failed": "A background library import failed.",
@@ -388,6 +386,7 @@
       },
       "pathPlaceholderNamed": "C:\\...\\{{exe}} — a shortcut works too",
       "emulatorPathKinds": "(.exe or shortcut)",
+      "alsoWorksWith": "Works with {{build}} too.",
       "addManually": "Add manually",
       "browse": "Browse for the executable",
       "search": {
@@ -663,8 +662,6 @@
           "wishlist": "Wishlist",
           "familyShared": "Family shared",
           "playedOnConsole": "Played on console",
-          "hours_one": "{{count}} h",
-          "hours_other": "{{count}} h",
           "useThisHint": "Use this source for the launcher and paths. The other store’s id is kept either way.",
           "separate": "Not this game — separate it",
           "achievements": "{{unlocked}}/{{total}} achievements"
@@ -698,8 +695,6 @@
           "confirm": "Discard changes",
           "cancel": "Keep editing"
         },
-        "addOtherStoreHours": "Add the {{hours}} you played on {{source}}",
-        "addOtherStoreHoursHint": "Added to this game's hours once, at import. They don't keep syncing.",
         "duplicateWhatToDo": "What to do"
       },
       "alerts": {
@@ -893,22 +888,27 @@
         },
         "applyMore_one": "{{first}} and {{count}} more",
         "applyMore_other": "{{first}} and {{count}} more",
-        "addHoursKeep": "Keep on {{home}}, add {{hours}} from {{sources}}",
-        "addHours": "Add {{hours}} from {{sources}}",
+        "addHoursKeep": "Keep on {{home}}, add the hours from {{sources}}",
+        "addHours": "Add the hours from {{sources}}",
+        "addHoursAsPlaythrough": "Keep {{store}}'s hours as their own playthrough",
         "move": "Move to {{store}}",
-        "moveKeepHours": "Move to {{store}}, add {{hours}} from {{home}}",
-        "moveKeepHoursLocal": "Move to {{store}}, keep your {{hours}}",
-        "result": "({{result}})",
-        "applyAdd": "{{first}}, add {{hours}} from {{sources}}",
-        "moveKeepHoursLocalPlus": "Move to {{store}}, keep your {{kept}} and add {{hours}} from {{sources}}"
+        "moveKeepHours": "Move to {{store}}, add the hours from {{home}}",
+        "moveKeepHoursLocal": "Move to {{store}}, keep your hours",
+        "applyAdd": "{{first}}, add the hours from {{sources}}",
+        "moveKeepHoursLocalPlus": "Move to {{store}}, keep your hours and add those from {{sources}}",
+        "eachStoreAsPlaythrough": "Keep each store as its own playthrough",
+        "moveKeepHoursAsPlaythrough": "Move to {{store}}, {{home}} as its own playthrough"
       },
       "explain": {
         "leave": "Nothing changes for this game.",
         "apply": "Adds what this scan found. Your history and status stay as they are.",
         "applyKeep": "Stays on {{home}}. It gains the {{store}} link and what this scan found.",
         "addHours": "Adds {{hours}} to this game, once. They don’t keep syncing.",
+        "addHoursAsPlaythrough": "Adds {{hours}} to this game, once, and keeps them as a playthrough named “{{name}}”. They don’t keep syncing.",
         "move": "The game now lives on {{store}}: it launches and syncs its hours from there.",
-        "applyTarget": "Becomes your {{store}} game and comes off the wishlist. Its hours come from {{store}}."
+        "applyTarget": "Becomes your {{store}} game and comes off the wishlist. Its hours come from {{store}}.",
+        "eachStoreAsPlaythrough": "Adds {{hours}} to this game, once, as one playthrough per store; the store it lives on stays the first, current one and keeps syncing.",
+        "moveKeepHoursAsPlaythrough": "The game now lives on {{store}}: it launches and syncs from there. The hours it had on {{home}} become a playthrough of their own."
       },
       "leaveAll": "Leave all as is",
       "useSuggested": "Use suggestions",

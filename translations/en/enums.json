@@ -86,54 +86,64 @@
       "description": "A trophy, a feat, anything worth marking."
     },
     "boss_combat": {
-      "label": "Boss Combat",
+      "label": "Boss",
       "chip": "Milestone: Boss",
-      "description": "A hard fight, monster kill, or combat challenge."
+      "description": "A boss you met or beat, a dungeon cleared."
     },
-    "dungeon": {
-      "label": "Dungeon",
-      "chip": "Milestone: Dungeon",
-      "description": "A dungeon, raid, level, or difficult area."
+    "upgrade": {
+      "label": "Upgrade",
+      "chip": "Milestone: Upgrade",
+      "description": "Stronger: a new ability, more health, a tuned engine."
     },
     "treasure_loot": {
-      "label": "Treasure",
-      "chip": "Milestone: Loot",
-      "description": "A rare item, secret chest, drop, or collection."
+      "label": "Item",
+      "chip": "Milestone: Item",
+      "description": "Something you got: a treasure, a weapon, a car, a card."
     },
     "easter_egg_secret": {
-      "label": "Easter Egg",
+      "label": "Secret",
       "chip": "Milestone: Secret",
       "description": "A hidden detail, easter egg, or secret discovery."
     },
     "record_high_score": {
       "label": "Record",
       "chip": "Milestone: Record",
-      "description": "A speed, high score, streak, or personal best."
+      "description": "A best time, a high score, a streak, a challenge beaten."
     },
     "rank_level": {
-      "label": "Rank / Level",
+      "label": "Rank / Lvl",
       "chip": "Milestone: Rank",
       "description": "A max level, ladder or competitive rank."
     },
-    "upgrade": {
-      "label": "Upgrade",
-      "chip": "Milestone: Upgrade",
-      "description": "A new ability, weapon, tool or build that changes how you play."
-    },
     "chapter": {
-      "label": "Chapter",
-      "chip": "Milestone: Chapter",
-      "description": "A chapter, act, world or stage behind you."
-    },
-    "challenge": {
-      "label": "Challenge",
-      "chip": "Milestone: Challenge",
-      "description": "Done the hard way: no hit, hardest difficulty, no deaths."
+      "label": "Quest",
+      "chip": "Milestone: Quest",
+      "description": "A quest, a chapter or a contract done."
     },
     "discovery": {
-      "label": "Discovery",
-      "chip": "Milestone: Discovery",
-      "description": "A place found: a new region, a landmark, the whole map."
+      "label": "Area",
+      "chip": "Milestone: Area",
+      "description": "A zone, a dungeon, a world or a planet reached."
+    },
+    "character": {
+      "label": "Character",
+      "chip": "Milestone: Character",
+      "description": "Someone you met, recruited or unlocked."
+    },
+    "moment": {
+      "label": "Moment",
+      "chip": "Milestone: Moment",
+      "description": "A scene that stuck: a reveal, a death, a twist."
+    },
+    "choice": {
+      "label": "Choice",
+      "chip": "Milestone: Choice",
+      "description": "A choice you made that the story turned on."
+    },
+    "ending": {
+      "label": "Ending",
+      "chip": "Milestone: Ending",
+      "description": "An ending reached: the true one, a secret one, ending B."
     },
     "other": {
       "label": "Other",
@@ -161,5 +171,23 @@
     "launcher_without_executable": "Found through its launcher, without a direct executable",
     "found_on_multiple_stores": "Found on more than one store",
     "in_bundle": "Already inside another game of yours — add it only if it is its own copy"
+  },
+  "completion": {
+    "main": {
+      "label": "Main story",
+      "description": "You finished the main story",
+      "withStatus": "Completed · Main story"
+    },
+    "extras": {
+      "label": "Main + extras",
+      "description": "The main story and its side content",
+      "withStatus": "Completed · Main + extras"
+    },
+    "full": {
+      "label": "100%",
+      "description": "Everything: every achievement or trophy, a platinum",
+      "withStatus": "Completed · 100%"
+    },
+    "none": "Not set"
   }
 }
