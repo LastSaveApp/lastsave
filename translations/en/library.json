@@ -263,6 +263,7 @@
       "status": "Status",
       "source": "Source",
       "shelves": "Shelves",
+      "journeys": "Journeys",
       "genres": "Genres & modes",
       "releaseYear": "Release year",
       "playtime": "Playtime",
@@ -295,6 +296,8 @@
     "allStatuses": "All statuses",
     "allShelves": "All shelves",
     "searchShelves": "Search shelves",
+    "allJourneys": "All journeys",
+    "searchJourneys": "Search journeys",
     "allPlatforms": "All platforms",
     "allDevelopers": "All developers",
     "allPublishers": "All publishers",
@@ -333,7 +336,9 @@
     },
     "save": {
       "taken": "You already have a filter with that name."
-    }
+    },
+    "completion": "Completion type",
+    "anyCompletion": "Any type"
   },
   "emptyState": {
     "search": {
@@ -425,8 +430,10 @@
     "deletedCardsPartial_one": "Deleted {{count}} card, but {{failed}} failed.",
     "deletedCardsPartial_other": "Deleted {{count}} cards, but {{failed}} failed.",
     "deleteCardsError": "Could not delete the selected cards.",
-    "appliedAttachedMode_one": "Applied {{mode}} to {{count}} game.",
-    "appliedAttachedMode_other": "Applied {{mode}} to {{count}} games.",
+    "appliedContained_one": "Applied Contained to {{count}} game.",
+    "appliedContained_other": "Applied Contained to {{count}} games.",
+    "appliedSeparated_one": "Applied Separated to {{count}} game.",
+    "appliedSeparated_other": "Applied Separated to {{count}} games.",
     "attachedModeError": "Could not update attached content display mode.",
     "shelfOrderError": "Could not update shelf order.",
     "updatedShelves_one": "Updated shelves for {{count}} game.",

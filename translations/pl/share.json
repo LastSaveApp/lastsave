@@ -3,7 +3,8 @@
     "title": "Udostępnij wpis",
     "titleReview": "Udostępnianie recenzji ",
     "titleGame": "Udostępnianie gry",
-    "subtitle": "{{game}} · {{type}}"
+    "subtitle": "{{game}} · {{type}}",
+    "titleAchievement": "Udostępnij osiągnięcie"
   },
   "variants": {
     "card": "Karta",
@@ -17,20 +18,26 @@
     "videoCancelled": "Renderowanie anulowane",
     "readyMeta": {
       "image": "{{width}} x {{height}} · {{format}} · {{size}}",
-      "originalVideo": "{{width}} x {{height}} · {{format}} · {{ duration}} · {{size}}"
+      "originalImage": "{{width}} x {{height}} · {{format}} · {{size}}",
+      "originalVideo": "{{width}} x {{height}} · {{format}} · {{ duration}} · {{size}}",
+      "video": "{{width}} x {{height}} · MP4 · {{duration}} · {{size}}"
     }
   },
   "errors": {
     "card": "Nie udało się wygenerować karty.",
     "video": "Nie udało się wyrenderować filmu.",
-    "copy": "Nie udało się skopiować do schowka."
+    "probe": "Nie udało się odczytać klipu.",
+    "copy": "Nie udało się skopiować do schowka.",
+    "reveal": "Nie udało się otworzyć folderu."
   },
   "card": {
     "chips": {
       "journal": "Dziennik",
+      "session": "Sesja",
       "sessionWithDuration": "Sesja · {{duration}}",
       "review": "Moja recenzja",
-      "game": "Gra"
+      "game": "Gra",
+      "achievement": "Osiągnięcie"
     },
     "reviewRating": "{{rating}} / 10",
     "ratingOutOf": "/ 10",
@@ -71,8 +78,11 @@
   "description": {
     "label": "Opis",
     "context": {
-      "journal": "{{game}} · Dziennik · zanotowano w LastSave",
+      "achievement": "{{game}} · {{chip}} · zarejestrowano przez LastSave",
+      "journal": "{{game}} · Dziennik · zarejestrowano przez LastSave",
+      "session": "{{game}} · Sesja · zarejestrowana przez LastSave",
       "sessionWithDuration": "{{game}} · czas sesji {{duration}} · zarejestrowano w LastSave",
+      "status": "{{game}} · {{status}} · zarejestrowano przez LastSave",
       "review": "{{game}} · {{rating}} /10 · zrecenzowano z LastSave."
     },
     "cta": "Pobierz z {{site}}"
@@ -86,8 +96,9 @@
     "drag": "Przeciągnij, aby udostępnić",
     "dragHint": "Przeciągnij podgląd na okno czatu"
   },
-  "footer": {
-    "pasteAnywhere": "Wklej gdzie chcesz"
+  "toasts": {
+    "cardCopied": "Karta została skopiowana - wklej ją poprzez [Ctrl+V].",
+    "cardCopiedFile": "Karta została skopiowana - wklej ją do czata poprzez [Ctrl+V]."
   },
   "sizes": {
     "mb": "{{value}} MB",
@@ -96,6 +107,23 @@
   "time": {
     "seconds": "{{value}} s"
   },
+  "sessionCard": {
+    "stats": {
+      "journals_one": "dziennik",
+      "journals_few": "dzienniki",
+      "journals_many": "dzienników",
+      "journals_other": "dziennika",
+      "milestones_one": "wydarzenie",
+      "milestones_few": "wydarzenia",
+      "milestones_many": "wydarzeń",
+      "milestones_other": "wydarzenia",
+      "achievements_one": "osiągnięcie",
+      "achievements_few": "osiągnięcia",
+      "achievements_many": "osiągnięć",
+      "achievements_other": "osiągnięcia"
+    },
+    "more": "+ {{count}}"
+  },
   "gameCard": {
     "stats": {
       "played": "czasu gry",
@@ -103,19 +131,25 @@
       "sessions_few": "sesje",
       "sessions_many": "sesji",
       "sessions_other": "sesji",
-      "achievements_one": "osiągnięcie",
-      "achievements_few": "osiągnięcia",
-      "achievements_many": "osiągnięć",
-      "achievements_other": "osiągnięć"
+      "journals_one": "dziennik",
+      "journals_few": "dzienniki",
+      "journals_many": "dzienników",
+      "journals_other": "dziennika",
+      "achievements_one": "wydarzenie",
+      "achievements_few": "wydarzenia",
+      "achievements_many": "wydarzeń",
+      "achievements_other": "wydarzenia"
     },
     "description": {
       "played": "{{duration}} czasu gry",
+      "rating": "{{rating}}/10",
       "context": "{{details}} · rejestrowane przez LastSave"
     },
     "showProfile": "Pokaż mój profil",
     "captions": {
       "impression": "Wrażenia"
-    }
+    },
+    "platformAchievements": "Osiągnięć"
   },
   "profileCard": {
     "dialogTitle": "Udostępnij profil",
@@ -126,6 +160,14 @@
       "last": "Ostatnio grane",
       "plain": "Czyste"
     },
+    "backgroundHints": {
+      "steam": "Tło twojego profilu Steam",
+      "game": "Grafika z najczęściej granej przez ciebie gry",
+      "last": "Grafika z ostatnio granej przez ciebie gry",
+      "plain": "Brak grafiki"
+    },
+    "hours": "{{hours}} godz.",
+    "ram": "{{gb}} GB RAM",
     "stats": {
       "games_one": "Gra",
       "games_few": "Gry",
@@ -153,5 +195,12 @@
       "findMe": "Dodaj mnie: {{accounts}}"
     },
     "showPc": "Pokaż mój komputer"
+  },
+  "achievementCard": {
+    "kicker": "Osiągnięcie",
+    "unlocked": "Zdobyte {{date}}",
+    "rarity": "{{percent}}% graczy",
+    "progress": "{{unlocked}} z {{total}} zdobyte",
+    "description": "Zdobyto \"{{name}}\" w {{game}}"
   }
 }

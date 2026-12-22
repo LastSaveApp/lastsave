@@ -1,0 +1,271 @@
+{
+  "labels": {
+    "optional": "(opcional)",
+    "optionalRecommended": "(opcional, mas recomendado)"
+  },
+  "addLog": {
+    "title": "Anotar",
+    "options": {
+      "statusUpdate": {
+        "title": "Mudança de estado",
+        "description": "Progresso, horas, reação e estado."
+      },
+      "achievement": {
+        "title": "Marco",
+        "description": "As maiores vitórias e os recordes pessoais"
+      },
+      "journalEntry": {
+        "title": "Entrada de diário",
+        "description": "Uma memória com imagem, vídeo ou nota."
+      },
+      "session": {
+        "title": "Sessão",
+        "description": "Anote uma sessão à mão ou com o cronômetro."
+      }
+    }
+  },
+  "targetSelection": {
+    "prompt": "O que vai anotar?",
+    "hide": "Ocultar",
+    "showAll": "Ver tudo",
+    "showLess": "Ver menos",
+    "showMore_one": "Ver mais (+{{count}} item)",
+    "showMore_many": "Ver mais (+{{count}} itens)",
+    "showMore_other": "Ver mais (+{{count}} itens)"
+  },
+  "statusModal": {
+    "titles": {
+      "add": "Anotar",
+      "edit": "Editar anotação"
+    },
+    "labels": {
+      "status": "Estado *",
+      "hoursPlayed": "Horas jogadas",
+      "started": "Início",
+      "finished": "Fim",
+      "impression": "Impressão",
+      "comment": "Comentário",
+      "completion": "Tipo de conclusão"
+    },
+    "placeholders": {
+      "hours": "ex.: 12,5",
+      "startDate": "Escolha a data de início",
+      "endDate": "Escolha a data de fim",
+      "commentPlaying": "Uma impressão rápida ou uma nota…",
+      "commentWishlist": "Por que este jogo?",
+      "commentBacklog": "Por que fica para jogar depois?"
+    },
+    "units": {
+      "hours": "h"
+    },
+    "hints": {
+      "selectStatus": "Escolha um estado para continuar."
+    },
+    "actions": {
+      "decreaseHours": "Menos horas",
+      "increaseHours": "Mais horas",
+      "saving": "Guardando…",
+      "saveChanges": "Guardar alterações",
+      "saveLog": "Guardar anotação"
+    },
+    "errors": {
+      "selectStatus": "Escolha um estado antes de guardar.",
+      "saveFailed": "Não foi possível guardar a anotação.",
+      "updateFailed": "Não foi possível atualizar a anotação."
+    },
+    "success": {
+      "saved": "Anotação guardada!",
+      "updated": "Anotação atualizada!"
+    },
+    "completion": {
+      "suggested_one": "A única conquista está desbloqueada",
+      "suggested_many": "Todas as {{count}} conquistas desbloqueadas",
+      "suggested_other": "Todas as {{count}} conquistas desbloqueadas",
+      "platinum": "Todos os troféus desbloqueados, com a platina"
+    }
+  },
+  "sessionModal": {
+    "titles": {
+      "add": "Sessão",
+      "edit": "Editar sessão"
+    },
+    "labels": {
+      "mode": "Modo",
+      "sessionDate": "Data da sessão",
+      "duration": "Duração",
+      "adjustDuration": "Ajustar duração",
+      "note": "Nota",
+      "hours": "Horas",
+      "minutes": "Minutos"
+    },
+    "modes": {
+      "manual": {
+        "title": "Manual",
+        "description": "Escolha a data e indique quanto tempo jogou."
+      },
+      "timer": {
+        "title": "Cronômetro",
+        "description": "Iniciar, pausar, retomar e parar um cronômetro ao vivo."
+      }
+    },
+    "durationSuffix": {
+      "hours": "h",
+      "minutes": "min"
+    },
+    "timer": {
+      "currentSession": "Sessão atual",
+      "states": {
+        "ready": "Pronto para começar",
+        "running": "Cronômetro em curso",
+        "paused": "Cronômetro em pausa",
+        "stopped": "Cronômetro parado"
+      },
+      "start": "Iniciar",
+      "pause": "Pausar",
+      "stop": "Parar",
+      "resume": "Retomar",
+      "reset": "Reiniciar cronômetro",
+      "summaryTitle": "Resumo do cronômetro",
+      "playedOn": "Jogado em {{date}}",
+      "recordedElapsed": "Tempo contado: {{time}}"
+    },
+    "placeholders": {
+      "note": "O que jogou nesta sessão?"
+    },
+    "actions": {
+      "saving": "Guardando…",
+      "saveChanges": "Guardar alterações",
+      "saveSession": "Guardar sessão",
+      "decreaseHours": "Menos horas",
+      "increaseHours": "Mais horas",
+      "decreaseMinutes": "Menos minutos",
+      "increaseMinutes": "Mais minutos"
+    },
+    "discard": {
+      "title": "Descartar a sessão em curso?",
+      "message": "Esta sessão tem tempo contado, mas ainda não foi guardada. Se continuar, o cronômetro em curso será perdido.",
+      "confirm": "Descartar sessão",
+      "cancel": "Manter sessão"
+    },
+    "errors": {
+      "enterDuration": "Indique quanto tempo jogou nesta sessão.",
+      "futureDate": "A data da sessão não pode estar no futuro.",
+      "stopTimer": "Pare o cronômetro antes de guardar a sessão.",
+      "durationPositive": "A duração da sessão tem de ser maior que zero.",
+      "saveFailed": "Não foi possível guardar a sessão.",
+      "updateFailed": "Não foi possível atualizar a sessão."
+    },
+    "success": {
+      "saved": "Sessão guardada.",
+      "updated": "Sessão atualizada."
+    }
+  },
+  "achievementModal": {
+    "titles": {
+      "add": "Marco",
+      "edit": "Editar marco"
+    },
+    "labels": {
+      "achievementType": "Tipo de marco",
+      "title": "Título",
+      "description": "Descrição"
+    },
+    "placeholders": {
+      "title": "Derrotei a Malenia sem invocações",
+      "description": "O que torna este marco inesquecível?"
+    },
+    "media": {
+      "emptyTitle": "Adicione uma prova ou uma memória",
+      "emptyDescription": "Arraste uma captura ou um clipe, ou clique para escolher"
+    },
+    "actions": {
+      "saving": "Guardando…",
+      "saveChanges": "Guardar alterações",
+      "saveAchievement": "Guardar marco"
+    },
+    "errors": {
+      "chooseType": "Escolha primeiro um tipo de marco.",
+      "mediaNotReady": "A imagem ou o vídeo ainda não está pronto para guardar.",
+      "saveFailed": "Não foi possível guardar o marco.",
+      "updateFailed": "Não foi possível atualizar o marco."
+    },
+    "success": {
+      "saved": "Marco guardado.",
+      "updated": "Marco atualizado."
+    }
+  },
+  "journalModal": {
+    "titles": {
+      "add": "Entrada de diário",
+      "edit": "Editar entrada de diário"
+    },
+    "labels": {
+      "comment": "Comentário"
+    },
+    "placeholders": {
+      "comment": "O que aconteceu aqui?"
+    },
+    "actions": {
+      "saving": "Guardando…",
+      "saveChanges": "Guardar alterações",
+      "saveJournal": "Guardar entrada"
+    },
+    "errors": {
+      "addContent": "Escreva um comentário ou escolha uma imagem ou um vídeo para a entrada.",
+      "mediaNotReady": "A imagem ou o vídeo ainda não está pronto para guardar.",
+      "saveFailed": "Não foi possível guardar a entrada de diário.",
+      "updateFailed": "Não foi possível atualizar a entrada de diário."
+    },
+    "success": {
+      "saved": "Entrada de diário guardada.",
+      "updated": "Entrada de diário atualizada."
+    }
+  },
+  "media": {
+    "label": "Imagem ou vídeo",
+    "emptyTitle": "Adicione uma imagem ou um clipe",
+    "emptyDescription": "Arraste para cá ou clique para escolher",
+    "or": "ou",
+    "paste": "Colar",
+    "pasting": "Colando…",
+    "pasteHint": "Cole uma captura, uma imagem ou um clipe copiado",
+    "pasteTitle": {
+      "unavailable": "Aqui não é possível colar da área de transferência.",
+      "empty": "Não há nenhuma imagem ou vídeo compatível na área de transferência.",
+      "default": "Colar uma imagem ou um vídeo da área de transferência"
+    },
+    "drop": {
+      "title": "Solte para adicionar",
+      "subtitle": "Aceita imagens e vídeos"
+    },
+    "pickLocal": "Escolher no PC",
+    "previewAlt": "Pré-visualização da imagem ou do vídeo da anotação",
+    "remoteUrl": {
+      "label": "URL",
+      "placeholder": "https://.../clipe.mp4 ou https://.../imagem.jpg",
+      "invalid": "Use o URL direto de uma imagem ou de um vídeo, que termine na extensão."
+    },
+    "largeFile": {
+      "title": "Vídeo ou imagem grande",
+      "body": "Isto ocupa {{size}}. Guardar pode demorar um pouco mais.",
+      "acknowledge": "Entendo e quero guardar mesmo assim."
+    },
+    "validity": {
+      "remoteMustPoint": "O URL tem de apontar direto para uma imagem ou um vídeo.",
+      "largeFileAck": "Isto é grande ({{size}}). Confirme o aviso antes de guardar."
+    },
+    "errors": {
+      "readPath": "Não foi possível ler o caminho do que foi escolhido.",
+      "unsupportedFile": "Este formato não é compatível.",
+      "clipboardNotMedia": "O que está na área de transferência tem de ser uma imagem ou um vídeo.",
+      "clipboardPasteFailed": "Não foi possível colar da área de transferência.",
+      "clipboardUnavailable": "Aqui não é possível colar da área de transferência.",
+      "clipboardEmpty": "A área de transferência não tem nenhuma imagem ou vídeo compatível."
+    },
+    "fromLink": "De um link",
+    "remove": "Remover imagem ou vídeo"
+  },
+  "logTime": {
+    "label": "Hora da anotação"
+  }
+}

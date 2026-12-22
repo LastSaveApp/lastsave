@@ -3,10 +3,13 @@
   "versionTitle": "Co nowego w {{version}}",
   "version": "Wersja {{version}}",
   "otherVersions": "Wcześniejsze wersje",
+  "empty": "Brak opisu zmian w tej wersji.",
   "fullChangelog": "Pełna lista zmian",
   "joinDiscord": "Dołącz do naszego Discorda",
-  "footer": "Discord",
-  "support": "Wesprzyj",
+  "footer": "Dołącz do Discorda",
+  "support": "Wesprzyj LastSave",
+  "follow": "Obserwuj",
+  "followHint": "Nowości, zapowiedzi i plany na przyszłość.",
   "gotIt": "Rozumiem",
   "open": "Co nowego w wersji {{version}}"
 }

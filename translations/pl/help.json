@@ -22,6 +22,7 @@
     "rotation": "W obiegu",
     "art": "Grafiki z gier",
     "logs": "Sesje i wspomnienia",
+    "achievements": "Osiągnięcia",
     "playing": "Granie",
     "captures": "Klipy i skróty",
     "gameMode": "Tryb kanapowy",
@@ -54,7 +55,8 @@
     "completeTitle": "Znasz już podstawy.",
     "completeBody": " Resztę znajdziesz w Pomocy — pod znakiem ? obok powiadomień.",
     "objectives": {
-      "buildShelf": "Podczas dodawania gier utwórz półkę i umieść na niej pasujące tytuły - np. gry do wspólnej zabawy lub na określony nastrój."
+      "buildShelf": "Podczas dodawania gier utwórz półkę i umieść na niej pasujące tytuły - np. gry do wspólnej zabawy lub na określony nastrój.",
+      "saveSession": "Po wyjściu z gry zapisz sesję."
     }
   },
   "welcome": {
@@ -80,40 +82,200 @@
   },
   "coach": {
     "chapter": "Pierwsze kroki · {{current}} z {{total}}",
+    "showMe": "Pokaż mi",
     "notNow": "Nie teraz",
+    "stop": "Wyłącz",
     "close": "Zamknij",
+    "ack": "Rozumiem",
+    "skip": "Pomiń",
     "waiting": "Czekam na ciebie",
     "pressHint": "Kliknij podświetlony przycisk aby przejść dalej",
     "shortcut": {
-      "open": "Otwórz"
-    }
+      "open": "Otwórz",
+      "switch": "Przełącz"
+    },
+    "stepOf": "Krok {{current}} z {{total}}",
+    "done": "To wszystko. Dobra robota!",
+    "whatsNew": "Co nowego?"
   },
   "quest": {
     "fraction": "{{current}} / {{total}}",
     "title": "Pierwsza sesja · {{current}} z {{total}}",
     "close": "Zamknij",
+    "footer": "Gdy wyjdziesz z gry, LastSave sam zapisze twoją sesję.",
     "complete": {
+      "kicker": "Pierwsza sesja · 3 z 3",
       "body": "Graj jak zwykle: notatki, zrzuty ekranu i nagrania masz zawsze pod ręką, a zamknięcie gry kończy sesję."
     },
     "steps": {
-      "overlay": "Otwórz interfejs",
+      "overlay": "Otwórz nakładkę",
       "screenshot": "Zrób zrzut ekranu",
       "focus": "Wypróbuj tryb skupienia"
     }
   },
   "tours": {
+    "importGames": {
+      "open": {
+        "title": "Dodaj swoje gry",
+        "body": "Opcja «Importuj gry» wykrywa tytuły na tym komputerze oraz w bibliotekach Steam, Epic, Xbox i GOG. Wybierz źródła, a LastSave zajmie się resztą w tle."
+      }
+    },
+    "addGame": {
+      "open": {
+        "title": "Dodaj grę",
+        "body": "Gry których nie masz zainstalowanych, lub które import pominął. Kliknij «Dodaj grę»."
+      },
+      "search": {
+        "title": "Znajdź ją i przypisz status",
+        "body": "Wpisz jej tytuł, wybierz właściwą z listy znalezionych, przypisz status (Gram, Zaległości...) i dodaj."
+      }
+    },
+    "moveToPlaying": {
+      "shelf": {
+        "title": "Otwórz półkę",
+        "body": "Otwórz utworzoną przez siebie półkę: z panelu bocznego, lub z jej własnej karty na stronie półek."
+      },
+      "board": {
+        "title": "Przełącz na widok Tablic",
+        "body": "W tym widoku gry prezentowane są w tablicach według statusu. Możesz ustawiać ich kolejność poprzez przeciągnięcie."
+      },
+      "drag": {
+        "title": "W co ostatnio grasz?",
+        "body": "Przeciągnij grę, w którą obecnie grasz, do kategorii „W trakcie”. „Wstrzymane” przeznaczone są dla gier, od których robisz przerwę, „Grałem” – dla tych, które porzuciłeś przed ukończeniem, a „Bez końca” – dla gier, których nie da się właściwie ukończyć, takich jak Valorant czy WoW."
+      }
+    },
     "createShelf": {
       "nav": {
         "title": "Półki są tutaj",
-        "body": "Półki mają własne miejsce na pasku bocznym. Kliknij „Półki”."
+        "body": "Półki mają własne miejsce na panelu bocznym. Wybierz «Półki»."
       },
       "open": {
         "title": "Stwórz półkę",
-        "body": "Półki to Twoje własne kolekcje. Możesz je tworzyć aby porządkować swoją kolekcję. Kliknij \"Dodaj półkę\"."
+        "body": "Półki to Twoje własne kolekcje. Możesz je tworzyć aby porządkować swoje gry. Kliknij \"Dodaj półkę\"."
       },
       "ideas": {
         "title": "Dostosuj do siebie",
         "body": "Skorzystaj z gotowego pomysłu albo samodzielnie wybierz nazwę, ikonę i kolor."
+      },
+      "games": {
+        "title": "Umieść gry",
+        "body": "Wybierz gry, które chcesz umieścić na półce. Kilka wystarczy, więcej możesz dodać później."
+      },
+      "create": {
+        "title": "Stwórz ją",
+        "body": "Wybierz «Stwórz półkę» i gotowe."
+      }
+    },
+    "writeJournal": {
+      "game": {
+        "title": "Otwórz grę",
+        "body": "Kliknij w grę, aby otworzyć jej stronę i zobaczyć całą jej historię."
+      },
+      "launcher": {
+        "title": "Lub prosto z tego miejsca",
+        "body": "Wyszukiwanie gry z dowolnego miejsca. Wciśnij [Ctrl+K] lub ten pasek, a momentalnie przejdziesz do wybranej gry: wpisz jej nazwę i wciśnij [Enter]."
+      },
+      "activity": {
+        "title": "Za każdą grą kryje się historia",
+        "body": "Tutaj wyświetla się aktywność w grze. Zmiany statusu, sesje i notatki trafiają w to miejsce, w kolejności od najnowszych."
+      },
+      "addLog": {
+        "title": "Wypełnij ją",
+        "body": "Kliknij «Dodaj wpis», żeby coś zapisać."
+      },
+      "journal": {
+        "title": "Zrób wpis do dziennika",
+        "body": "Wybierz «Wpis do dziennika» i napisz kilka zdań - o tym gdzie jesteś, co się wydarzyło."
+      }
+    },
+    "launchGame": {
+      "play": {
+        "title": "Wciśnij «Graj»",
+        "body": "Stąd uruchomisz grę, a LastSave rozpocznie śledzenie sesji. Uruchom grę w trybie bez ramek lub pełnoekranowym w oknie, żeby nakładka na grę była widoczna."
+      }
+    },
+    "explore": {
+      "nav": {
+        "title": "Odkrywaj",
+        "body": "Nowe premiery, nadchodzące gry oraz najlepsze tytuły według gatunku i roku wydania."
+      }
+    },
+    "changeArt": {
+      "manage": {
+        "title": "Zmień grafiki gry",
+        "body": "Kliknij «Zarządzaj», ikona koła zębatego obok przycisku «Dodaj wpis»."
+      },
+      "art": {
+        "title": "Wybierz «Grafiki»",
+        "body": "Baner to obraz wyświetlany w tle strony gry, natomiast logo to stylizowany tytuł."
+      },
+      "choose": {
+        "title": "Baner i logo – każde z osobna",
+        "body": "Domyślnie obowiązują ustawienia z sekcji «Ustawienia». Wybierz grafikę ze SteamGridDB, katalogu lub samą nazwę tekstową. «Wybierz…» pozwala przeglądać dostępne obrazy. Zapisz, aby zastosować zmiany do tej gry."
+      }
+    },
+    "gameModeButton": {
+      "button": {
+        "title": "Tryb kanapowy",
+        "body": "Twoja biblioteka obsługiwana kontrolerem, idealna do grania z kanapy. Uruchom ją tym przyciskiem lub skrótem, nawet podczas gry. Podłącz kontroler, a tryb kanapowy ożyje."
+      }
+    },
+    "createJourney": {
+      "nav": {
+        "title": "Szlaki są tutaj",
+        "body": "Szlaki mają własne miejsce na panelu bocznym. Wybierz «Szlaki»."
+      },
+      "open": {
+        "title": "Wyrusz na szlak",
+        "body": "Szlak, to kilka gier prowadzące cię do założonego celu: wszystkie Zeldy, Gry Roku, te których nie ukończyłeś. Kliknij «Nowy szlak»."
+      },
+      "name": {
+        "title": "Nazwij go",
+        "body": "Daj mu nazwę i jeśli chcesz opisz jego założenia. «Cel» określa kiedy gra zostaje odznaczona na szlaku: «Ukończ je» lub «Zagraj w nie»."
+      },
+      "games": {
+        "title": "Umieść gry na szlaku",
+        "body": "Weź je z półki, wybranej sagi, zestawienia Gier Roku, lub dodaj indywidualnie jedna po drugiej."
+      },
+      "create": {
+        "title": "Stwórz go",
+        "body": "Wciśnij «Stwórz szlak». Gotowe! Szlak będzie automatycznie śledził twoje postępy."
+      }
+    },
+    "libraryNew": {
+      "toolbar": {
+        "title": "Filtrowanie, grupowanie i sortowanie znajdziesz tutaj ",
+        "body": "W pasku wyszukiwania znajdziesz opcje Grupuj i Sortuj, które pokazują odpowiednio sposób grupowania i kolejność, a Filtruj pozwala filtrować także według półek."
+      },
+      "panel": {
+        "title": "Nowy widok: Panel",
+        "body": "Biblioteka wyświetlana po lewej stronie w formie listy, a strona wybranej gry po prawej. Przełącz i zobacz. Znajduje się obok widoków Karty, Lista i Tablice."
+      },
+      "panelView": {
+        "title": "To jest panel",
+        "body": "Wybierz grę z listy po lewej, a jej strona otworzy się po prawej. Podoba ci się? Korzystaj. Widoki Karty, Lista i Tablice również są wśród zaznaczonych ikon."
+      },
+      "launcher": {
+        "title": "Gry, z dowolnego miejsca",
+        "body": "Wciśnij [Ctrl+K] i wpisz kilka liter. [Enter] otwiera stronę wybarnej gry. [Ctrl+Enter], uruchamia ją."
+      }
+    },
+    "meetLibrary": {
+      "toolbar": {
+        "title": "Znajdź dowolną grę",
+        "body": "Szukaj według nazwy, gatunku lub studia albo naciśnij [Ctrl+K] na dowolnym ekranie. Filtry zawężają wyniki, grupy dzieli je na sekcje, a sortowanie ustawia je w odpowiedniej kolejności."
+      },
+      "board": {
+        "title": "Tablice: twoje statusy w kolumnach",
+        "body": "Gry prezentowane w kolumnach według statusu, od Zaległości do Ukończone, z możliwością przestawiania kolejności. Przejdź do nich."
+      },
+      "panel": {
+        "title": "Oraz Panel, niczym launcher",
+        "body": "Lista gier po lewej i strona wybranej gry po prawej. Przejdź do niego."
+      },
+      "panelView": {
+        "title": "To jest panel",
+        "body": "Wybierz grę z listy po lewej, a otworzy się jej strona. Widoki Karty, Lista i Tablice możesz w każdej chwili zmienić za pomocą tych ikon."
       }
     }
   },
@@ -142,21 +304,21 @@
       "import": {
         "title": "Importowanie gier",
         "body": "Funkcja importu wyszukuje gry na tym komputerze oraz w bibliotekach Steam, Epic i Xbox. Przed dodaniem gier możesz przejrzeć znalezioną listę.",
-        "step1": "Wybierz \"Importuj gry\" w bibliotece.",
+        "step1": "Wybierz «Importuj gry» w bibliotece.",
         "step2": "Wskaż źródło importu. Steam, Epic and Xbox wymaga logowania.",
         "step3": "Zweryfikuj listę i dodaj. Importowanie będzie kontynuowane w tle."
       },
       "addGame": {
         "title": "Ręczne dodawanie gry",
         "body": "Każda gra dostępna w IGDB, zainstalowana lub nie. Wyszukaj ją, wybierz i ustaw jej status. Jeśli gra znajduje się na tym komputerze, LastSave może powiązać ją z plikiem wykonywalnym, abyś mógł ją stąd uruchamiać.",
-        "step1": "Wybierz \"Dodaj grę\" w zakładce Biblioteka.",
+        "step1": "Wybierz «Dodaj grę» w zakładce Biblioteka.",
         "step2": "Wyszukaj grę i wybierz właściwy wynik",
         "step3": "Wybierz status gry i dodaj do biblioteki."
       },
       "xbox": {
         "title": "Importowanie gier z Xboxa",
         "body": "Zaloguj się na konto Microsoft, a LastSave zaimportuje gry, w które grałeś na Xboxie — na komputerze, w ramach Game Passa lub na konsoli — wraz z czasem gry. Gry, które posiadasz, ale nigdy ich nie uruchomiłeś, nie pojawią się na liście, ponieważ Xbox udostępnia tylko dane o grach, w które grałeś. Gry konsolowe będą widoczne jako wpisy w bibliotece. Możesz rejestrować w nich rozgrywkę i mierzyć czas gry, ale uruchomisz je na konsoli.",
-        "step1": "W sekcji „Importuj gry” wybierz Xbox wśród dodatkowych źródeł albo połącz konto w swoim profilu, w sekcji „Połączone konta”.",
+        "step1": "W sekcji «Importuj gry» wybierz Xbox wśród dodatkowych źródeł albo połącz konto w swoim profilu, w sekcji «Połączone konta».",
         "step2": "Zaloguj się na stronie Microsoftu. LastSave nie ma dostępu do twojego hasła.",
         "step3": "Zdecyduj, czy dodać gry konsolowe, a następnie sprawdź listę i dodaj gry."
       },
@@ -168,7 +330,7 @@
       },
       "checkNew": {
         "title": "Sprawdzanie, czy są nowe gry",
-        "body": "Zainstalowałeś coś nowego? Funkcja „Wykryj nowe gry” ponownie skanuje komputer i wyświetla tylko zmiany: nowe gry oraz te, których już na nim nie ma. Możesz też włączyć automatyczne sprawdzanie raz dziennie."
+        "body": "Zainstalowałeś coś nowego? Funkcja «Wykryj nowe gry» ponownie skanuje komputer i wyświetla tylko zmiany: nowe gry oraz te, których już na nim nie ma. Możesz też włączyć automatyczne sprawdzanie raz dziennie."
       },
       "views": {
         "title": "Wyszukiwanie, filtry i widoki",
@@ -177,6 +339,16 @@
       "dlc": {
         "title": "Dodatki i rozszerzenia gier",
         "body": "Dodatki są częścią gry podstawowej, a nie osobnymi grami. Ich czas gry i dzienniki rozgrywki są przypisywane do gry, której dotyczą."
+      },
+      "whatsNew": {
+        "title": "Co nowego w bibliotece",
+        "body": "Filtrowanie, grupowanie i sortowanie znajdują się teraz wewnątrz paska wyszukiwania, a filtrować możne również według półek. Pojawił się nowy widok - Panel - z listą gier wyświetlaną obok strony gry. Teraz, za pomocą klawiszy [Ctrl+K] można wyszukać gry z dowolnego miejsca."
+      },
+      "quickLauncher": {
+        "title": "Wyszukaj lub uruchom z [Ctrl+K]",
+        "body": "Z dowolnego miejsca w aplikacji naciśnij [Ctrl+K] lub skorzystaj z paska u góry okna, aby wyszukać grę w swojej bibliotece po nazwie lub inicjałach. Wyniki obejmują również gry z katalogu LastSave. Wyszukiwanie w IGDB odbywa się tylko na twoje żądanie.",
+        "step1": "Wciśnij [Ctrl+K] i wpisz kilka liter.",
+        "step2": "[Enter] otwiera stronę wybarnej gry. [Ctrl+Enter], uruchamia ją."
       }
     },
     "organize": {
@@ -291,12 +463,12 @@
         "step3": "Wybierz «Wpis do dziennika», napisz i zapisz."
       },
       "achievements": {
-        "title": "Osiągnięcia",
+        "title": "Wydarzenia",
         "body": "Zapisuj ważne chwile: pokonanie bossa, ukończenie rozdziału, trudnego wyzwania, odkrycie miejsca, zdobycie ulepszenia czy osiągnięcie 100%. Każdy rodzaj wpisu ma własny medal na stronie gry."
       },
       "activity": {
         "title": "Aktywność w grze",
-        "body": "Wszystko, co wydarzyło się w grze, od najnowszych: sesje, zmiany statusu, wpisy w dzienniku i osiągnięcia wraz ze zrzutami ekranu i nagraniami. Materiały utworzone podczas gry pozostają przypisane do danej sesji."
+        "body": "Wszystko, co wydarzyło się w grze, od najnowszych: sesje, zmiany statusu, wpisy w dzienniku i wydarzenia wraz ze zrzutami ekranu i nagraniami. Materiały utworzone podczas gry pozostają przypisane do danej sesji."
       },
       "memories": {
         "title": "Wspomnienia",
@@ -321,6 +493,50 @@
         "body": "Każdy wpis ma datę i godzinę, widoczne na dole jego okna. Jeśli ich nie zmienisz, zostanie ustawiony bieżący czas. Możesz je edytować, aby uporządkować wpisy z jednego dnia według kolejności wydarzeń lub opisać coś, co wydarzyło się wczoraj. Najedź kursorem na datę wpisu na stronie gry, aby zobaczyć dokładną godzinę."
       }
     },
+    "achievements": {
+      "overview": {
+        "title": "Czym są osiągnięcia",
+        "body": "Osiągnięcia są zdobywane na platformach takich jak Steam, Epic, Xbox, GOG czy RetroAchievements. Są nimi też trofea zapisywane lokalnie przez emulatory RPCS3, shadPS4, Xenia i Vita3K oraz osiągnięcia dostępne lokalnie w grach PC, które nie obsługują żadnego z wymienionych systemów.\n\nSą wyświetlane na stronie gry, w sekcji Osiągnięcia, wraz z paskiem postępu i listą ostatnio zdobytych osiągnięć. Każda gra pobiera je z jednego źródła.\n\nOsiągnięciami nie są Wydarzenia. Wydarzenia, zapisujesz samodzielnie, i te dwie rzeczy nigdy się nie łączą."
+      },
+      "stores": {
+        "title": "Ze Steam, Epic, Xbox i GOG",
+        "body": "Po połączeniu platformy jej osiągnięcia są pobierane razem z grami przy każdej synchronizacji: podczas uruchamiania LastSave, po zakończeniu każdej sesji oraz po ręcznym wybraniu opcji Synchronizuj.\n\nSteam zazwyczaj udostępnia osiągnięcia w ciągu kilku sekund. W przypadku Xbox i Epic może to potrwać kilka minut od zakończenia gry. Osiągnięcia GOG są dostępne tylko wtedy, gdy gra była uruchomiona przy włączonym GOG Galaxy i zalogowanym koncie.",
+        "step1": "Połącz LastSave z platformą pod opcją «Importuj gry», lub w profilu «Edytuj profil» -> «Połączone konta».",
+        "step2": "Otwórz stronę gry z platformy: po pierwszej synchronizacji panel osiągnięć pojawi się na jej stronie.",
+        "step3": "W Steam, ustaw widoczność szczegółów gry na \"publiczna\", w ustawieniach prywatności. Jeżeli są prywatne, LastSave pokaże tylko ilość osiągnięć."
+      },
+      "retro": {
+        "title": "RetroAchievements",
+        "body": "RetroAchievements to społeczność tworząca osiągnięcia do klasycznych gier. Po połączeniu swojego konta zobaczysz je przy emulowanych grach, obok pozostałych osiągnięć. LastSave dopasowuje gry na podstawie konsoli i tytułu.\n\nRetroAchievements jest również dostępne jako źródło w funkcji Importuj gry. Dzięki temu możesz dodać do swojej biblioteki gry, w które grałeś za pośrednictwem tej społeczności, nawet jeśli nie masz już ich plików ROM.",
+        "step1": "Na stronie retroachievements.org wejdź w ustawienia i skopiuj klucz API sieci Web.",
+        "step2": "W «Ustawienia» -> «Emulatory», połącz RetroAchievements poprzez swoją nazwę użytkownika i klucz. LastSave przechowuje klucz na komputerze w formie zaszyfrowanej.",
+        "step3": "Jeśli osiągnięcia gry są nieprawidłowe lub ich brakuje, użyj opcji «Wybierz grę» w sekcji «Zarządzaj» -> «Osiągnięcia» -> «Nieprawidłowa gra?». Następnie wskaż właściwy tytuł z listy swoich gier RetroAchievements."
+      },
+      "emulators": {
+        "title": "Trofea emulatora",
+        "body": "Emulatory RPCS3, shadPS4, Xenia Canary i Vita3K zapisują zdobyte trofea w plikach na komputerze. LastSave odczytuje z nich całą listę trofeów, daty ich zdobycia, ich rangi (brązową, srebrną, złotą lub platynową), a w przypadku Xenia także wynik Gamerscore.\n\nNie musisz łączyć żadnego konta.",
+        "step2": "Uruchom ją za pomocą emulatora, a ten zapisze plik z osiągnięciami.",
+        "step3": "LastSave będzie odczytywał plik z każdym uruchomieniem gry, oraz gry wybierzesz Synchronizuj."
+      },
+      "local": {
+        "title": "Osiągnięcia lokalne",
+        "body": "Gra bez powiązania z żadną platformą może zapisywać osiągnięcia w pliku na komputerze. LastSave wyszukuje go na Twoją prośbę, a po dodaniu odczytuje przy każdej synchronizacji. Zachowane dane nie znikną nawet po usunięciu pliku.",
+        "step1": "Na stronie gry wciśnij Znajdź osiągnięcia lokalne w panelu osiągnięć, lub w «Zarządzaj» → «Osiągnięcia».",
+        "step2": "Zweryfikuj grę, osiągnięcia i wciśnij «Dodaj osiągnięcia».",
+        "step3": "Jeszcze nic nie ma? Pograj chwilę lub odblokuj pierwsze osiągnięcie, i spróbuj ponownie. «Wybierz plik...» przekieruje cię do utworzonego pliku."
+      },
+      "view": {
+        "title": "Zobacz wszystkie",
+        "body": "«Pokaż wszystkie» na karcie wyświetla komplet osiągnięć gry. Ukryte osiągnięcia nie zdradzają nazw ani opisów, dopóki nie odkryjesz ich. Dzięki temu unikniesz spoilerów. Kliknij X na karcie, by ją ukryć dla tej gry. Przywrócisz ją w «Zarządzaj» → «Osiągnięcia».",
+        "step1": "Możesz wyświetlać wszystkie, te zdobyte lub nie zdobyte; Sortować według ostatnio zdobytych, najrzadszych lub kolejności ułożenia w grze.",
+        "step2": "Możesz przełączać między widokiem siatki i listy. «Synchronizuj» odczytuje je raz jeszcze ze źródła.",
+        "step3": "Umieść kursor nad osiągnięciem i wybierz «Udostępnij», aby utworzyć kartę. "
+      },
+      "sessions": {
+        "title": "Osiągnięcia z twojej sesji",
+        "body": "Po zakończeniu sesji LastSave odpytuje źródło gry, a ekran sesji pokazuje zdobyte w jej trakcie osiągnięcia — również w trybie kanapowym. Zostają one przypisane do sesji, w aktywności gry i na karcie udostępniania sesji. Jeśli Xbox lub Epic jeszcze nie odpowiedziały, osiągnięcia pojawią się na sesji, gdy tylko zostaną odebrane."
+      }
+    },
     "playing": {
       "launch": {
         "title": "Uruchom grę",
@@ -330,7 +546,7 @@
         "step3": "Podczas gry LastSave będzie liczył czas sesji w tle."
       },
       "overlay": {
-        "title": "Interfejs",
+        "title": "Nakładka",
         "body": "Podczas gry pojawi się mały panel za pomocą, którego możesz robić zrzuty ekranu, nagrywać klipy. Widać na nim również czas trwania sesji.",
         "step1": "Podczas gry wciśnij Shift + F10, aby otworzyć panel.",
         "step2": "Wciśnij kombinację ponownie aby zwinąć go do formy pigułki.",
@@ -338,31 +554,56 @@
       },
       "screenshots": {
         "title": "Zrzuty ekranu",
-        "body": "Podczas gry wciśnij Shift+F11, a zrzut ekranu zostanie dodany do sesji. Na końcu zdecydujesz czy chcesz go zachować jako wpis w dzienniku czy osiągnięcie."
+        "body": "Podczas gry wciśnij Shift+F11, a zrzut ekranu zostanie dodany do sesji. Na końcu zdecydujesz czy chcesz go zachować jako wpis w dzienniku czy wydarzenie."
       },
       "focus": {
-        "title": "Tryb skupienia"
+        "title": "Tryb skupienia",
+        "body": "Skrót Shift+F9 pozwala wyjść z gry bez używania Alt+Tab. Nakładka wyświetla się na całym ekranie, umożliwiając uporządkowanie zrzutów ekranu i dodanie notatki.\nZakładka «Poprzednie sesje» pozwala wrócić do notatek i zrzutów z ostatniej rozgrywki. Klawisz Escape przenosi z powrotem do gry."
+      },
+      "fullscreen": {
+        "title": "Pełny ekran na wyłączność a nakładka",
+        "body": "System Windows nie pozwala wyświetlać innych elementów na wierzchu gry działającej w trybie pełnoekranowym (wyłącznym). Dlatego nakładka nie będzie w nim widoczna. LastSave nadal śledzi sesję gry. Tryb okienkowy bez ramek wygląda tak samo, a jednocześnie pozwala korzystać z nakładki.",
+        "step1": "Otwórz ustawienia obrazu lub wyświetlania w grze.",
+        "step2": "Ustaw tryb wyświetlania na okno bez ramek lub pełny ekran w oknie.",
+        "step3": "Zatwierdź. Zobaczysz nakładkę następnym razem."
+      },
+      "wrapUp": {
+        "title": "Podsumowanie sesji",
+        "body": "Po zamknięciu gry zobaczysz jedno podsumowanie: czas rozgrywki, zapisane materiały i miejsce na notatkę. Zapisz je, a sesja pojawi się w historii aktywności gry."
       }
     },
     "captures": {
       "clips": {
-        "title": "Rejestrowanie klipów"
+        "title": "Rejestrowanie klipów",
+        "body": "LastSave korzysta z rejestratora, którego już używasz – Pasek gry Xbox, NVIDIA App lub AMD Adrenalin – i przypisuje nagranie do odpowiedniej sesji gry.",
+        "step1": "Włącz rejestrator którego używasz.",
+        "step2": "Podczas gry, wciśnij Shift+F9 dla klipu, lub Shift+F7 dla nagrania.",
+        "step3": "Jeśli nic się nie zapisuje, nakładka podpowie, które ustawienie należy sprawdzić."
+      },
+      "shortcuts": {
+        "title": "Własne skróty klawiszowe",
+        "body": "Każdy skrót używany w grze możesz zmienić w «Ustawienia» → «Skróty klawiszowe», naciskając wybrane klawisze. Jeśli dany skrót jest już używany przez inną aplikację, LastSave Cię o tym poinformuje."
       }
     },
     "gaming": {
       "enter": {
         "title": "Tryb kanapowy",
-        "body": "Tryb kanapowy to wygodne korzystanie gdy siedzisz z dala od komputera. Większe grafiki, obsługa i granie przy użyciu kontrolera. Możesz przełączać tryby  w dowolnej chwili, również podczas gry."
+        "body": "Tryb kanapowy to wygodne korzystanie gdy siedzisz z dala od komputera. Większe grafiki, obsługa i granie przy użyciu kontrolera. Możesz przełączać tryby  w dowolnej chwili, również podczas gry.",
+        "step1": "Wciśnij przycisk «Tryb kanapowy» na pasku tytułu, lub przypisany mu skrót klawiszowy.",
+        "step2": "Mając kontroler, naciśnij przypisaną do niego kombinację przycisków ([Podgląd + Y], chyba że została zmieniona).",
+        "step3": "Wyjdź poprzez menu, lub tę samą kombinację."
       },
       "getAround": {
-        "title": "Poruszanie się po aplikacji"
+        "title": "Poruszanie się po aplikacji",
+        "body": "Na dole każdego ekranu znajdziesz opis funkcji poszczególnych przycisków. Przyciski boczne przełączają karty, przycisk Menu otwiera menu LastSave, a przycisk Wstecz zawsze przenosi do poprzedniego ekranu."
       },
       "library": {
-        "title": "Biblioteka, wyszukiwanie i filtry"
+        "title": "Biblioteka, wyszukiwanie i filtry",
+        "body": "Przyciski spustowe pozwalają grupować gry według statusu, źródła lub półki. Wyszukiwanie otwiera klawiaturę ekranową, a Filtry pozwalają sortować i zawężać listę.\n\nOpcja «Tylko zainstalowane», znajdująca się na dole sekcji Filtry, jest domyślnie włączona. Wyłącz ją, aby zobaczyć pozostałe gry z biblioteki – będą wyświetlone przygaszonym tekstem."
       },
       "hub": {
         "title": "Strona gry",
-        "body": "Grę możesz uruchomić przyciskiem «Graj». Obok znajdziesz: «Status», «Dziennik» i «Więcej», pod którym jest recenzja, oraz półki i szlaki dla tej gry. Przyciskami bocznymi przewijasz wpisy, osiągnięcia i sesje."
+        "body": "Grę możesz uruchomić przyciskiem «Graj». Obok znajdziesz: «Status», «Dziennik» i «Więcej», pod którym jest recenzja, oraz półki i szlaki dla tej gry. Przyciskami bocznymi przewijasz wpisy, wydarzenia i sesje."
       },
       "shelves": {
         "title": "Półki z kanapy",
@@ -370,10 +611,78 @@
       },
       "inGame": {
         "title": "Kontroler w czasie gry",
-        "body": "Przytrzymaj \"Podgląd\" podczas gry i wciśnij drugi przycisk odpowiedzialny za: zrzut ekranu, klip, nagranie, wpis do dziennika lub nakładkę. Gra nadal wykrywa drugi przycisk więc użyj takiej kombinacji, która nie wpłynie na grę."
+        "body": "Przytrzymaj [Podgląd] podczas gry i wciśnij drugi przycisk odpowiedzialny za: zrzut ekranu, klip, nagranie, wpis do dziennika lub nakładkę. Gra nadal wykrywa drugi przycisk więc użyj takiej kombinacji, która nie wpłynie na grę."
       },
       "settings": {
-        "title": "Ustawienia trybu gry"
+        "title": "Ustawienia trybu gry",
+        "body": "Podpowiedzi przycisków, dźwięki, tryb pełnoekranowy, język i wszystkie kombinacje przycisków używane w grze. Otwórz «Ustawienia» z menu trybu kanapowego."
+      },
+      "rotation": {
+        "title": "Twój obieg na kanapie",
+        "body": "Na stronie głównej naciśnij [RT], aby przełączyć wiersz na «W obiegu». Napis nad wybraną grą wskazuje jej kategorię, a przycisk [Menu] pozwala wybrać gry dla poszczególnych kategorii."
+      },
+      "controllers": {
+        "title": "Obsługiwane kontrolery",
+        "body": "Kontrolery Xbox, przewodowe kontrolery Switch (PDP, Hori, PowerA) oraz kontrolery PlayStation 4 i 5 podłączone przez USB działają bez dodatkowej konfiguracji – zarówno w trybie kanapowym, jak i w grach.\n\nOryginalny kontroler Pro i Joy-Con od Nintendo, a także DualShock 3, wymagają na razie dodatkowego programu, takiego jak BetterJoy, DsHidMini lub Steam.\n\nLastSave wyświetla przyciski odpowiadające kontrolerowi, którego aktualnie używasz."
+      }
+    },
+    "explore": {
+      "discover": {
+        "title": "Odkrywaj",
+        "body": "Sprawdzaj nowości i nadchodzące premiery, przeglądaj najlepsze gry według gatunku i roku wydania, a wybrane tytuły dodawaj do swojej biblioteki lub listy życzeń."
+      },
+      "calendar": {
+        "title": "Kalendarz premier",
+        "body": "Kalendarz pokazuje daty premier twoich gier, a także najbardziej wyczekiwane premiery i wydarzenia, podczas których ogłaszane są daty wydania.\n\nGry z listy życzeń lub zaległości przypomną ci o premierze dzień wcześniej i w dniu premiery. Otrzymasz też powiadomienie, gdy data premiery ulegnie zmianie.",
+        "step1": "Dostosuj widok «Miesiąc», «Linia czasu» lub «Terminarz» oraz zawartość «Wszystkie», «Moje» lub «Wyróżnione» z paska nad kalendarzem.  «Wydarzenia» pokazuje i ukrywa imprezy branżowe.",
+        "step2": "Najedź kursorem na dzień aby uzyskać szybki podgląd, lub kliknij aby zobaczyć wszystko z tego dnia. Kliknij grę żeby ją zobaczyć i dodać do biblioteki.",
+        "step3": "Aby dostać powiadomienia, wciśnij ikonę dzwonka przy grze lub pokazie, lub «Powiadom mnie» po przejściu na stronę gry w Kalendarzu."
+      }
+    },
+    "emulators": {
+      "setup": {
+        "title": "Gry emulowane",
+        "body": "Gry retro uruchamiane przez emulatory są traktowane tak samo jak pozostałe: mają okładki, zliczany czas rozgrywki i historię sesji.",
+        "step1": "W «Importuj gry», wybierz «Emulatory».",
+        "step2": "Wskaż gdzie znajduje się emulator i pliki ROM.",
+        "step3": "Przejrzyj gry i dodaj do biblioteki."
+      },
+      "options": {
+        "title": "Opcje uruchamiania emulatora",
+        "body": "Tryb pełnoekranowy, BIOS i inne parametry uruchamiania możesz ustawić dla całego emulatora lub osobno dla każdej gry, w sekcji «Zaawansowane opcje uruchamiania i wykrywania gry»."
+      },
+      "launch": {
+        "title": "Uruchamianie samego emulatora",
+        "body": "W sekcji «Ustawienia» → «Emulatory» znajdziesz listę emulatorów wykrytych przez LastSave. Przycisk «Uruchom» pozwala włączyć emulator bez uruchamiania gry, aby zmienić jego ustawienia.\n\nJeśli naciśniesz «Graj» przy włączonym emulatorze, LastSave zapyta, czy go zamknąć i uruchomić wybraną grę."
+      },
+      "discs": {
+        "title": "Gry na płytach",
+        "body": "Dla gier uruchamianych z płyty obsługiwane są pliki .cue, .bin (wraz z plikiem .cue) oraz .chd. Gry wielopłytowe są traktowane jako jedna pozycja, a obsługujące to emulatory pozwalają zmieniać płyty w trakcie gry. Jeżeli na płycie brakuje pliku, skanowanie wskaże którego nie znaleziono."
+      }
+    },
+    "data": {
+      "backups": {
+        "title": "Kopie zapasowe",
+        "body": "LastSave tworzy kopię biblioteki przed każdą aktualizacją oraz raz dziennie. W razie problemów możesz ją przywrócić w «Ustawienia» → «Dane» → «Przywróć kopię zapasową»."
+      },
+      "updates": {
+        "title": "Aktualizacja",
+        "body": "LastSave pobiera aktualizacje w tle i pokazuje postęp w powiadomieniu oraz w sekcji «Ustawienia» → «Informacje i pomoc». Zamknięcie aplikacji wstrzymuje pobieranie, które zostanie wznowione od tego samego miejsca po ponownym uruchomieniu. Po aktualizacji uruchom LastSave ponownie."
+      },
+      "feedback": {
+        "title": "Zgłoś błąd lub podziel się pomysłem",
+        "body": "Ikona żuczka na dole panelu bocznego pozwala wysłać zgłoszenie bezpośrednio do twórcy. Sam decydujesz, co będzie zawierać."
+      },
+      "mediaFolder": {
+        "title": "Przechowuj materiały na innym dysku",
+        "body": "Zrzuty ekranu, nagrania, obrazy z dziennika i pliki do udostępniania są zapisywane w folderze z materiałami. Możesz wskazać inny folder. Dotychczasowe pliki mogą pozostać na swoim miejscu lub zostać przeniesione. Postęp przenoszenia jest widoczny, można je wstrzymać, a po zamknięciu LastSave zostanie wznowione.",
+        "step1": "Otwórz «Ustawienia» → «Dane»",
+        "step2": "W sekcji «Folder multimediów», kliknij «Zmień...» i wybierz folder.",
+        "step3": "Wybierz pomiędzy «Tylko nowe pliki», a «Przenieś wszystko tutaj», według uznania."
+      },
+      "offline": {
+        "title": "LastSave bez internetu",
+        "body": "Bez internetu nadal masz dostęp do biblioteki, dzienników, sesji, trybu kanapowego i zapisanych materiałów. Sekcja «Odkrywaj» pokaże ostatnio przeglądane treści, synchronizacja ze sklepami poczeka na połączenie, a brakujące obrazy pobiorą się po powrocie do sieci."
       }
     }
   },
@@ -398,7 +707,7 @@
       "hubActions": "«Status», «Dziennik» i «Więcej» znajdują się obok",
       "shelfGames": "Dodaj lub usuń gry z półki",
       "makeShelves": "Półki możesz tworzyć w trybie komputerowym",
-      "overlay": "Otwórz interfejs",
+      "overlay": "Otwórz nakładkę",
       "focus": "Tryb skupienia",
       "screenshot": "Zrzut ekranu",
       "clip": "Klip: zapisz kilka ostatnich sekund",

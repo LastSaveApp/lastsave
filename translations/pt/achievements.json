@@ -1,0 +1,206 @@
+{
+  "card": {
+    "title": "Conquistas",
+    "countAria": "{{unlocked}} de {{total}} conquistas desbloqueadas",
+    "ofTotal": "/ {{total}}",
+    "more": "+{{count}}",
+    "moreAria_one": "Mais {{count}} conquista",
+    "moreAria_many": "Mais {{count}} conquistas",
+    "moreAria_other": "Mais {{count}} conquistas",
+    "openAll": "Ver todas as conquistas",
+    "seeAll": "Ver todas",
+    "countOnly": "Só aparece o total: os detalhes de jogos do perfil ({{platform}}) são privados.",
+    "loading": "Trazendo as conquistas…",
+    "syncingAria": "Sincronizando conquistas",
+    "empty": {
+      "connect": "Conecte {{platform}} para ver as conquistas deste jogo.",
+      "reconnect": "Inicie sessão de novo ({{platform}}) para ver as conquistas deste jogo.",
+      "connectAction": "Conectar {{platform}}",
+      "reconnectAction": "Iniciar sessão",
+      "notFound": "Não encontrado no RetroAchievements.",
+      "choose": "Escolher jogo",
+      "neverSynced": "Nunca sincronizado.",
+      "sync": "Sincronizar",
+      "hide": "Ocultar neste jogo"
+    },
+    "completion": {
+      "question": "Concluído a 100%?",
+      "mark": "Marcar como 100%"
+    }
+  },
+  "achievement": {
+    "unlockedOn": "Desbloqueada em {{date}}",
+    "unlocked": "Desbloqueada",
+    "locked": "Bloqueada",
+    "hiddenName": "Conquista oculta",
+    "hiddenDescription": "O nome e a descrição ficam ocultos até serem revelados.",
+    "hidden": "Oculta",
+    "reveal": "Revelar",
+    "revealHint": "Clique para revelar",
+    "rarity": "{{percent}}% dos jogadores",
+    "points_one": "{{count}} ponto",
+    "points_many": "{{count}} pontos",
+    "points_other": "{{count}} pontos",
+    "grade": {
+      "bronze": "Bronze",
+      "silver": "Prata",
+      "gold": "Ouro",
+      "platinum": "Platina"
+    }
+  },
+  "dialog": {
+    "summary": "{{unlocked}} de {{total}} · {{percent}}%",
+    "syncedAgo": "Sincronizado {{age}}",
+    "sync": "Sincronizar",
+    "syncing": "Sincronizando…",
+    "syncFailed": "Não foi possível sincronizar as conquistas.",
+    "lastError": "Sem resposta: {{platform}}. Aqui está o que já tinha sido sincronizado.",
+    "close": "Fechar",
+    "filters": {
+      "label": "Mostrar",
+      "all": "Todas",
+      "unlocked": "Desbloqueadas",
+      "locked": "Bloqueadas"
+    },
+    "sorts": {
+      "label": "Ordem",
+      "recent": "Recentes",
+      "rarest": "Mais raras",
+      "gameOrder": "Ordem do jogo"
+    },
+    "empty": "Nada para mostrar aqui.",
+    "points": "{{unlocked}} / {{total}} pontos",
+    "views": {
+      "label": "Vista",
+      "list": "Lista",
+      "grid": "Grade"
+    },
+    "source": {
+      "from": "Conquistas de",
+      "retroachievements": "Uma comunidade que cria conquistas para jogos clássicos. Abre este jogo no site dela.",
+      "store": "Lidas da conta: {{platform}}.",
+      "emulator": "Lidas dos troféus que o {{platform}} guarda neste PC."
+    }
+  },
+  "syncPreview": {
+    "label": "Conquistas",
+    "count": "{{unlocked}} / {{total}}",
+    "from": "{{count}} →",
+    "datedLatest_one": "{{count}} com data, a última em {{date}}",
+    "datedLatest_many": "{{count}} com data, a última em {{date}}",
+    "datedLatest_other": "{{count}} com data, a última em {{date}}"
+  },
+  "import": {
+    "chipAria": "{{unlocked}} de {{total}} conquistas",
+    "chip": "{{unlocked}}/{{total}}",
+    "unlockedOnly": "{{count}}",
+    "unlockedOnlyAria_one": "{{count}} conquista desbloqueada",
+    "unlockedOnlyAria_many": "{{count}} conquistas desbloqueadas",
+    "unlockedOnlyAria_other": "{{count}} conquistas desbloqueadas"
+  },
+  "retroConnect": {
+    "title": "Conectar o RetroAchievements",
+    "intro": "As conquistas dos jogos emulados, ao lado das outras.",
+    "step1": "Abra as configurações em retroachievements.org e copie a Web API key.",
+    "openSettings": "Abrir as configurações do RetroAchievements",
+    "step2": "Cole o nome da conta e a chave.",
+    "username": "Nome da conta",
+    "apiKey": "Web API key",
+    "keyNote": "O LastSave guarda a chave cifrada neste computador e só a usa para ler as conquistas.",
+    "connect": "Conectar",
+    "connecting": "Conectando…",
+    "cancel": "Cancelar",
+    "failed": "Não foi possível conectar ao RetroAchievements.",
+    "connectedToast": "RetroAchievements conectado: {{username}}."
+  },
+  "retroAccount": {
+    "connectedAs": "Conta: {{username}}",
+    "connected": "Conectado",
+    "connect": "Conectar",
+    "reconnect": "Reconectar",
+    "disconnect": "Desconectar",
+    "expired": "O RetroAchievements já não aceita a chave guardada. Conecte de novo."
+  },
+  "retroLink": {
+    "title": "Associar um jogo do RetroAchievements",
+    "notConnected": "Conecte o RetroAchievements para escolher a qual dos jogos este corresponde.",
+    "search": "Pesquisar nos jogos do RetroAchievements",
+    "note": "A associação escolhe de que jogo o LastSave mostra as conquistas. Se a ROM conta ou não, quem decide é o RetroAchievements.",
+    "loading": "Carregando os jogos do RetroAchievements…",
+    "empty": "Nenhum jogo do RetroAchievements coincide.",
+    "count": "{{unlocked}}/{{total}}",
+    "current": "Associado",
+    "linked": "Jogo do RetroAchievements associado.",
+    "failed": "Não foi possível associar esse jogo do RetroAchievements.",
+    "loadFailed": "Não foi possível carregar os jogos do RetroAchievements.",
+    "noneYet": "Ainda não há jogos deste console no RetroAchievements. Depois de jogar um, a associação é automática."
+  },
+  "manage": {
+    "title": "Conquistas",
+    "from": "Fonte: {{platform}}",
+    "count": "{{unlocked}} de {{total}} desbloqueadas",
+    "notConnected": "Sem conexão: {{platform}}.",
+    "none": "Este jogo não tem conquistas ({{platform}}).",
+    "local": "Lidas do {{platform}} neste PC.",
+    "localMissing": "Ainda sem troféus. Abra o jogo uma vez no {{platform}}.",
+    "wrongGame": "Jogo errado?",
+    "showCard": "Mostrar o cartão neste jogo",
+    "noSource": "A plataforma deste jogo não tem conquistas que o LastSave possa ler."
+  },
+  "session": {
+    "title_one": "{{count}} conquista nesta sessão",
+    "title_many": "{{count}} conquistas nesta sessão",
+    "title_other": "{{count}} conquistas nesta sessão",
+    "checking": "Verificando conquistas…",
+    "late": "Pode demorar uns minutos ({{platform}}). As conquistas aparecem nesta sessão quando chegarem.",
+    "line_one": "{{count}} conquista",
+    "line_many": "{{count}} conquistas",
+    "line_other": "{{count}} conquistas",
+    "badgeAria_one": "{{count}} conquista nesta sessão",
+    "badgeAria_many": "{{count}} conquistas nesta sessão",
+    "badgeAria_other": "{{count}} conquistas nesta sessão",
+    "header": "Conquistas · {{count}}"
+  },
+  "share": {
+    "action": "Compartilhar",
+    "count": "{{unlocked}} / {{total}}",
+    "position": "{{unlocked}} de {{total}}",
+    "rarestAria": "Conquistas mais raras"
+  },
+  "syncResult": {
+    "none": "Este jogo não tem conquistas ({{platform}}).",
+    "notFound": "Não foi possível encontrar este jogo para ler as conquistas ({{platform}}).",
+    "notInLibrary": "Este jogo não está na biblioteca de {{platform}}. Se for de outra loja, escolha essa loja em Editar.",
+    "unavailable": "Sem resposta: {{platform}}. Verifique se a sessão está iniciada e tente de novo.",
+    "failed": "Não foi possível ler as conquistas ({{platform}}). Tente de novo daqui a pouco.",
+    "noSource": "Este jogo não está numa plataforma com conquistas."
+  },
+  "local": {
+    "thisPc": "este PC",
+    "offer": "Ainda sem conquistas para este jogo. O LastSave pode procurá-las neste PC.",
+    "find": "Procurar conquistas locais",
+    "orFind": "ou procurar conquistas locais",
+    "foundHere_one": "{{count}} conquista local encontrada. Adicionar?",
+    "foundHere_many": "{{count}} conquistas locais encontradas. Adicionar?",
+    "foundHere_other": "{{count}} conquistas locais encontradas. Adicionar?",
+    "foundHereZero": "Conquistas locais encontradas. Adicionar?",
+    "add": "Sim, adicionar",
+    "looking": "Procurando neste PC…",
+    "unknownTitle": "Este jogo",
+    "summary": "{{unlocked}} de {{total}} desbloqueadas",
+    "summaryLatest": "{{unlocked}} de {{total}} desbloqueadas · última em {{date}}",
+    "summaryZero": "{{unlocked}} de {{total}} desbloqueadas · vão entrando conforme se joga",
+    "accept": "Adicionar estas conquistas",
+    "reject": "Não é este jogo",
+    "notFound": "Ainda não há nada neste PC. Às vezes só aparece depois de jogar um pouco ou de desbloquear a primeira conquista, por isso tente mais tarde.",
+    "tryAgain": "Tentar de novo",
+    "chooseFile": "Escolher arquivo…",
+    "invalid": "O LastSave não consegue ler esse arquivo. Escolha o das conquistas, na pasta onde o jogo guarda os dados.",
+    "noGame": "O LastSave não consegue saber de que jogo é esse arquivo.",
+    "failed": "Não foi possível procurar neste PC. Tente de novo.",
+    "credit": "Conquistas locais",
+    "about": "Lidas de um arquivo neste PC.",
+    "manageHint": "Procura neste PC o arquivo de conquistas do jogo.",
+    "openFolder": "Abrir pasta"
+  }
+}

@@ -1,5 +1,28 @@
 {
   "stat": "Rating",
+  "points": {
+    "pros": "Pros",
+    "cons": "Cons",
+    "both": "Pros and cons"
+  },
+  "suggestions": {
+    "story": "Story",
+    "characters": "Characters",
+    "combat": "Combat",
+    "exploration": "Exploration",
+    "worldDesign": "World design",
+    "soundtrack": "Soundtrack",
+    "artDirection": "Art direction",
+    "performance": "Performance",
+    "replayValue": "Replay value",
+    "pacing": "Pacing",
+    "difficulty": "Difficulty",
+    "bugs": "Bugs",
+    "repetition": "Repetition",
+    "controls": "Controls",
+    "length": "Length",
+    "camera": "Camera"
+  },
   "card": {
     "title": "My review",
     "edit": "Edit",
@@ -10,6 +33,8 @@
     "statusAtReview": "{{status}} at review",
     "hoursAtReview": "{{hours}} at review",
     "noWords": "No words, just the rating.",
+    "morePoints_one": "+{{count}} more",
+    "morePoints_other": "+{{count}} more",
     "empty": {
       "finished": "What did you think of it?",
       "inProgress": "What do you think so far?",
@@ -26,11 +51,25 @@
       "content": "Expansion or DLC"
     },
     "rating": "Rating",
-    "ratingSlider": "Rating, from 0 to 10",
-    "ratingHint": "Pick the whole number, then − and + for tenths. Or drag.",
+    "ratingStars": "Rating, from 0 to 10",
+    "ratingField": "Rating out of 10",
     "ratingDown": "Down by 0.1",
     "ratingUp": "Up by 0.1",
-    "ratingWhole": "Set to {{value}}",
+    "points": {
+      "addPro": "Add a pro…",
+      "addCon": "Add a con…",
+      "pro": "Pro {{index}}",
+      "con": "Con {{index}}",
+      "remove": "Remove “{{point}}”",
+      "removeShort": "Remove",
+      "count": "{{count}} / {{max}}",
+      "suggestions": {
+        "title": "Suggestions",
+        "hide": "Hide suggestions",
+        "show": "Show suggestions",
+        "tabHint": "Tab completes"
+      }
+    },
     "body": "Review",
     "bodyPlaceholder": "What stayed with you? The words are optional.",
     "savedWith": "Saved with it",
@@ -47,7 +86,7 @@
     },
     "confirmDelete": {
       "title": "Delete this review?",
-      "message": "The rating and the words go. Your logs stay as they are.",
+      "message": "The rating, the pros and cons and the words go. Your logs stay as they are.",
       "confirm": "Delete review"
     },
     "confirmDiscard": {
@@ -58,12 +97,22 @@
   },
   "offer": {
     "title": "Review {{title}}?",
-    "message": "You just marked it Completed. Rate it while it is fresh, or leave it for later.",
+    "messages": {
+      "completed": "You just marked it Completed. Rate it while it is fresh, or leave it for later.",
+      "played": "You just marked it Played. Rate it while it is fresh, or leave it for later.",
+      "dropped": "You set it aside. A rating and a line on why will help you remember later."
+    },
     "confirm": "Write a review",
     "cancel": "Not now"
   },
+  "copy": {
+    "heading": "{{title}} · {{rating}}/10"
+  },
   "reader": {
     "title": "Your review of {{title}}",
-    "goToGame": "Go to game"
+    "goToGame": "Go to game",
+    "copy": "Copy as text",
+    "copied": "Review copied as text.",
+    "copyFailed": "Could not copy the review."
   }
 }

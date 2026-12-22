@@ -1,0 +1,142 @@
+{
+  "card": {
+    "title": "Osiągnięcia",
+    "countAria": "{{unlocked}} z {{total}} osiągnięć odblokowano",
+    "ofTotal": "/ {{total}}",
+    "more": "+ {{count}}",
+    "moreAria_one": "{{count}} osiągnięcie więcej",
+    "moreAria_few": "{{count}} osiągnięcia więcej",
+    "moreAria_many": "{{count}} osiągnięć więcej",
+    "moreAria_other": "{{count}} osiągnięcia więcej",
+    "openAll": "Zobacz wszystkie osiągnięcia",
+    "seeAll": "Zobacz wszystkie",
+    "loading": "Wczytywanie twoich osiągnięć...",
+    "empty": {
+      "connect": "Połącz z {{platform}}, aby zobaczyć osiągnięcia.",
+      "connectAction": "Połącz z {{platform}}",
+      "notFound": "Nie znaleziono na RetroAchievements.",
+      "choose": "Wybierz grę",
+      "neverSynced": "Niesynchronizowana",
+      "sync": "Synchronizuj",
+      "hide": "Ukryj dla tej gry"
+    }
+  },
+  "achievement": {
+    "unlockedOn": "Zdobyte {{date}}",
+    "locked": "Nie zdobyte",
+    "hiddenName": "Ukryte osiągnięcie",
+    "hiddenDescription": "Nazwa i opis są ukryte do momentu zdobycia osiągnięcia.",
+    "hidden": "Ukryte",
+    "reveal": "Zdobyte",
+    "rarity": "{{percent}}% graczy",
+    "points_one": "{{count}} punkt",
+    "points_few": "{{count}} punkty",
+    "points_many": "{{count}} punktów",
+    "points_other": "{{count}} punktu"
+  },
+  "dialog": {
+    "summary": "{{unlocked}} z {{total}} · {{percent}} %",
+    "syncedAgo": "Synchronizacja {{age}}",
+    "sync": "Synchronizuj",
+    "syncing": "Synchronizowanie...",
+    "close": "Zamknij",
+    "filters": {
+      "label": "Pokaż",
+      "all": "Wszystkie",
+      "unlocked": "Zdobyte",
+      "locked": "Nie zdobyte"
+    },
+    "sorts": {
+      "label": "Sortuj",
+      "recent": "Ostatnie",
+      "rarest": "Najrzadsze",
+      "gameOrder": "Kolejność gry"
+    },
+    "points": "{{unlocked}} / {{total}} punktów",
+    "views": {
+      "label": "Widok",
+      "list": "Lista",
+      "grid": "Siatka"
+    },
+    "source": {
+      "from": "Osiągnięcia pochodzą z",
+      "retroachievements": "Społeczność, która tworzy osiągnięcia dla klasycznych gier. Otwórz tę grę na ich stronie."
+    }
+  },
+  "syncPreview": {
+    "label": "Osiągnięcia",
+    "count": "{{unlocked}} / {{total}}",
+    "datedLatest_one": "{{count}} z datą {{date}}",
+    "datedLatest_few": "{{count}} z datą, ostatnie z {{date}}",
+    "datedLatest_many": "{{count}} z datą, ostatnie z {{date}}",
+    "datedLatest_other": "{{count}} z datą, ostatnie z {{date}}"
+  },
+  "retroConnect": {
+    "title": "Połącz z RetroAchievements",
+    "step1": "Wejdź w ustawienia na retroachievements.org i skopiuj klucz API sieci Web.",
+    "openSettings": "Otwórz ustawienia RetroAchievements",
+    "step2": "Wklej swoją nazwę użytkownika i klucz.",
+    "username": "Nazwa użytkownika",
+    "apiKey": "Klucz API",
+    "keyNote": "Zaszyfrowany klucz przechowywany jest na komputerze, a LastSave używa go wyłącznie do odczytu osiągnięć.",
+    "connect": "Połącz",
+    "cancel": "Anuluj"
+  },
+  "retroAccount": {
+    "connectedAs": "Połączony jako {{username}}",
+    "connect": "Połącz",
+    "disconnect": "Rozłącz"
+  },
+  "retroLink": {
+    "title": "Połącz z grą z RetroAchievements",
+    "notConnected": "Połącz z RetroAchievements, aby wskazać, która to gra.",
+    "search": "Wyszukaj gier z RetroAchievements",
+    "note": "Wybierz, grę z RetroAchievements, której osiągnięcia LastSave będzie wyświetlać. To, czy twoja wersja gry zostanie uznana, zależy od RetroAchievements.",
+    "loading": "Wczytywanie twoich gier z RetroAchievements...",
+    "empty": "Żadna gra z RetroAchievements nie spełnia szukanych kryteriów.",
+    "count": "{{unlocked}} / {{total}}",
+    "current": "Połączona",
+    "linked": "Połączono grę z RetroAchievements.",
+    "noneYet": "Na tym emulatorze nie grałeś w żadną grę używając RetroAchievements. Tytuły, w które zagrasz, pojawią się tutaj."
+  },
+  "manage": {
+    "title": "Osiągnięcia",
+    "from": "Z {{platform}}",
+    "count": "{{unlocked}} z {{total}} zdobyte",
+    "notConnected": "{{platform}} jest niepołączony.",
+    "none": "Na {{platform}} nie ma osiągnięć dla tej gry.",
+    "wrongGame": "Niewłaściwa gra?",
+    "showCard": "Pokaż w karcie na stronie gry",
+    "noSource": "Platforma tej gry nie udostępnia osiągnięć, które LastSave może odczytać."
+  },
+  "session": {
+    "checking": "Sprawdzanie osiągnięć..",
+    "late": "Pobranie danych z {{platform}} może chwilę potrwać.",
+    "line_one": "{{count}} osiągnięcie",
+    "line_few": "{{count}} osiągnięcia",
+    "line_many": "{{count}} osiągnięć",
+    "line_other": "{{count}} osiągnięcia",
+    "badgeAria_one": "{{count}} osiągnięcie podczas sesji",
+    "badgeAria_few": "{{count}} osiągnięcia podczas sesji",
+    "badgeAria_many": "{{count}} osiągnięć podczas sesji",
+    "badgeAria_other": "{{count}} osiągnięcia podczas sesji",
+    "header": "Osiągnięcia ·  {{count}}"
+  },
+  "share": {
+    "action": "Udostępnij"
+  },
+  "syncResult": {
+    "none": "{{platform}} nie ma osiągnięć dla tej gry.",
+    "notFound": "Nie udało się znaleźć gry z {{platform}} i odczytać osiągnięć."
+  },
+  "local": {
+    "find": "Znajdź osiągnięcia lokalnie",
+    "looking": "Szukam na komputerze...",
+    "notFound": "Nie znaleziono pliku. Może pojawić się po pewnym czasie gry lub odblokowaniu pierwszego osiągnięcia. Spróbuj ponownie później.",
+    "tryAgain": "Spróbuj ponownie",
+    "chooseFile": "Wybierz plik...",
+    "credit": "Osiągnięcia lokalne",
+    "manageHint": "Szukaj na komputerze pliku z osiągnięciami dla tej gry.",
+    "openFolder": "Otwórz folder"
+  }
+}

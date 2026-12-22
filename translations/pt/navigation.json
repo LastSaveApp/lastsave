@@ -1,0 +1,23 @@
+{
+  "items": {
+    "home": "Início",
+    "library": "Biblioteca",
+    "explore": "Explorar",
+    "calendar": "Calendário",
+    "shelves": "Estantes",
+    "journeys": "Missões",
+    "settings": "Ajustes",
+    "profile": "Perfil"
+  },
+  "labels": {
+    "localUser": "Jogador local"
+  },
+  "tooltips": {
+    "collapseShelves": "Recolher estantes",
+    "expandShelves": "Expandir estantes",
+    "collapseSidebar": "Recolher barra lateral",
+    "expandSidebar": "Expandir barra lateral",
+    "collapseJourneys": "Recolher missões",
+    "expandJourneys": "Expandir missões"
+  }
+}

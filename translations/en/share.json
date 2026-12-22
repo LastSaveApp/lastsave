@@ -28,7 +28,8 @@
     "video": "Could not render the video.",
     "probe": "Could not read this clip.",
     "copy": "Could not copy to the clipboard.",
-    "reveal": "Could not open the folder."
+    "reveal": "Could not open the folder.",
+    "openNetwork": "Couldn't open {{network}}."
   },
   "card": {
     "chips": {
@@ -42,6 +43,11 @@
     },
     "reviewRating": "{{rating}} / 10",
     "ratingOutOf": "/ 10",
+    "points": {
+      "pros": "PROS",
+      "cons": "CONS"
+    },
+    "dateWithPlaythrough": "{{date}} · {{playthrough}}",
     "mark": "LastSave",
     "markFirst": "Last",
     "markSecond": "Save"
@@ -106,10 +112,12 @@
     "cardCopiedFile": "Card copied as a file — paste it into a chat with Ctrl+V.",
     "videoCopied": "Video copied as a file — paste it into Discord or WhatsApp.",
     "originalCopied": "Original copied — paste it with Ctrl+V.",
-    "descriptionCopied": "Description copied."
+    "descriptionCopied": "Description copied.",
+    "copiedFor": "Copied. Paste it into {{network}} with Ctrl+V."
   },
   "footer": {
-    "pasteAnywhere": "Paste it anywhere"
+    "shareTo": "Share to",
+    "openNetwork": "Copy the card and open {{network}}"
   },
   "sizes": {
     "mb": "{{value}} MB",
@@ -148,7 +156,12 @@
     "captions": {
       "impression": "Impression"
     },
-    "platformAchievements": "Achievements"
+    "platformAchievements": "Achievements",
+    "hoursChart": {
+      "title": "Where the hours went",
+      "more_one": "+{{count}} more playthrough",
+      "more_other": "+{{count}} more playthroughs"
+    }
   },
   "profileCard": {
     "dialogTitle": "Share profile",

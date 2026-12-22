@@ -32,7 +32,7 @@
   },
   "memories": {
     "title": "Memories",
-    "empty": "Screenshots, clips and notes you log while playing show up here.",
+    "empty": "Screenshots, clips and entries you log while playing show up here.",
     "video": "Video"
   },
   "library": {
@@ -197,7 +197,9 @@
     "done": "Done",
     "clear": "Clear",
     "shift": "Shift",
-    "save": "Save"
+    "save": "Save",
+    "newLine": "New line",
+    "caret": "Move cursor"
   },
   "notices": {
     "updated": "LastSave {{version}} is installed",
@@ -226,6 +228,12 @@
     "journeyPosition": "{{position}} of {{total}}",
     "moreJourneys_one": "and {{count}} more journey",
     "moreJourneys_other": "and {{count}} more journeys",
+    "playthroughs": "Playthroughs",
+    "morePlaythroughs_one": "and {{count}} more playthrough",
+    "morePlaythroughs_other": "and {{count}} more playthroughs",
+    "moreMilestones": "+{{count}}",
+    "moreMilestonesLabel_one": "{{count}} more milestone type",
+    "moreMilestonesLabel_other": "{{count}} more milestone types",
     "none": "—",
     "never": "Never",
     "stats": {
@@ -259,7 +267,7 @@
     },
     "actions": {
       "status": "Status",
-      "note": "Journal",
+      "note": "Log",
       "shelves": "Shelves",
       "more": "More"
     },
@@ -280,7 +288,8 @@
     "clearImpression": "Clear impression",
     "saved": "Status set to {{status}}",
     "failed": "Couldn’t save the status",
-    "discardTitle": "Discard these changes?"
+    "discardTitle": "Discard these changes?",
+    "completion": "Completion type"
   },
   "shelvesSheet": {
     "toggle": "Add or remove",
@@ -306,8 +315,38 @@
     "title": "New journal entry",
     "context": "{{game}} · Today",
     "placeholder": "What happened?",
+    "entry": "Entry",
+    "save": "Save entry",
     "saved": "Journal entry saved",
     "failed": "Couldn’t save the journal entry"
+  },
+  "logSheet": {
+    "title": "Log",
+    "milestone": "Milestone",
+    "milestoneHint": "A boss, an ending, something worth marking",
+    "journal": "Journal entry",
+    "journalHint": "Write what happened",
+    "session": "Session",
+    "sessionHint": "Time you played without the timer"
+  },
+  "milestoneSheet": {
+    "title": "New milestone",
+    "type": "Type",
+    "typePicker": "Milestone type",
+    "titleField": "Title",
+    "titlePlaceholder": "What did you pull off?",
+    "description": "Description",
+    "addDescription": "Add a description…",
+    "descriptionPlaceholder": "What made it worth remembering?",
+    "save": "Save milestone",
+    "saved": "Milestone saved",
+    "failed": "Couldn’t save the milestone"
+  },
+  "sessionLog": {
+    "title": "New session",
+    "save": "Save session",
+    "saved": "Session saved",
+    "failed": "Couldn’t save the session"
   },
   "chord": {
     "hold": "Hold"
@@ -361,7 +400,6 @@
     "clipsChange": "Change",
     "clipsSetUp": "Set up",
     "log": "Log",
-    "newLog": "New log",
     "backToGame": "Back to game",
     "keepPlaying": "Keep playing",
     "thisSession_one": "This session · {{count}}",
@@ -424,18 +462,31 @@
     "shelves": "Shelves",
     "shelvesHint": "Add it to a shelf or take it off one",
     "journeys": "Journeys",
-    "journeysHint": "Add it to a journey or take it off one"
+    "journeysHint": "Add it to a journey or take it off one",
+    "playthroughs": "Playthroughs",
+    "playthroughsHint": "Show one, start another, rename or delete"
   },
   "reviewSheet": {
     "title": "Review",
     "rating": "Rating",
     "outOf": "/ 10",
-    "stepHint": "← → by 0.1",
+    "stepTenthDown": "−0.1",
+    "stepTenthUp": "+0.1",
     "stepDown": "−1",
     "stepUp": "+1",
     "body": "Review",
     "addBody": "Write a few words",
     "optional": "Optional",
+    "pros": "Pros",
+    "cons": "Cons",
+    "addPro": "Add a pro",
+    "addCon": "Add a con",
+    "writeOwn": "Write your own",
+    "keyboard": "Keyboard",
+    "quickPicks": "Quick picks",
+    "editPoint": "Edit",
+    "removePoint": "Remove",
+    "pointPlaceholder": "A short line",
     "bodyPlaceholder": "What stayed with you?",
     "save": "Save review",
     "saved": "Review saved",
@@ -472,5 +523,33 @@
     "pickHint_one": "{{count}} game on the path · changes save at once",
     "pickHint_other": "{{count}} games on the path · changes save at once",
     "pickFailed": "That couldn't be saved. Try again."
+  },
+  "playthroughs": {
+    "created": "{{name}} started",
+    "filter": {
+      "all": "Playthroughs"
+    },
+    "picker": {
+      "newHint": "You name it next"
+    },
+    "statusRow": {
+      "replay": "New playthrough?"
+    },
+    "sheet": {
+      "show": "Show",
+      "showName": "Show {{name}}"
+    },
+    "manage": {
+      "pick": "Which playthrough?",
+      "rename": "Rename",
+      "delete": "Delete",
+      "renameTitle": "Rename playthrough",
+      "renamed": "Renamed to {{name}}",
+      "deleted": "{{name}} deleted",
+      "madeCurrent": "New logs go to {{name}}"
+    },
+    "newRun": {
+      "ideas": "Ideas: Hard mode, New Game+, 100%, Speedrun, another ending"
+    }
   }
 }

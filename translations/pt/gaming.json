@@ -1,0 +1,586 @@
+{
+  "titleBar": {
+    "label": "Modo Jogo",
+    "tooltip": "Entrar no Modo Jogo",
+    "tooltipWithPad": "Entrar no Modo Jogo (há um controle conectado)"
+  },
+  "tabs": {
+    "home": "Início",
+    "library": "Biblioteca",
+    "shelves": "Estantes",
+    "soon": "Em breve",
+    "journeys": "Missões"
+  },
+  "greeting": {
+    "morning": "Bom dia",
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite",
+    "night": "Ainda por aqui?"
+  },
+  "hero": {
+    "kicker": {
+      "jumpBackIn": "Voltar a jogar",
+      "recentlyAdded": "Adicionado há pouco"
+    },
+    "played": "{{hours}} jogadas",
+    "lastPlayed": "Jogado {{when}}",
+    "addedWhen": "Adicionado {{when}}",
+    "noSessionsYet": "Ainda sem sessões. Escolha Jogar e o LastSave conta desde o primeiro minuto."
+  },
+  "rails": {
+    "recentGames": "Jogos recentes"
+  },
+  "memories": {
+    "title": "Memórias",
+    "empty": "As capturas, os clipes e as entradas anotadas durante o jogo aparecem aqui.",
+    "video": "Vídeo"
+  },
+  "library": {
+    "tabs": {
+      "installed": "Instalados",
+      "all": "Todos",
+      "status": "Estado",
+      "source": "Origem",
+      "shelf": "Estantes"
+    },
+    "stateLine_zero": "Ordem: {{sort}} · {{count}} jogos",
+    "stateLine_one": "Ordem: {{sort}} · {{count}} jogo",
+    "stateLine_many": "Ordem: {{sort}} · {{count}} de jogos",
+    "stateLine_other": "Ordem: {{sort}} · {{count}} jogos",
+    "stateLineFiltered_zero": "Ordem: {{sort}} · Com filtros · {{count}} jogos",
+    "stateLineFiltered_one": "Ordem: {{sort}} · Com filtros · {{count}} jogo",
+    "stateLineFiltered_many": "Ordem: {{sort}} · Com filtros · {{count}} de jogos",
+    "stateLineFiltered_other": "Ordem: {{sort}} · Com filtros · {{count}} jogos",
+    "stateLineSearch_zero": "Pesquisa “{{query}}” · Ordem: {{sort}} · {{count}} jogos",
+    "stateLineSearch_one": "Pesquisa “{{query}}” · Ordem: {{sort}} · {{count}} jogo",
+    "stateLineSearch_many": "Pesquisa “{{query}}” · Ordem: {{sort}} · {{count}} de jogos",
+    "stateLineSearch_other": "Pesquisa “{{query}}” · Ordem: {{sort}} · {{count}} jogos",
+    "stateLineSearchFiltered_zero": "Pesquisa “{{query}}” · Ordem: {{sort}} · Com filtros · {{count}} jogos",
+    "stateLineSearchFiltered_one": "Pesquisa “{{query}}” · Ordem: {{sort}} · Com filtros · {{count}} jogo",
+    "stateLineSearchFiltered_many": "Pesquisa “{{query}}” · Ordem: {{sort}} · Com filtros · {{count}} de jogos",
+    "stateLineSearchFiltered_other": "Pesquisa “{{query}}” · Ordem: {{sort}} · Com filtros · {{count}} jogos",
+    "sortInLine": {
+      "lastPlayed": "última partida",
+      "title": "título",
+      "playtime": "tempo de jogo",
+      "lastActivity": "última atividade"
+    },
+    "noShelf": "Sem estante",
+    "empty": {
+      "search": {
+        "title": "Nenhum jogo corresponde a “{{query}}”",
+        "description": "Tente outra palavra, ou limpe a pesquisa para ver a biblioteca toda.",
+        "again": "Pesquisar de novo"
+      },
+      "filters": {
+        "title": "Os filtros escondem todos os jogos",
+        "description": "Mude ou limpe os filtros para ver a biblioteca toda."
+      },
+      "notInstalled": {
+        "title": "Nada instalado aqui",
+        "description": "Desative Só instalados em Filtros para ver o resto da biblioteca."
+      },
+      "nothing": {
+        "title": "Nada aqui",
+        "description": "Nenhum jogo corresponde a esta vista."
+      },
+      "shelf": {
+        "title": "Nada nesta estante ainda",
+        "description": "Adicione jogos com Menu ou pelo desktop."
+      }
+    }
+  },
+  "search": {
+    "title": "Pesquisar",
+    "placeholder": "Título, estúdio, gênero…",
+    "count_zero": "Nenhum jogo",
+    "count_one": "{{count}} jogo",
+    "count_many": "{{count}} de jogos",
+    "count_other": "{{count}} jogos",
+    "showKeyboard": "Mostrar o teclado virtual",
+    "hideKeyboard": "Ocultar o teclado virtual"
+  },
+  "filters": {
+    "title": "Filtros",
+    "count_zero": "Nenhum jogo",
+    "count_one": "{{count}} jogo",
+    "count_many": "{{count}} de jogos",
+    "count_other": "{{count}} jogos",
+    "sort": "Ordenar por",
+    "sortOptions": {
+      "lastPlayed": "Última partida",
+      "title": "Título",
+      "playtime": "Tempo de jogo",
+      "lastActivity": "Última atividade"
+    },
+    "installedOnly": "Só instalados",
+    "showAttachedContent": "DLC e expansões como cartões próprios",
+    "status": "Estado",
+    "source": "Origem",
+    "shelves": "Estantes",
+    "anyStatus": "Qualquer estado",
+    "anySource": "Qualquer origem",
+    "anyShelf": "Qualquer estante",
+    "shelvesMatchAll": "Só jogos em todas as estantes escolhidas",
+    "more": "+{{count}}",
+    "nothingToFilter": "Nada para filtrar"
+  },
+  "emptyState": {
+    "title": "Nada para jogar ainda",
+    "description": "O Modo Jogo mostra os jogos instalados neste PC. Importe ou adicione jogos pelo desktop e eles aparecem aqui."
+  },
+  "legend": {
+    "continue": "Continuar",
+    "play": "Jogar",
+    "start": "Iniciar",
+    "playNow": "Jogar já",
+    "open": "Abrir",
+    "goToGame": "Ir ao jogo",
+    "select": "Escolher",
+    "back": "Voltar",
+    "close": "Fechar",
+    "cancel": "Cancelar",
+    "options": "Opções",
+    "menu": "Menu",
+    "exit": "Sair",
+    "keyboard": "Teclado",
+    "device": {
+      "xbox": "Controle do Xbox",
+      "xbox360": "Controle do Xbox 360",
+      "ps3": "Controle do PS3",
+      "ps4": "Controle do PS4",
+      "ps5": "Controle do PS5",
+      "playstation": "Controle do PlayStation",
+      "switch": "Controle do Switch",
+      "generic": "Controle",
+      "keyboard": "Teclado e mouse"
+    },
+    "change": "Mudar",
+    "clearAll": "Limpar tudo",
+    "clear": "Limpar",
+    "toggle": "Escolher",
+    "clearSearch": "Limpar pesquisa",
+    "search": "Pesquisar",
+    "filters": "Filtros",
+    "clearFilters": "Limpar filtros",
+    "done": "Pronto"
+  },
+  "menu": {
+    "title": "LastSave",
+    "home": "Início",
+    "library": "Biblioteca",
+    "shelves": "Estantes",
+    "journeys": "Missões",
+    "settings": "Ajustes",
+    "fullscreen": "Tela cheia",
+    "exit": "Sair do Modo Jogo",
+    "quit": "Fechar o LastSave",
+    "localUser": "Perfil local"
+  },
+  "splash": {
+    "launching": "Abrindo…",
+    "starting": "Iniciando a sessão…",
+    "waitingForGame": "À espera da janela do jogo",
+    "tracking": "Acompanhamento ativo. O LastSave sai da frente.",
+    "launchedUntracked": "Aberto. Este jogo não é acompanhado.",
+    "cancelled": "Cancelado",
+    "blocked": "Não foi possível iniciar",
+    "pressToCancel": "Cancelar",
+    "dismiss": "OK",
+    "clipsUnavailable": "Os clipes não estão configurados. Pedir um clipe guarda uma captura."
+  },
+  "settingsPage": {
+    "title": "Ajustes",
+    "on": "Sim",
+    "off": "Não",
+    "fullscreenDescription": "O Modo Jogo abre como foi deixado. F11 alterna a qualquer momento.",
+    "controllerShortcuts": "Atalhos do controle",
+    "controllerShortcutsNote": "Com View pressionado enquanto um jogo está aberto. O jogo também recebe os dois botões: View + RB abre também o que View abre no jogo (muitas vezes o mapa) e pressiona RB nele.",
+    "notSet": "Não definido",
+    "captures": "Capturas",
+    "clipsTitle": "Clipes e gravação",
+    "clipsDescription": "A que gravador o LastSave pede os clipes, e o que ativar nele.",
+    "open": "Abrir"
+  },
+  "keyboard": {
+    "type": "Escrever",
+    "delete": "Apagar",
+    "space": "Espaço",
+    "done": "Pronto",
+    "clear": "Limpar",
+    "shift": "Shift",
+    "save": "Guardar",
+    "newLine": "Nova linha",
+    "caret": "Mover cursor"
+  },
+  "notices": {
+    "updated": "O LastSave {{version}} está instalado",
+    "updatedDescription": "As novidades esperam no desktop."
+  },
+  "shelves": {
+    "count_zero": "Nenhum jogo",
+    "count_one": "{{count}} jogo",
+    "count_many": "{{count}} de jogos",
+    "count_other": "{{count}} jogos",
+    "more": "+{{count}}",
+    "nothingToPlay": "Nada nesta estante para jogar aqui.",
+    "empty": {
+      "title": "Ainda sem estantes",
+      "description": "As estantes criadas no desktop aparecem aqui, prontas para jogar."
+    },
+    "manageGames": "Jogos",
+    "addGames": "Adicionar jogos"
+  },
+  "hub": {
+    "sessions": "Sessões",
+    "journals": "Diários",
+    "achievements": "Marcos",
+    "shelves": "Estantes",
+    "journeys": "Missões",
+    "achievementCount": "{{type}} · {{count}}",
+    "noneYet": "Nada ainda",
+    "journeyPosition": "{{position}} de {{total}}",
+    "moreJourneys_one": "e mais {{count}} missão",
+    "moreJourneys_many": "e mais {{count}} de missões",
+    "moreJourneys_other": "e mais {{count}} missões",
+    "playthroughs": "Campanhas",
+    "morePlaythroughs_one": "e mais {{count}} campanha",
+    "morePlaythroughs_many": "e mais {{count}} campanhas",
+    "morePlaythroughs_other": "e mais {{count}} campanhas",
+    "moreMilestones": "+{{count}}",
+    "moreMilestonesLabel_one": "Mais {{count}} tipo de marco",
+    "moreMilestonesLabel_many": "Mais {{count}} tipos de marco",
+    "moreMilestonesLabel_other": "Mais {{count}} tipos de marco",
+    "none": "—",
+    "never": "Nunca",
+    "stats": {
+      "status": "Estado",
+      "progress": "Progresso",
+      "hours": "Horas",
+      "lastPlayed": "Última partida",
+      "impression": "Impressão",
+      "rating": "Nota"
+    },
+    "tabs": {
+      "all": "Tudo",
+      "achievements": "Marcos",
+      "journals": "Diários",
+      "status": "Estado",
+      "sessions": "Sessões",
+      "platform": "Conquistas"
+    },
+    "scopes": {
+      "all": "Tudo",
+      "base": "Jogo base"
+    },
+    "logs": {
+      "added": "Adicionado à biblioteca",
+      "empty": "Nada anotado ainda. A história com este jogo começa ao escolher Jogar pela primeira vez."
+    },
+    "viewer": {
+      "previous": "Anterior",
+      "next": "Próximo",
+      "hideText": "Ocultar texto"
+    },
+    "actions": {
+      "status": "Estado",
+      "note": "Anotar",
+      "shelves": "Estantes",
+      "more": "Mais"
+    },
+    "platformAchievements": "Conquistas"
+  },
+  "padStatus": {
+    "none": "Nenhum controle conectado"
+  },
+  "statusSheet": {
+    "title": "Estado",
+    "now": "Agora",
+    "impression": "Impressão",
+    "comment": "Comentário",
+    "addComment": "Adicionar um comentário",
+    "optional": "Opcional",
+    "commentPlaceholder": "O que mudou?",
+    "save": "Guardar",
+    "clearImpression": "Limpar impressão",
+    "saved": "Estado: {{status}}",
+    "failed": "Não foi possível guardar o estado",
+    "discardTitle": "Descartar as mudanças?",
+    "completion": "Tipo de conclusão"
+  },
+  "shelvesSheet": {
+    "toggle": "Adicionar ou remover",
+    "count_one": "Em {{on}} de {{count}} estante",
+    "count_many": "Em {{on}} de {{count}} de estantes",
+    "count_other": "Em {{on}} de {{count}} estantes",
+    "empty": "Ainda sem estantes. Crie uma no desktop e ela aparece aqui."
+  },
+  "journeysSheet": {
+    "toggle": "Adicionar ou remover",
+    "count_one": "Em {{on}} de {{count}} missão",
+    "count_many": "Em {{on}} de {{count}} de missões",
+    "count_other": "Em {{on}} de {{count}} missões",
+    "games_zero": "Nenhum jogo",
+    "games_one": "{{count}} jogo",
+    "games_many": "{{count}} de jogos",
+    "games_other": "{{count}} jogos",
+    "empty": "Ainda sem missões. Comece uma no desktop e ela aparece aqui.",
+    "failed": "Não foi possível guardar a missão"
+  },
+  "editor": {
+    "discardTitle": "Descartar o que escreveu?",
+    "discard": "Descartar",
+    "keepEditing": "Voltar ao texto"
+  },
+  "note": {
+    "title": "Nova entrada de diário",
+    "context": "{{game}} · Hoje",
+    "placeholder": "O que aconteceu?",
+    "entry": "Entrada",
+    "save": "Guardar entrada",
+    "saved": "Entrada de diário guardada",
+    "failed": "Não foi possível guardar a entrada de diário"
+  },
+  "logSheet": {
+    "title": "Anotar",
+    "milestone": "Marco",
+    "milestoneHint": "Um chefe, um final, algo que mereça ser marcado",
+    "journal": "Entrada de diário",
+    "journalHint": "Escreva o que aconteceu",
+    "session": "Sessão",
+    "sessionHint": "Tempo jogado sem o cronômetro"
+  },
+  "milestoneSheet": {
+    "title": "Novo marco",
+    "type": "Tipo",
+    "typePicker": "Tipo de marco",
+    "titleField": "Título",
+    "titlePlaceholder": "Qual foi a façanha?",
+    "description": "Descrição",
+    "addDescription": "Adicionar uma descrição…",
+    "descriptionPlaceholder": "Por que merece ser lembrado?",
+    "save": "Guardar marco",
+    "saved": "Marco guardado",
+    "failed": "Não foi possível guardar o marco"
+  },
+  "sessionLog": {
+    "title": "Nova sessão",
+    "save": "Guardar sessão",
+    "saved": "Sessão guardada",
+    "failed": "Não foi possível guardar a sessão"
+  },
+  "chord": {
+    "hold": "Segurar"
+  },
+  "captures": {
+    "journal": "Diário"
+  },
+  "captureSheet": {
+    "choices": {
+      "journal": "Entrada de diário",
+      "achievement": "Marco"
+    },
+    "kinds": {
+      "screenshot": "Captura",
+      "clip": "Clipe",
+      "note": "Nota"
+    },
+    "position": "{{index}} de {{count}}",
+    "fileAs": "Arquivar como",
+    "title": "Título",
+    "titleFromNote": "A própria nota",
+    "titlePlaceholder": "O que foi conseguido?",
+    "text": "Texto",
+    "caption": "Legenda",
+    "addCaption": "Adicionar uma legenda…",
+    "captionPlaceholder": "O que acontecia aqui?",
+    "discard": "Descartar captura",
+    "discardTitle": "Descartar esta captura?",
+    "failed": "Não foi possível guardar a mudança.",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "view": "Ver",
+    "watch": "Ver vídeo",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "restart": "Recomeçar"
+  },
+  "clipsSheet": {
+    "ready": "Pronto",
+    "unavailable": {
+      "gamebar": "Desativado no Windows",
+      "nvidia": "Não está aberto",
+      "amd": "Não está aberto"
+    },
+    "test": "Testar",
+    "passed": "Funciona",
+    "failed": "Nada guardado"
+  },
+  "focusMode": {
+    "clips": "Clipes e gravação:",
+    "clipsChange": "Mudar",
+    "clipsSetUp": "Configurar",
+    "log": "Anotar",
+    "backToGame": "Voltar ao jogo",
+    "keepPlaying": "Continuar a partida",
+    "thisSession_one": "Esta sessão · {{count}}",
+    "thisSession_many": "Esta sessão · {{count}}",
+    "thisSession_other": "Esta sessão · {{count}}",
+    "empty": "As capturas, clipes e anotações feitas durante o jogo aparecem aqui.",
+    "nothingIsALog": "Nada se torna anotação antes do fim da sessão."
+  },
+  "nowPlaying": {
+    "live": "Ao vivo",
+    "startedAt": "Começou às {{time}}",
+    "playingFor": "Tempo de jogo",
+    "backToGame": "Voltar ao jogo",
+    "stop": "Terminar sessão"
+  },
+  "sessionOver": {
+    "kicker": "Sessão terminada",
+    "whichGame": "Qual jogo?",
+    "whichGameHint": "O jogo base ou uma das expansões",
+    "whichGameHintEdition": "Um dos jogos ou expansões que inclui",
+    "playedOn": "Jogado em",
+    "duration": "Duração",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "tracked": "Tempo acompanhado: {{duration}}",
+    "status": "Estado",
+    "changed": "mudou",
+    "unchanged": "igual",
+    "journals_zero": "Entradas de diário",
+    "journals_one": "Entrada de diário",
+    "journals_many": "Entradas de diário",
+    "journals_other": "Entradas de diário",
+    "note": "Nota",
+    "addNote": "Adicionar uma nota sobre esta sessão…",
+    "captures_one": "Capturas · {{count}}",
+    "captures_many": "Capturas · {{count}}",
+    "captures_other": "Capturas · {{count}}",
+    "noCaptures": "Nada foi capturado nesta sessão.",
+    "unfiledBecomeJournal": "O que não for arquivado fica como entrada de diário.",
+    "discard": "Descartar",
+    "saveAndClose": "Guardar e sair",
+    "discardDetail": "O tempo acompanhado é descartado, nada é anotado e o jogo não aparece entre os jogados recentemente.",
+    "saved_zero": "Sessão guardada · {{duration}} · {{count}} anotações",
+    "saved_one": "Sessão guardada · {{duration}} · {{count}} anotação",
+    "saved_many": "Sessão guardada · {{duration}} · {{count}} de anotações",
+    "saved_other": "Sessão guardada · {{duration}} · {{count}} anotações"
+  },
+  "padBind": {
+    "prompt": "Segure {{modifier}} e pressione um botão",
+    "tapOrHold": "Solte logo para um toque; segure para um toque longo.",
+    "now": "Agora",
+    "failed": "Não foi possível guardar essa combinação."
+  },
+  "shelfGames": {
+    "hint_zero": "{{count}} jogos nela · as mudanças são guardadas na hora",
+    "hint_one": "{{count}} jogo nela · as mudanças são guardadas na hora",
+    "hint_many": "{{count}} de jogos nela · as mudanças são guardadas na hora",
+    "hint_other": "{{count}} jogos nela · as mudanças são guardadas na hora",
+    "searchPlaceholder": "Pesquisar na biblioteca",
+    "noResults": "Nenhum jogo da biblioteca corresponde.",
+    "unknownGame": "Jogo desconhecido",
+    "failed": "Não foi possível adicionar ou remover esse jogo. Tente de novo."
+  },
+  "moreSheet": {
+    "title": "Mais",
+    "review": "Nota e análise",
+    "reviewHint": "Uma nota de 0 a 10 e o motivo",
+    "shelves": "Estantes",
+    "shelvesHint": "Pôr numa estante ou tirar de uma",
+    "journeys": "Missões",
+    "journeysHint": "Pôr numa missão ou tirar de uma",
+    "playthroughs": "Campanhas",
+    "playthroughsHint": "Ver uma, começar outra, mudar o nome ou apagar"
+  },
+  "reviewSheet": {
+    "title": "Análise",
+    "rating": "Nota",
+    "outOf": "/ 10",
+    "stepTenthDown": "−0,1",
+    "stepTenthUp": "+0,1",
+    "stepDown": "−1",
+    "stepUp": "+1",
+    "body": "Análise",
+    "addBody": "Escrever algumas palavras",
+    "optional": "Opcional",
+    "pros": "Prós",
+    "cons": "Contras",
+    "addPro": "Adicionar um pró",
+    "addCon": "Adicionar um contra",
+    "writeOwn": "Escrever outro",
+    "keyboard": "Teclado",
+    "quickPicks": "Sugestões rápidas",
+    "editPoint": "Editar",
+    "removePoint": "Remover",
+    "pointPlaceholder": "Uma linha curta",
+    "bodyPlaceholder": "O que ficou na memória?",
+    "save": "Guardar análise",
+    "saved": "Análise guardada",
+    "failed": "Não foi possível guardar a análise",
+    "delete": "Apagar análise",
+    "deleteTitle": "Apagar esta análise?",
+    "deleted": "Análise apagada",
+    "deleteFailed": "Não foi possível apagar a análise",
+    "discardTitle": "Descartar as mudanças desta análise?"
+  },
+  "reviewOffer": {
+    "title": "Escrever a análise de {{title}}?",
+    "confirm": "Escrever uma análise",
+    "cancel": "Agora não"
+  },
+  "journeys": {
+    "count": "{{done}} de {{counted}}",
+    "notInLibrary": "Fora da biblioteca",
+    "skipped": "Pulado",
+    "unknownGame": "Jogo desconhecido",
+    "empty": {
+      "title": "Ainda sem missões",
+      "description": "As missões criadas no desktop aparecem aqui, prontas para jogar."
+    },
+    "groups": {
+      "pending": "Pendentes",
+      "completed": "Concluídos",
+      "played": "Jogados",
+      "skipped": "Pulados"
+    },
+    "manageGames": "Jogos",
+    "skip": "Pular",
+    "unskip": "Contar de novo",
+    "pickHint_zero": "{{count}} jogos no caminho · as mudanças são guardadas na hora",
+    "pickHint_one": "{{count}} jogo no caminho · as mudanças são guardadas na hora",
+    "pickHint_many": "{{count}} de jogos no caminho · as mudanças são guardadas na hora",
+    "pickHint_other": "{{count}} jogos no caminho · as mudanças são guardadas na hora",
+    "pickFailed": "Não foi possível guardar. Tente de novo."
+  },
+  "playthroughs": {
+    "created": "Campanha iniciada: {{name}}",
+    "filter": {
+      "all": "Campanhas"
+    },
+    "picker": {
+      "newHint": "O nome vem a seguir"
+    },
+    "statusRow": {
+      "replay": "Nova campanha?"
+    },
+    "sheet": {
+      "show": "Ver",
+      "showName": "Ver {{name}}"
+    },
+    "manage": {
+      "pick": "Qual campanha?",
+      "rename": "Mudar o nome",
+      "delete": "Apagar",
+      "renameTitle": "Mudar o nome da campanha",
+      "renamed": "Novo nome: {{name}}",
+      "deleted": "Campanha apagada: {{name}}",
+      "madeCurrent": "As anotações novas vão para {{name}}"
+    },
+    "newRun": {
+      "ideas": "Ideias: modo difícil, New Game+, 100%, speedrun, outro final"
+    }
+  }
+}

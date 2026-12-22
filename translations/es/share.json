@@ -28,7 +28,8 @@
     "video": "No se pudo renderizar el video.",
     "probe": "No se pudo leer este clip.",
     "copy": "No se pudo copiar al portapapeles.",
-    "reveal": "No se pudo abrir la carpeta."
+    "reveal": "No se pudo abrir la carpeta.",
+    "openNetwork": "No se pudo abrir {{network}}."
   },
   "card": {
     "chips": {
@@ -42,6 +43,11 @@
     },
     "reviewRating": "{{rating}} / 10",
     "ratingOutOf": "/ 10",
+    "points": {
+      "pros": "PROS",
+      "cons": "CONTRAS"
+    },
+    "dateWithPlaythrough": "{{date}} · {{playthrough}}",
     "mark": "LastSave",
     "markFirst": "Last",
     "markSecond": "Save"
@@ -106,10 +112,12 @@
     "cardCopiedFile": "Tarjeta copiada como archivo: pégala en un chat con Ctrl+V.",
     "videoCopied": "Video copiado como archivo: pégalo en Discord o WhatsApp.",
     "originalCopied": "Original copiado: pégalo con Ctrl+V.",
-    "descriptionCopied": "Descripción copiada."
+    "descriptionCopied": "Descripción copiada.",
+    "copiedFor": "Copiado. Pégalo en {{network}} con Ctrl+V."
   },
   "footer": {
-    "pasteAnywhere": "Pégalo donde quieras"
+    "shareTo": "Compartir en",
+    "openNetwork": "Copiar la tarjeta y abrir {{network}}"
   },
   "sizes": {
     "mb": "{{value}} MB",
@@ -154,7 +162,13 @@
     "captions": {
       "impression": "Impresión"
     },
-    "platformAchievements": "Logros"
+    "platformAchievements": "Logros",
+    "hoursChart": {
+      "title": "En qué se fueron las horas",
+      "more_one": "+{{count}} partida más",
+      "more_many": "+{{count}} partidas más",
+      "more_other": "+{{count}} partidas más"
+    }
   },
   "profileCard": {
     "dialogTitle": "Compartir perfil",

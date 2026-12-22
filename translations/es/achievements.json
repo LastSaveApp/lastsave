@@ -22,6 +22,10 @@
       "neverSynced": "Aún sin sincronizar.",
       "sync": "Sincronizar",
       "hide": "Ocultar en este juego"
+    },
+    "completion": {
+      "question": "¿Completado al 100%?",
+      "mark": "Marcar 100%"
     }
   },
   "achievement": {
@@ -166,6 +170,7 @@
   "syncResult": {
     "none": "{{platform}} no tiene logros para este juego.",
     "notFound": "No se encontró este juego en {{platform}} para leer sus logros.",
+    "notInLibrary": "Este juego no está en tu biblioteca de {{platform}}. Si lo tienes en otra tienda, elígela en Editar.",
     "unavailable": "{{platform}} no respondió. Revisa que tengas la sesión iniciada e inténtalo de nuevo.",
     "failed": "No se pudieron leer los logros de {{platform}}. Inténtalo de nuevo en un momento.",
     "noSource": "Este juego no está en una plataforma con logros."

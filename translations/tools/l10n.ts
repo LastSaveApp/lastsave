@@ -103,6 +103,15 @@ export function requiredPluralForms(language: string): PluralForm[] {
   return PLURAL_FORMS.filter((form) => categories.includes(form));
 }
 
+/**
+ * Whether `language` files a count of 0 under `one` — Portuguese (`pt`, Brazil's rule) and French
+ * do. Such a language may add `_zero` to any plural group, even where English has none, so that
+ * "0 jogo" can read "Nenhum jogo"; i18next uses `_zero` for a count of 0 in any language.
+ */
+export function zeroIsSingular(language: string): boolean {
+  return new Intl.PluralRules(language).select(0) === 'one';
+}
+
 interface SourceIndex {
   /** Plain (non-plural) keys and their English text. */
   plain: Map<string, string>;
@@ -222,6 +231,7 @@ function ratio(translated: number, total: number): Completeness {
 export function checkLanguage(language: string, source: Bundle, target: Bundle, lock?: SourceLock): LanguageReport {
   const issues: Issue[] = [];
   const required = requiredPluralForms(language);
+  const zeroAllowed = zeroIsSingular(language);
   const byNamespace: Record<string, Completeness> = {};
   let translatedTotal = 0;
   let unitTotal = 0;
@@ -250,8 +260,9 @@ export function checkLanguage(language: string, source: Bundle, target: Bundle, 
       const plural = splitPluralKey(key);
       if (plural && index.plurals.has(plural.base)) {
         seenPluralBases.add(plural.base);
-        // `_zero` is i18next's own form for a count of 0, used in any language whose English has it.
-        const zeroFromEnglish = plural.form === 'zero' && index.plurals.get(plural.base)?.has('zero');
+        // `_zero` is i18next's own form for a count of 0: allowed where English has it, and in any
+        // language that would otherwise put 0 in the singular (`zeroIsSingular`).
+        const zeroFromEnglish = plural.form === 'zero' && (zeroAllowed || index.plurals.get(plural.base)?.has('zero'));
         if (!required.includes(plural.form) && !zeroFromEnglish) {
           issues.push({ kind: 'unknownKey', severity: 'error', key: id, message: `"${language}" has no "${plural.form}" plural form` });
           continue;

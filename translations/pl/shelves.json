@@ -22,7 +22,7 @@
     "searchPlaceholder": "Wyszukaj ikonę z obszernego zbioru...",
     "currentIcon": "Obecna ikona",
     "starterHint": "Kilka ikon na początek.",
-    "loading": "Ładowanie ikony...",
+    "loading": "Wczytywanie ikon...",
     "noResults": "Nie znaleziono ikon",
     "previewLabel": "Podgląd ikony",
     "closePreview": "Zamknij podgląd ikony",
@@ -40,7 +40,7 @@
     "hintImmediately_other": "{{count}} gry na półce · zmiany zapisują się na bieżąco"
   },
   "manage": {
-    "discardTitle": "Usunąć zmiany?",
+    "discardTitle": "Odrzucić zmiany?",
     "discardMessage": "Zmiany w \"{{name}}\" nie zostały zapisane."
   },
   "create": {
@@ -48,9 +48,9 @@
     "subtitle": "Nazwij ją, przypisz ikonę i kolor, a później umieść na niej gry.",
     "close": "Zamknij",
     "submit": "Stwórz półkę",
-    "discardTitle": "Zniszczyć półkę?",
+    "discardTitle": "Odrzucić tę półkę?",
     "discardMessage": "Półka nie została jeszcze utworzona, więc jej nazwa i wybrane gry zostaną utracone.",
-    "discardConfirm": "Zniszcz",
+    "discardConfirm": "Odrzuć",
     "keepEditing": "Kontynuuj edycję"
   },
   "form": {
@@ -81,7 +81,7 @@
   "toasts": {
     "saveFailed": "Nie udało się zapisać półki.",
     "updated": "{{name}} została zaktualizowana.",
-    "created": "{{name}} została utworzona.",
+    "created": "Półka \"{{name}}\" została utworzona.",
     "gamesUpdateFailed": "Nie udało się uaktualnić gier na półce.",
     "deleted": "Półka została usunięta.",
     "deleteFailed": "Nie udało się usunąć półki.",

@@ -23,5 +23,12 @@
   },
   "states": {
     "loadError": "Nie udało się wczytać galerii chwały"
+  },
+  "toasts": {
+    "added": "Grę \"{{title}}\" dodano do biblioteki."
+  },
+  "nominees": {
+    "title": "The Game Awards {{year}} · Nominacje do Gry Roku",
+    "ceremony": "Zwycięzca będzie ogłoszony {{date}}"
   }
 }

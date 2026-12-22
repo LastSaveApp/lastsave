@@ -1,0 +1,88 @@
+{
+  "label": "Playthrough",
+  "current": "Current",
+  "defaultName": "Playthrough {{number}}",
+  "all": {
+    "title": "All playthroughs",
+    "detail": "Everything together · {{hours}}"
+  },
+  "filter": {
+    "title": "Playthroughs"
+  },
+  "first": {
+    "defaultName": "First playthrough"
+  },
+  "row": {
+    "range": "{{start}} – {{end}}",
+    "rangeOpen": "{{start}} – now",
+    "until": "Until {{end}}",
+    "detail": "{{dates}} · {{hours}}"
+  },
+  "position": "{{number}} of {{count}}",
+  "actions": {
+    "new": "New playthrough…",
+    "newShort": "New playthrough",
+    "manage": "Rename or delete…",
+    "choose": "Choose a playthrough"
+  },
+  "tag": {
+    "tooltip": "Playthrough: {{name}}"
+  },
+  "completedTimes": "Completed ×{{count}}",
+  "dialog": {
+    "title": "New playthrough",
+    "name": "Name",
+    "counter": "{{count}} / {{max}}",
+    "ideas": "Suggestions",
+    "idea": {
+      "hardMode": "Hard mode",
+      "newGamePlus": "New Game+",
+      "hundredPercent": "100%",
+      "speedrun": "Speedrun",
+      "anotherEnding": "Another ending"
+    },
+    "create": "Create playthrough",
+    "errors": {
+      "create": "The playthrough could not be created."
+    },
+    "firstStays": "What you logged so far stays in “{{name}}”."
+  },
+  "editor": {
+    "title": "Playthroughs",
+    "empty": "No playthroughs yet.",
+    "name": "Name",
+    "hours": "Hours",
+    "outsideHours": "Hours outside LastSave",
+    "outside": "Played outside LastSave",
+    "played": "Played",
+    "playedFrom": "From",
+    "playedUntil": "Until",
+    "runHint": "Hours and days played on a console or years ago; the hours add to the game’s total. Deleting it gives its logs and hours back to “{{first}}”.",
+    "makeCurrent": "Make current",
+    "isCurrent": "Current playthrough",
+    "save": "Save",
+    "delete": "Delete playthrough",
+    "deleteConfirm": {
+      "title": "Delete “{{name}}”?",
+      "message_zero": "It has no logs yet. Hours and status do not change.",
+      "message_one": "Its {{count}} log goes back to “{{first}}”. Hours and status do not change.",
+      "message_other": "Its {{count}} logs go back to “{{first}}”. Hours and status do not change.",
+      "confirm": "Delete playthrough"
+    },
+    "errors": {
+      "save": "The playthrough could not be saved.",
+      "delete": "The playthrough could not be deleted.",
+      "rename": "The name could not be saved."
+    },
+    "first": {
+      "hint": "Everything you logged that is in no other playthrough. Its hours are the game’s own: the store, the hours you set and your sessions."
+    }
+  },
+  "panel": {
+    "title": "Playthroughs",
+    "more_one": "+{{count}} more",
+    "more_other": "+{{count}} more",
+    "currentTitle": "{{name}} · current playthrough"
+  },
+  "importName": "{{store}} playthrough"
+}

@@ -32,7 +32,7 @@
     "accountFallback": "Konto Epic",
     "disconnectConfirm": {
       "title": "Rozłączyć z Epic?",
-      "message": "Gry zaimportowane z Epic pozostaną w bibliotece wraz z czasem i historią. Nie będzie działała jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+      "message": "Gry zaimportowane z Epic pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
       "confirm": "Rozłącz",
       "cancel": "Zachowaj połączenie"
     }
@@ -51,6 +51,15 @@
       "countryUnavailable": "Usługa Xbox nie jest dostępna w kraju lub regionie przypisanym do tego konta Microsoft.",
       "generic": "Nie udało się połączyć z kontem Xbox."
     }
+  },
+  "gog": {
+    "connect": "Połącz z GOG",
+    "connected": "Połączono",
+    "connecting": "Łączenie...",
+    "reconnect": "Połącz ponownie",
+    "disconnect": "Rozłącz z GOG",
+    "accountFallback": "Konto GOG",
+    "connectFailed": "Nie udało się połączyć z kontem GOG."
   },
   "viewSwitch": {
     "toLocal": "Przełącz na lokalny widok profilu",
@@ -109,7 +118,8 @@
     "accounts": {
       "groups": {
         "libraries": "Biblioteki growe",
-        "handles": "Inne konta"
+        "handles": "Inne konta",
+        "achievements": "Osiągnięcia"
       },
       "status": {
         "connected": "Połączono",
@@ -122,6 +132,7 @@
       "steam": "Twoje gry, lista życzeń i czas gry. Połączenie zmieni też zdjęcie profilowe i nazwę.",
       "epic": "Twoje gry z Epic Games, lista życzeń i czas rozgrywki.",
       "xbox": "Twoje gry z Xbox'a - na komputerze i konsoli - wraz z czasem rozgrywki.",
+      "gog": "Gry, które posiadasz na GOG, wraz z czasem gry zapisanym przez GOG Galaxy.",
       "disclaimer": "LastSave nie jest powiązany z Valve, Epic Games ani Microsoft. Dane logowania pozostają na komputerze.",
       "handlesHint": "Nazwy, po których inni mogą cię znaleźć. Nie powoduje łączenia kont. Będą widoczne na karcie profilu.",
       "handlePlaceholders": {
@@ -130,7 +141,8 @@
         "nintendo": "Kod znajomego, SW-1234-5678-9012",
         "battlenet": "BattleTag, Nazwa#1234",
         "riot": "Riot ID, Nazwa#TAG"
-      }
+      },
+      "retroAchievements": "Osiągnięcia w emulowanych grach"
     },
     "nickname": "Pseudonim",
     "scanning": "Skanowanie...",
@@ -155,9 +167,13 @@
     "disconnectConfirm": "Rozłącz",
     "disconnectCancel": "Zachowaj połączenie",
     "epicDisconnectConfirmTitle": "Rozłączyć z Epic?",
-    "epicDisconnectConfirmMessage": "Zaimportowane gry z Epic, wraz z czasem gry i historią, pozostaną w bibliotece. Zostanie wyłączona tylko synchronizacja z Epic. W każdej chwili możesz ponownie połączyć to samo konto.",
+    "epicDisconnectConfirmMessage": "Gry zaimportowane z Epic pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
     "xboxDisconnectConfirmTitle": "Rozłączyć z Xbox?",
-    "xboxDisconnectConfirmMessage": "Zaimportowane gry z Xbox, wraz z czasem gry i historią, pozostaną w bibliotece. Zostanie wyłączona tylko synchronizacja z Xbox. W każdej chwili możesz ponownie połączyć to samo konto."
+    "xboxDisconnectConfirmMessage": "Gry zaimportowane z Xbox pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+    "gogDisconnectConfirmTitle": "Rozłączyć z GOG?",
+    "gogDisconnectConfirmMessage": "Gry zaimportowane z GOG pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+    "raDisconnectConfirmTitle": "Rozłączyć z RetroAchievements?",
+    "raDisconnectConfirmMessage": "Dotychczas pobrane osiągnięcia pozostaną przypisane do Twoich gier. LastSave przestanie pobierać nowe i usunie zapisany klucz."
   },
   "gamePicker": {
     "title": "Wybierz ulubione gry",
@@ -175,7 +191,7 @@
     "confirm": "Potwierdź ({{count}})"
   },
   "page": {
-    "loading": "Ładowanie profilu...",
+    "loading": "Wczytywanie profilu...",
     "noProfile": "Nie znaleziono profilu. Najpierw dokończ konfigurację początkową.",
     "editProfile": "Edytuj profil",
     "profileView": "Widok profilu",

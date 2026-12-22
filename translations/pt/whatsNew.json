@@ -1,0 +1,15 @@
+{
+  "title": "Novidades",
+  "versionTitle": "Novidades da {{version}}",
+  "version": "Versão {{version}}",
+  "otherVersions": "Versões anteriores",
+  "empty": "Não há notas para esta versão.",
+  "fullChangelog": "Todas as alterações",
+  "joinDiscord": "Entrar no nosso Discord",
+  "footer": "Discord",
+  "support": "Apoiar",
+  "follow": "Seguir",
+  "followHint": "Notícias, prévias e o que vem a seguir.",
+  "gotIt": "Entendido",
+  "open": "Novidades da v{{version}}"
+}

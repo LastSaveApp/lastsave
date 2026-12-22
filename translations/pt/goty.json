@@ -1,0 +1,42 @@
+{
+  "nav": {
+    "back": "Voltar a Explorar",
+    "top": "Melhores",
+    "newest": "Recentes",
+    "oldest": "Antigos",
+    "decadeNavigation": "Navegação por décadas",
+    "jumpTo": "Ir para {{year}}",
+    "decadeLabel": "{{decade}}s"
+  },
+  "filters": {
+    "all": "Todos"
+  },
+  "header": {
+    "eyebrow": "Hall da fama",
+    "title": "GOTY",
+    "description": "Os Jogos do Ano de cada geração, escolhidos pelas academias que marcam a história dos jogos."
+  },
+  "card": {
+    "userRating": "Nota dos jogadores",
+    "grandSlam": "Grand Slam",
+    "allFiveMajors": "Os cinco grandes",
+    "releaseDateUnavailable": "Sem data de lançamento"
+  },
+  "states": {
+    "loadError": "Não foi possível carregar o Hall da fama.",
+    "unableToLoad": "Não foi possível carregar o Hall da fama",
+    "tryAgain": "Tentar de novo",
+    "empty": "Não há vencedores desta academia."
+  },
+  "toasts": {
+    "editFromCatalog": "Edite este jogo a partir do catálogo.",
+    "syncFromCatalog": "Sincronize este jogo a partir do catálogo.",
+    "added": "“{{title}}” adicionado à biblioteca."
+  },
+  "nominees": {
+    "title": "The Game Awards {{year}} · Indicados a Jogo do Ano",
+    "ceremony": "O vencedor é anunciado em {{date}}",
+    "announced": "Anunciado em {{date}}",
+    "winner": "Vencedor"
+  }
+}

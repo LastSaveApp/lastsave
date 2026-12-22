@@ -1,0 +1,428 @@
+{
+  "remove": {
+    "title": "Remover da biblioteca?",
+    "confirmQuestion": "Remover mesmo <game>{{title}}</game> da biblioteca?",
+    "thisGame": "este jogo",
+    "warning": "Atenção",
+    "warningBody": "Isto remove o jogo da biblioteca, com o histórico de progresso. Não é possível desfazer.",
+    "removing": "Removendo…",
+    "confirm": "Sim, remover",
+    "failed": "Não foi possível remover da biblioteca. Talvez o jogo já não exista."
+  },
+  "removeAttached": {
+    "title_one": "Remover o DLC ou a expansão?",
+    "title_many": "Remover os DLCs ou as expansões?",
+    "title_other": "Remover os DLCs ou as expansões?",
+    "confirmQuestion_one": "Remover mesmo <content>{{title}}</content> de <base>{{baseGameTitle}}</base>?",
+    "confirmQuestion_many": "Remover mesmo estes {{count}} itens de <base>{{baseGameTitle}}</base>?",
+    "confirmQuestion_other": "Remover mesmo estes {{count}} itens de <base>{{baseGameTitle}}</base>?",
+    "warning": "Ação irreversível",
+    "warningBody_one": "Isto remove este DLC ou expansão desta entrada, com todo o histórico de progresso. Não é possível desfazer.",
+    "warningBody_many": "Isto remove estes DLCs ou expansões desta entrada, com todo o histórico de progresso. Não é possível desfazer.",
+    "warningBody_other": "Isto remove estes DLCs ou expansões desta entrada, com todo o histórico de progresso. Não é possível desfazer.",
+    "removing": "Removendo…",
+    "confirm": "Sim, remover"
+  },
+  "edition": {
+    "sync": {
+      "running": "Adicionando o que as edições incluem",
+      "runningDetail_one": "{{count}} edição ou coleção",
+      "runningDetail_many": "{{count}} edições ou coleções",
+      "runningDetail_other": "{{count}} edições ou coleções",
+      "done": "Edições prontas para anotar",
+      "doneDetail_one": "{{title}}: cada jogo e expansão já pode ser anotado à parte.",
+      "doneDetail_many": "{{count}} edições: cada jogo e expansão já pode ser anotado à parte.",
+      "doneDetail_other": "{{count}} edições: cada jogo e expansão já pode ser anotado à parte.",
+      "failed": "Não foi possível adicionar o que as edições incluem",
+      "failedDetail": "O LastSave vai tentar de novo quando conseguir chegar ao catálogo."
+    },
+    "title": "Incluído nesta edição",
+    "count_zero": "{{count}} itens",
+    "count_one": "{{count}} item",
+    "count_many": "{{count}} itens",
+    "count_other": "{{count}} itens",
+    "hint": "Vem com a edição. Anote cada um à parte quando estiver na biblioteca."
+  },
+  "attachedSelector": {
+    "loading": "Verificando…",
+    "available_zero": "{{count}} disponíveis",
+    "available_one": "{{count}} disponível",
+    "available_many": "{{count}} disponíveis",
+    "available_other": "{{count}} disponíveis",
+    "allDlcs": "Todos os DLCs",
+    "allExpansions": "Todas as expansões",
+    "hide": "Ocultar",
+    "showAll": "Mostrar tudo",
+    "showMore_one": "Mostrar mais (+{{count}} item)",
+    "showMore_many": "Mostrar mais (+{{count}} itens)",
+    "showMore_other": "Mostrar mais (+{{count}} itens)",
+    "showLess": "Mostrar menos",
+    "alreadyAttached": "Já associado a esta entrada",
+    "addedOfTotal": "{{selected}} de {{total}} adicionados",
+    "appliedOnSave": "{{selected}} de {{total}} escolhidos · aplicados ao guardar"
+  },
+  "add": {
+    "title": "Adicionar à biblioteca",
+    "step1": "Escolha um jogo do catálogo",
+    "step2": "Defina o estado atual",
+    "step3": "Configure a entrada na biblioteca",
+    "add": "Adicionar à coleção",
+    "adding": "Adicionando…"
+  },
+  "baseGameStatus": {
+    "checking": "Verificando a biblioteca…",
+    "alreadyInLibrary": "Já está na biblioteca",
+    "willBeAdded": "Vai ser adicionado automaticamente"
+  },
+  "edit": {
+    "title": "Editar entrada",
+    "close": "Fechar",
+    "searchHint": "Pesquise o jogo certo para substituir esta entrada.",
+    "ownSubtitle": "Na minha coleção, com launcher ou caminho.",
+    "notOwnSubtitle": "Na coleção, sem dados de launcher.",
+    "save": "Guardar alterações",
+    "saving": "Guardando…"
+  },
+  "changeGame": {
+    "title": "Mudar o jogo desta entrada?",
+    "keepsHistory": "As anotações, sessões e entradas de diário ficam na entrada, nestes jogos:",
+    "nothingLogged": "Ainda não há nada anotado nesta entrada. Vai ser guardada com o novo jogo e a nova configuração.",
+    "logCount_zero": "Nenhuma anotação",
+    "logCount_one": "{{count}} anotação",
+    "logCount_many": "{{count}} anotações",
+    "logCount_other": "{{count}} anotações",
+    "confirm": "Mudar jogo",
+    "startOver": "Mudar e apagar tudo",
+    "startOverTitle": "Apagar tudo e mudar o jogo?",
+    "startOverMessage": "Isto apaga todas as anotações, sessões, entradas de diário e marcos desta entrada e depois guarda a entrada com o novo jogo. Não é possível desfazer.",
+    "startOverConfirm": "Apagar tudo e mudar"
+  },
+  "duplicateWarning": {
+    "heading": "O jogo já está na biblioteca",
+    "message": "“{{title}}” já está na biblioteca.\nNão é possível mudar esta entrada para um jogo que já está na biblioteca."
+  },
+  "attachedContentFallback": "Conteúdo adicional",
+  "lookup": {
+    "searchTooltip": "Procura nos atalhos e nas pastas de instalação habituais deste PC para preencher este jogo.",
+    "searchGame": "Procurar",
+    "stopAria": "Parar a procura no Windows",
+    "stop": "Parar",
+    "configureFolders": "Configurar as pastas de procura do Windows",
+    "dismissWarning": "Dispensar aviso",
+    "dismissError": "Dispensar erro"
+  },
+  "search": {
+    "placeholder": "Pesquisar por título…",
+    "loading": "Pesquisando…",
+    "fetchingLatest": "Obtendo os dados mais recentes…",
+    "noResults": "Nenhum jogo encontrado.",
+    "addManually": "Não encontra? Adicionar à mão",
+    "noDiscovery": "Nenhum jogo para descobrir."
+  },
+  "source": {
+    "local": "Local",
+    "igdb": "IGDB"
+  },
+  "actions": {
+    "change": "Mudar",
+    "close": "Fechar",
+    "discard": "Descartar"
+  },
+  "labels": {
+    "baseGame": "Jogo base",
+    "dlcsExpansions": "DLCs / Expansões",
+    "platform": "Plataforma",
+    "launcher": "Launcher",
+    "notSet": "Não definido",
+    "owned": "Tenho",
+    "notOwned": "Não tenho",
+    "optional": "(opcional)"
+  },
+  "emptyState": {
+    "attachedContent": "Nenhum DLC ou expansão associado a este jogo."
+  },
+  "status": {
+    "title": "Estado",
+    "current": "Estado atual",
+    "change": "Mudar estado",
+    "keepCurrent": "Manter o estado atual"
+  },
+  "ownership": {
+    "ownTitle": "Tenho ou jogo",
+    "ownSubtitle": "Adicione o launcher e os caminhos se precisar.",
+    "notOwnTitle": "Não tenho",
+    "notOwnSubtitle": "Na coleção, sem dados de launcher."
+  },
+  "steamAutoSync": {
+    "title": "Sincronização automática com a Steam",
+    "description": "Mantém o tempo de jogo igual ao da Steam, sem criar entradas de diário.",
+    "connectTooltipGame": "Conecte a Steam antes de ativar a sincronização automática deste jogo.",
+    "connectTooltip": "Conecte a Steam antes de ativar a sincronização automática."
+  },
+  "romPicker": {
+    "chooseFile": "Escolher arquivo…",
+    "chooseFolder": "Escolher pasta…"
+  },
+  "paths": {
+    "shortcutLabel": "Caminho do atalho (.lnk)",
+    "shortcutPlaceholder": "C:\\Jogos\\Jogo.lnk",
+    "browseFiles": "Procurar atalho",
+    "executableLabel": "Caminho do executável (.exe)",
+    "executablePlaceholder": "C:\\Jogos\\Jogo\\jogo.exe",
+    "browseExecutable": "Procurar executável",
+    "emulatorLabel": "Caminho do emulador",
+    "emulatorOptional": "(atalho ou .exe, opcional)",
+    "emulatorPlaceholder": "C:\\Emuladores\\PCSX2\\PCSX2.lnk",
+    "browseLauncher": "Procurar launcher",
+    "emulatorHint": "Os caminhos do emulador e da ROM são opcionais. Com os dois, o LastSave pode tentar acompanhar as sessões sozinho.",
+    "romLabel": "Caminho da ROM",
+    "romPlaceholder": "D:\\RetroBat\\roms\\ps2\\God of War.iso",
+    "browseRom": "Procurar ROM"
+  },
+  "duplicate": {
+    "title": "Este jogo já está na coleção",
+    "description": "Compare as diferenças abaixo e decida se atualiza a entrada existente ou descarta esta nova configuração.",
+    "columns": {
+      "field": "Campo",
+      "current": "Atual",
+      "new": "Novo"
+    },
+    "noChanges": "A nova configuração é igual à entrada atual, então não há nada para atualizar.",
+    "update": "Atualizar a entrada existente",
+    "updating": "Atualizando…",
+    "fields": {
+      "status": "Estado",
+      "ownership": "Posse",
+      "platform": "Plataforma",
+      "launcher": "Launcher",
+      "shortcutPath": "Caminho do atalho",
+      "executablePath": "Caminho do executável",
+      "emulatorPath": "Caminho do emulador",
+      "romPath": "Caminho da ROM"
+    }
+  },
+  "dialog": {
+    "selectShortcut": "Escolher o atalho do jogo",
+    "selectExecutable": "Escolher o executável do jogo",
+    "selectEmulator": "Escolher o atalho ou o executável do emulador",
+    "selectRom": "Escolher a ROM",
+    "filterShortcuts": "Atalhos",
+    "filterExecutables": "Executáveis",
+    "filterLaunchers": "Launchers"
+  },
+  "errors": {
+    "remoteNoIgdbId": "Este resultado não tem id do IGDB.",
+    "parentNoIgdbId": "O jogo base não tem id do IGDB.",
+    "detailsFailed": "Não foi possível carregar os dados do jogo.",
+    "detailsLoading": "Os dados do jogo ainda não terminaram de carregar.",
+    "materializeFailed": "Não foi possível guardar “{{title}}” no catálogo.",
+    "resolveRootFailed": "Não foi possível encontrar o jogo escolhido no catálogo local.",
+    "emulatorResolveFailed": "O LastSave não conseguiu resolver este atalho ou executável do emulador.",
+    "addFailed": "Não foi possível adicionar o jogo à biblioteca.",
+    "addAttachedFailed": "Não foi possível adicionar este DLC ou expansão à biblioteca.",
+    "libraryStatusFailed": "O LastSave não conseguiu verificar se o jogo base já está na biblioteca.",
+    "pcLookupFailed": "Não foi possível procurar o jogo escolhido neste PC.",
+    "updateFailed": "Não foi possível atualizar a entrada que já está na biblioteca.",
+    "updateEntryFailed": "Não foi possível atualizar a entrada.",
+    "replaceFailed": "Não foi possível trocar o jogo desta entrada."
+  },
+  "pathValidation": {
+    "shortcutInvalid": "O atalho tem de ser um caminho válido.",
+    "shortcutExtension": "O atalho tem de terminar em .lnk ou .url.",
+    "executableInvalid": "O executável tem de ser um caminho válido.",
+    "executableExtension": "O executável tem de terminar em .exe, .bat, .cmd ou .com.",
+    "emulatorInvalid": "O caminho do emulador tem de levar a um atalho ou executável válido.",
+    "romInvalid": "O caminho da ROM tem de ser um caminho válido.",
+    "romExtension": "O caminho da ROM tem de levar a uma ROM, não a um documento, uma imagem ou um executável.",
+    "directoryInvalid": "Tem de ser um caminho de pasta válido.",
+    "directoryIsFile": "Tem de ser uma pasta, não um arquivo."
+  },
+  "missingPaths": {
+    "title": "Estes arquivos já não estão neste PC",
+    "body": "Atualize ou limpe os caminhos.",
+    "clear": "Limpar caminhos",
+    "fileGone": "Este arquivo já não está neste PC.",
+    "driveOffline": "A unidade não está conectada agora.",
+    "blocksSave": "Um caminho leva a um arquivo que já não existe. Atualize, limpe ou marque o jogo como “Não tenho”."
+  },
+  "advancedLaunch": {
+    "title": "Execução e acompanhamento avançados",
+    "configured": "Configurado",
+    "dialogDescription": "O que é executado ao clicar em Jogar e como o LastSave reconhece este jogo em execução.",
+    "launchSection": "Execução",
+    "detectionSection": "Reconhecimento",
+    "commandLine": "Comando que o LastSave vai executar",
+    "commandAutomatic": "Automático",
+    "commandCustom": "Personalizado",
+    "commandReset": "Voltar ao automático",
+    "commandHint": "Edite a linha para executar um comando próprio. Para aplicar, pressione Enter ou clique fora.",
+    "commandInvalid": "Este comando tem aspas não fechadas. Corrija para aplicar.",
+    "commandEmpty": "Ainda não há nada para abrir: defina um caminho acima ou escreva um comando aqui",
+    "useCustomExecutable": "Usar outro executável",
+    "useCustomExecutableHint": "Muda como este jogo abre. O caminho do executável acima ainda identifica o jogo para o reconhecimento.",
+    "customExecutable": "Executável personalizado",
+    "arguments": "Argumentos de execução",
+    "argumentsPlaceholder": "-fullscreen -- \"D:\\Roms\\jogo.iso\"",
+    "argumentsInvalid": "Estes argumentos têm aspas não fechadas. Corrija antes de guardar.",
+    "argumentsWithoutExecutable": "Os argumentos de execução precisam de um executável próprio.",
+    "workingDir": "Pasta de trabalho",
+    "workingDirHint": "Onde o comando começa. Vazia, usa a pasta do próprio executável.",
+    "installDir": "Pasta de instalação",
+    "installDirHint": "A pasta raiz do jogo: a que o reconhecimento por pasta de instalação vigia.",
+    "directoryPlaceholder": "C:\\Jogos\\Jogo",
+    "autoValue": "auto: {{value}}",
+    "browseFolder": "Procurar pasta",
+    "trackingModes": {
+      "auto": "Automático",
+      "directory": "Pasta de instalação",
+      "exe": "Executável",
+      "processName": "Nome do processo",
+      "manualOnly": "Só manual"
+    },
+    "trackingModeHints": {
+      "auto": "O LastSave escolhe o melhor sinal disponível para este jogo.",
+      "directory": "Conta qualquer processo dentro da pasta do jogo. Ideal para jogos com launcher ou vários executáveis.",
+      "exe": "Só conta o caminho exato do executável.",
+      "processName": "Reconhece o processo pelo nome, de onde quer que seja executado.",
+      "manualOnly": "Nunca é reconhecido sozinho. As sessões só contam quando são iniciadas e paradas à mão.",
+      "manualOnlyEmulator": "O emulador nunca é reconhecido sozinho. Jogar ainda abre o jogo; o cronômetro é todo manual."
+    },
+    "autoResolvesTo": "Neste momento resolve para: {{mode}}",
+    "trackedProcessName": "Nome do processo a vigiar",
+    "trackedProcessNamePlaceholder": "jogo.exe"
+  },
+  "emulatorPicker": {
+    "label": "Emulador",
+    "settings": "Configurar emuladores",
+    "placeholder": "Escolher um emulador",
+    "other": "Outro emulador",
+    "groups": {
+      "configured": "Configurados",
+      "catalog": "Todos os emuladores",
+      "other": "Fora da lista",
+      "notSetUp": "Ainda não configurados"
+    },
+    "addAnother": "Adicionar outro emulador",
+    "notSetUp": "{{name}} ainda não está configurado em Emuladores.",
+    "keepsOwnPath": "Este jogo mantém o próprio caminho: {{path}}",
+    "setUp": "Configurar"
+  },
+  "romLookup": {
+    "label": "Encontrar",
+    "action": "Encontrar a ROM pelo título",
+    "placeholder": "Pesquisar por título",
+    "searching": "Procurando nas pastas de ROMs…",
+    "empty": "Nenhuma ROM corresponde a esse título.",
+    "noSources": "Este emulador ainda não tem pastas de ROMs. Adicione-as em Importar jogos."
+  },
+  "inBundle": {
+    "note": "Também está em {{title}}. Assim fica como um jogo à parte, com histórico próprio."
+  },
+  "mods": {
+    "title": "Mods",
+    "selected_zero": "{{count}} escolhidos",
+    "selected_one": "{{count}} escolhido",
+    "selected_many": "{{count}} escolhidos",
+    "selected_other": "{{count}} escolhidos",
+    "available_zero": "{{count, number}} disponíveis",
+    "available_one": "{{count, number}} disponível",
+    "available_many": "{{count, number}} disponíveis",
+    "available_other": "{{count, number}} disponíveis",
+    "none": "Nenhum listado",
+    "hint": "Os mods daqui vivem dentro desta entrada, cada um com estado e horas próprios. Para jogar um como jogo à parte, adicione-o pela pesquisa.",
+    "actions": {
+      "browse": "Ver mods",
+      "browseCount_one": "Ver {{count, number}} mod",
+      "browseCount_many": "Ver {{count, number}} mods",
+      "browseCount_other": "Ver {{count, number}} mods"
+    },
+    "kept_zero": "Nenhum guardado",
+    "kept_one": "{{count}} guardado",
+    "kept_many": "{{count}} guardados",
+    "kept_other": "{{count}} guardados",
+    "keptOfAvailable_zero": "Nenhum guardado · {{available, number}} disponíveis",
+    "keptOfAvailable_one": "{{count}} guardado · {{available, number}} disponíveis",
+    "keptOfAvailable_many": "{{count}} guardados · {{available, number}} disponíveis",
+    "keptOfAvailable_other": "{{count}} guardados · {{available, number}} disponíveis",
+    "noneKept": "Ainda não há mods guardados nesta entrada."
+  },
+  "stores": {
+    "finding": "Procurando…",
+    "achievements": "{{unlocked}}/{{total}}",
+    "nothingFound": "Não encontrado nas lojas conectadas.",
+    "misses": {
+      "disconnected": "Sem conexão: {{store}}",
+      "expired": "Reconectar: {{store}}",
+      "failed": "Sem resposta: {{store}}"
+    },
+    "errors": {
+      "lookupFailed": "Não foi possível procurar nas lojas.",
+      "linkFailed": "O jogo foi guardado, mas não foi possível associar as lojas."
+    },
+    "metrics": {
+      "hours": "Horas",
+      "achievements": "Conquistas",
+      "lastPlayed": "Última vez"
+    },
+    "sync": {
+      "open": "Sincronizar",
+      "dialogTitle": "Sincronizar com as lojas",
+      "from": "Sincronizar de",
+      "refresh": "Procurar de novo nas lojas",
+      "totalChange": "Total {{from}} → {{to}}"
+    },
+    "accounts": {
+      "title": "Contas das lojas",
+      "expired": "Sessão expirada"
+    },
+    "settings": {
+      "title": "Ajustes de busca e sincronização",
+      "description": "Onde o LastSave procura este jogo: pastas extra neste PC e as contas das lojas."
+    },
+    "line": {
+      "playthrough": "{{hours}} de {{store}} · como campanha à parte",
+      "add": "{{hours}} de {{store}} · somadas às de {{home}}",
+      "ignore": "{{hours}} de {{store}} · fora da conta"
+    },
+    "hint": {
+      "disconnected": "Sem conexão com {{store}}: as horas e as conquistas não sincronizam.",
+      "expired": "A sessão de {{store}} expirou: as horas e as conquistas não sincronizam.",
+      "settings": "Ajustes"
+    },
+    "launcher": {
+      "inYourStores": "Nas lojas conectadas",
+      "other": "Outros launchers",
+      "inLibrary": "· na biblioteca de {{store}}",
+      "inLibraryHours": "· na biblioteca de {{store}} · {{hours}}",
+      "placeholder": "Escolha um launcher"
+    },
+    "hours": {
+      "playthrough": "Manter as horas de {{store}} como campanha à parte",
+      "add": "Somar as horas de {{store}} às de {{home}}",
+      "ignore": "Contar só as horas de {{home}}",
+      "theGame": "este jogo",
+      "manyPlaythrough": "Manter as horas de cada loja como campanha à parte",
+      "manyAdd": "Somar as horas das outras lojas às de {{home}}"
+    }
+  },
+  "storeHours": {
+    "now": "Agora",
+    "headingOne": "Horas em {{store}}",
+    "headingMany": "Horas nas outras lojas",
+    "formula": {
+      "part": "{{store}} <b>{{hours}}</b>",
+      "runPart": "Campanha de {{store}} <b>{{hours}}</b>",
+      "inAll": "{{hours}} no total",
+      "leftOut": "{{store}} {{hours}} fora da conta",
+      "leftOutNoHours": "{{store}} fora da conta"
+    }
+  },
+  "connections": {
+    "connected": "Conectado",
+    "expired": "Expirado",
+    "disconnected": "Sem conexão",
+    "unavailable": "Fora desta versão",
+    "connect": "Conectar",
+    "reconnect": "Reconectar"
+  }
+}

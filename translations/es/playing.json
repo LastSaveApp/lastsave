@@ -22,11 +22,12 @@
     "launchOnlyFailed": "No se pudo abrir este juego: {{error}}",
     "detectOnlyEntry": "Este juego está configurado para no abrirse nunca desde LastSave. La detección empezó: ábrelo tú y LastSave se engancha.",
     "launchDisabledGlobally": "Abrir juegos desde LastSave está desactivado en Ajustes.",
-    "emulatorNoCore": "RetroArch se abrió sin el juego: no hay un core asignado para este sistema. Asígnalo en Ajustes → Juegos y escaneo → Emuladores.",
+    "emulatorNoCore": "RetroArch se abrió sin el juego: no hay un core asignado para este sistema. Asígnalo en Ajustes → Emuladores.",
     "emulatorStillOpen": "{{emulator}} sigue abierto. Ciérralo y vuelve a darle a Jugar.",
     "discTrackMissing": "El disco de este juego está incompleto: falta {{file}} en su carpeta. Vuelve a ponerlo junto al .cue e inténtalo otra vez.",
     "entryNotFound": "No se encontró este juego en la Biblioteca.",
-    "unknown": "Pasó algo inesperado al iniciar esta sesión."
+    "unknown": "Pasó algo inesperado al iniciar esta sesión.",
+    "practiceBusy": "Termina primero la sesión en la que estás."
   },
   "sessionButton": {
     "play": "Jugar",
@@ -101,7 +102,6 @@
       "pause": "Pausar",
       "resume": "Reanudar",
       "stop": "Detener",
-      "addLog": "Anotar",
       "screenshot": "Captura",
       "clip": "Clip",
       "record": "Grabar",
@@ -122,11 +122,13 @@
         "focus": "Modo enfoque",
         "hide": "Ocultar / mostrar overlay",
         "screenshot": "Captura",
-        "quickJournal": "Añadir nota",
+        "quickJournal": "Archivar la última captura",
         "pause": "Pausar / reanudar",
         "stop": "Terminar sesión",
         "clip": "Clip de los últimos segundos",
-        "record": "Grabar"
+        "record": "Grabar",
+        "notebook": "Notebook",
+        "noteHide": "Ocultar / mostrar la nota fijada"
       },
       "shortcutUnavailable": "Lo usa otra app",
       "unavailable": "No disponible con el juego en pantalla completa nativa.",
@@ -226,13 +228,11 @@
     "resume": "Reanudar",
     "pause": "Pausar",
     "stop": "Detener",
-    "log": "Anotar",
+    "notebook": "Nota",
     "screenshot": "Captura",
     "dragHint": "Arrastrar",
     "note": {
-      "placeholder": "Nota rápida…",
-      "hint": "Enter guarda · Esc cancela",
-      "save": "Guardar"
+      "placeholder": "Nota rápida…"
     },
     "clip": "Clip",
     "record": "Grabar",
@@ -249,7 +249,8 @@
     "focusMode": "Enfoque",
     "minimizeHint": "{{shortcut}} para minimizar",
     "hide": "Ocultar",
-    "file": "Archivar",
+    "toNote": "A una nota",
+    "toJournal": "Al diario",
     "pad": {
       "compactHint": "<chord></chord> panel · mantén para el modo enfoque",
       "keepHolding": "Mantén para el modo enfoque",
@@ -311,12 +312,6 @@
       "problems": {
         "emptyJournal": "Una entrada de diario necesita una nota."
       }
-    },
-    "note": {
-      "title": "Nota de esta sesión",
-      "placeholder": "¿Qué pasó?",
-      "hint": "Se guarda con la sesión como entrada de diario. Ctrl+Enter para guardar.",
-      "save": "Añadir nota"
     }
   },
   "consolidation": {
@@ -392,7 +387,8 @@
       "fullscreenBlocked": "La pantalla completa exclusiva oculta el overlay. Pon este juego sin bordes para verlo.",
       "recorderUnavailable": "Tu grabador no responde ahora mismo.",
       "clipBecameScreenshot": "Ningún grabador pudo hacer el clip, así que se guardó una captura del momento.",
-      "clipKeptScreenshot": "El clip no se guardó. Se conservó una captura del momento."
+      "clipKeptScreenshot": "El clip no se guardó. Se conservó una captura del momento.",
+      "noNotePinned": "Todavía no hay ninguna nota que mostrar"
     },
     "changeRecorder": "Cambiar",
     "recorderLabel": "Clips y grabación:"

@@ -281,6 +281,7 @@
       "status": "Estado",
       "source": "Origen",
       "shelves": "Estanterías",
+      "journeys": "Misiones",
       "genres": "Géneros y modos",
       "releaseYear": "Año de lanzamiento",
       "playtime": "Tiempo de juego",
@@ -313,6 +314,8 @@
     "allStatuses": "Todos los estados",
     "allShelves": "Todas las estanterías",
     "searchShelves": "Buscar estanterías",
+    "allJourneys": "Todas las misiones",
+    "searchJourneys": "Buscar misiones",
     "allPlatforms": "Todas las plataformas",
     "allDevelopers": "Todos los desarrolladores",
     "allPublishers": "Todos los distribuidores",
@@ -353,7 +356,9 @@
     },
     "save": {
       "taken": "Ya tienes un filtro con ese nombre."
-    }
+    },
+    "completion": "Tipo de completado",
+    "anyCompletion": "Cualquier tipo"
   },
   "emptyState": {
     "search": {
@@ -459,9 +464,12 @@
     "deletedCardsPartial_many": "Se eliminaron {{count}} tarjetas; con errores: {{failed}}.",
     "deletedCardsPartial_other": "Se eliminaron {{count}} tarjetas; con errores: {{failed}}.",
     "deleteCardsError": "No se pudieron eliminar las tarjetas seleccionadas.",
-    "appliedAttachedMode_one": "Modo {{mode}} aplicado a {{count}} juego.",
-    "appliedAttachedMode_many": "Modo {{mode}} aplicado a {{count}} juegos.",
-    "appliedAttachedMode_other": "Modo {{mode}} aplicado a {{count}} juegos.",
+    "appliedContained_one": "Modo Agrupado aplicado a {{count}} juego.",
+    "appliedContained_many": "Modo Agrupado aplicado a {{count}} juegos.",
+    "appliedContained_other": "Modo Agrupado aplicado a {{count}} juegos.",
+    "appliedSeparated_one": "Modo Separado aplicado a {{count}} juego.",
+    "appliedSeparated_many": "Modo Separado aplicado a {{count}} juegos.",
+    "appliedSeparated_other": "Modo Separado aplicado a {{count}} juegos.",
     "attachedModeError": "No se pudo cambiar cómo se muestra el contenido adicional.",
     "shelfOrderError": "No se pudo cambiar el orden de la estantería.",
     "updatedShelves_one": "Se actualizaron las estanterías de {{count}} juego.",

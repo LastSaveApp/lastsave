@@ -27,12 +27,17 @@
   "errors": {
     "notInLibrary": "El juego no está en tu biblioteca.",
     "loadFailed": "No se pudo cargar el juego.",
-    "notFound": "No se encontró el juego."
+    "notFound": "No se encontró el juego.",
+    "markCompletion": "No se pudo marcar como 100%. Inténtalo editando la entrada."
   },
   "toasts": {
     "updatedGame": "«{{title}}» actualizado.",
     "deleteLogFailed": "No se pudo eliminar la entrada.",
     "logDeleted": "Entrada eliminada.",
+    "logsMoved_one": "{{count}} entrada movida a {{name}}.",
+    "logsMoved_many": "{{count}} entradas movidas a {{name}}.",
+    "logsMoved_other": "{{count}} entradas movidas a {{name}}.",
+    "moveLogsFailed": "No se pudieron mover las entradas.",
     "noIgdbId": "Este resultado no tiene id de IGDB.",
     "materializeFailed": "No se pudo guardar el juego en el catálogo.",
     "syncedFromIgdb": "«{{title}}» sincronizado desde IGDB.",
@@ -90,6 +95,7 @@
     "baseGame": "Juego base",
     "art": "Arte",
     "achievements": "Logros",
+    "playthroughs": "Partidas…",
     "shelves": "Estanterías",
     "journeys": "Misiones",
     "shareGame": "Compartir este juego",
@@ -161,11 +167,13 @@
     "newest": "Más nuevos",
     "oldest": "Más antiguos",
     "addFirstLog": "Anotar la primera entrada",
-    "filters": {
-      "all": "Todo",
-      "baseGame": "Juego base",
-      "other": "Otro…",
-      "searchPlaceholder": "Buscar DLC o expansiones…",
+    "contentFinder": {
+      "open": "Buscar contenido",
+      "searchPlaceholder": "Buscar contenido de {{title}}",
+      "all": "Todo {{title}}",
+      "logs_one": "{{count}} registro",
+      "logs_other": "{{count}} registros",
+      "logs_many": "{{count}} registros",
       "noMatches": "No se encontraron resultados"
     },
     "typeFilters": {
@@ -174,6 +182,10 @@
       "sessions": "Sesiones",
       "status": "Estado"
     },
+    "typeFilterCount_one": "{{count}} tipo",
+    "typeFilterCount_many": "{{count}} tipos",
+    "typeFilterCount_other": "{{count}} tipos",
+    "typeFilterReset": "Restablecer",
     "empty": {
       "noLogs": "Todavía no hay entradas",
       "noLogsFilter": "No hay entradas con este filtro",
@@ -194,7 +206,12 @@
     "statusUpdated": "Estado cambiado",
     "movedTo": "Pasó a {{status}}",
     "movedToPrefix": "Pasó a",
-    "libraryImport": "Importado a la biblioteca"
+    "libraryImport": "Importado a la biblioteca",
+    "movedToCompletion": {
+      "main": "Pasó a Completado · Historia principal",
+      "extras": "Pasó a Completado · Historia y extras",
+      "full": "Pasó a Completado · 100%"
+    }
   },
   "counts": {
     "dlc_one": "{{count}} DLC",
@@ -215,6 +232,8 @@
     "editLog": "Editar entrada",
     "deleteLog": "Eliminar entrada",
     "shareLog": "Compartir entrada",
+    "moreLog": "Más",
+    "moveToPlaythrough": "Mover a partida",
     "collapseLog": "Contraer entrada",
     "expandLog": "Expandir entrada",
     "collapseSessions": "Contraer sesiones",

@@ -18,6 +18,7 @@
   },
   "pcBuild": {
     "title": "Twój komputer",
+    "subtitle": "Opcjonalnie - spróbujemy wykryć automatycznie.",
     "scanning": "Skanowanie komputera...",
     "scan": "Skanuj komputer",
     "cpu": "CPU",

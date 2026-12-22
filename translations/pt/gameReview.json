@@ -1,0 +1,119 @@
+{
+  "stat": "Nota",
+  "points": {
+    "pros": "Prós",
+    "cons": "Contras",
+    "both": "Prós e contras"
+  },
+  "suggestions": {
+    "story": "História",
+    "characters": "Personagens",
+    "combat": "Combate",
+    "exploration": "Exploração",
+    "worldDesign": "Design do mundo",
+    "soundtrack": "Trilha sonora",
+    "artDirection": "Direção de arte",
+    "performance": "Desempenho",
+    "replayValue": "Fator replay",
+    "pacing": "Ritmo",
+    "difficulty": "Dificuldade",
+    "bugs": "Bugs",
+    "repetition": "Repetição",
+    "controls": "Controles",
+    "length": "Duração",
+    "camera": "Câmera"
+  },
+  "card": {
+    "title": "A minha análise",
+    "edit": "Editar",
+    "share": "Compartilhar análise",
+    "readMore": "Ler mais",
+    "outOf": "/ 10",
+    "atReview": "{{status}} · {{hours}} na análise",
+    "statusAtReview": "{{status}} na análise",
+    "hoursAtReview": "{{hours}} na análise",
+    "noWords": "Sem palavras, só a nota.",
+    "morePoints_one": "+{{count}} mais",
+    "morePoints_many": "+{{count}} mais",
+    "morePoints_other": "+{{count}} mais",
+    "empty": {
+      "finished": "O que achou?",
+      "inProgress": "O que acha até agora?",
+      "action": "Dar nota e analisar"
+    }
+  },
+  "editor": {
+    "titles": {
+      "new": "Analisar {{title}}",
+      "edit": "A minha análise de {{title}}"
+    },
+    "subtitle": {
+      "base": "Jogo base",
+      "content": "Expansão ou DLC"
+    },
+    "rating": "Nota",
+    "ratingStars": "Nota, de 0 a 10",
+    "ratingField": "Nota de 0 a 10",
+    "ratingDown": "Menos 0,1",
+    "ratingUp": "Mais 0,1",
+    "points": {
+      "addPro": "Adicionar um pró…",
+      "addCon": "Adicionar um contra…",
+      "pro": "Pró {{index}}",
+      "con": "Contra {{index}}",
+      "remove": "Remover “{{point}}”",
+      "removeShort": "Remover",
+      "count": "{{count}} / {{max}}",
+      "suggestions": {
+        "title": "Sugestões",
+        "hide": "Ocultar sugestões",
+        "show": "Mostrar sugestões",
+        "tabHint": "Tab completa"
+      }
+    },
+    "body": "Análise",
+    "bodyPlaceholder": "O que ficou na memória? As palavras são opcionais.",
+    "savedWith": "Guardado com ela",
+    "playtime": "{{hours}} jogadas",
+    "save": "Guardar análise",
+    "delete": "Apagar análise",
+    "toasts": {
+      "saved": "Análise guardada.",
+      "deleted": "Análise apagada."
+    },
+    "errors": {
+      "save": "Não foi possível guardar a análise.",
+      "delete": "Não foi possível apagar a análise."
+    },
+    "confirmDelete": {
+      "title": "Apagar esta análise?",
+      "message": "A nota, os prós e contras e as palavras vão embora. As anotações ficam como estão.",
+      "confirm": "Apagar análise"
+    },
+    "confirmDiscard": {
+      "title": "Descartar as alterações?",
+      "message": "O que mudou nesta análise ainda não foi guardado.",
+      "confirm": "Descartar"
+    }
+  },
+  "offer": {
+    "title": "Analisar {{title}}?",
+    "messages": {
+      "completed": "Acaba de passar a Concluído. Dê uma nota enquanto está fresco, ou deixe para depois.",
+      "played": "Acaba de passar a Jogado. Dê uma nota enquanto está fresco, ou deixe para depois.",
+      "dropped": "Ficou de lado. Uma nota e uma linha sobre o motivo ajudam a lembrar mais tarde."
+    },
+    "confirm": "Escrever análise",
+    "cancel": "Agora não"
+  },
+  "copy": {
+    "heading": "{{title}} · {{rating}}/10"
+  },
+  "reader": {
+    "title": "A minha análise de {{title}}",
+    "goToGame": "Ir para o jogo",
+    "copy": "Copiar como texto",
+    "copied": "Análise copiada como texto.",
+    "copyFailed": "Não foi possível copiar a análise."
+  }
+}

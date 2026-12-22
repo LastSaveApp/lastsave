@@ -11,7 +11,7 @@
         "description": "Zapisz postęp, czas gry, wrażenia i zmianę statusu."
       },
       "achievement": {
-        "title": "Osiągnięcie",
+        "title": "Wydarzenie",
         "description": "Zapisuj największe zwycięstwa i rekordy."
       },
       "journalEntry": {
@@ -48,6 +48,7 @@
       "comment": "Komentarz"
     },
     "placeholders": {
+      "hours": "np. 12.5",
       "startDate": "Data rozpoczęcia",
       "endDate": "Data zakończenia",
       "commentPlaying": "Krótka refleksja lub notatka...",
@@ -57,12 +58,20 @@
     "units": {
       "hours": "godz."
     },
+    "hints": {
+      "selectStatus": "Wybierz status, aby kontynuować."
+    },
     "actions": {
       "decreaseHours": "Zmniejsz liczbę godzin",
       "increaseHours": "Zwiększ liczbę godzin",
       "saving": "Zapisywanie...",
       "saveChanges": "Zapisz zmiany",
       "saveLog": "Zapisz wpis"
+    },
+    "errors": {
+      "selectStatus": "Przez zapisaniem wybierz status.",
+      "saveFailed": "Nie udało się zapisać wpisu.",
+      "updateFailed": "Nie udało się zaktualizować wpisu."
     },
     "success": {
       "saved": "Wpis zapisany!",
@@ -127,9 +136,9 @@
       "increaseMinutes": "Zwiększ liczbę minut"
     },
     "discard": {
-      "title": "Zniszczyć trwającą sesję?",
+      "title": "Odrzucić trwającą sesję?",
       "message": "Stoper odmierza czas gry ale sesja nie została zapisana. Jeżeli ją usuniesz, stoper zostanie wyzerowany a czas stracony.",
-      "confirm": "Zniszcz sesję",
+      "confirm": "Odrzuć sesję",
       "cancel": "Zachowaj sesję"
     },
     "errors": {
@@ -147,16 +156,17 @@
   },
   "achievementModal": {
     "titles": {
-      "add": "Osiągnięcia",
-      "edit": "Edytuj osiągnięcie"
+      "add": "Wydarzenie",
+      "edit": "Edytuj wydarzenie"
     },
     "labels": {
-      "achievementType": "Rodzaj osiągnięcia",
+      "achievementType": "Rodzaj wydarzenia",
       "title": "Tytuł",
       "description": "Opis"
     },
     "placeholders": {
-      "description": "Dlaczego to osiągnięcie jest godne zapamiętania?"
+      "title": "Pokonałem Malenię bez przywołania.",
+      "description": "Dlaczego to wydarzenie jest godne zapamiętania?"
     },
     "media": {
       "emptyTitle": "Dodaj materiał lub wspomnienie",
@@ -165,21 +175,22 @@
     "actions": {
       "saving": "Zapisywanie...",
       "saveChanges": "Zapisz zmiany",
-      "saveAchievement": "Zapisz osiągnięcie"
+      "saveAchievement": "Zapisz wydarzenie"
     },
     "errors": {
-      "chooseType": "Najpierw wybierz rodzaj osiągnięcia.",
-      "saveFailed": "Nie udało się zapisać osiągnięcia.",
-      "updateFailed": "Nie udało się uaktualnić osiągnięcia."
+      "chooseType": "Najpierw wybierz rodzaj wydarzenia.",
+      "saveFailed": "Nie udało się zapisać wydarzenia.",
+      "updateFailed": "Nie udało się uaktualnić wydarzenia."
     },
     "success": {
-      "saved": "Osiągnięcie zostało zapisane.",
-      "updated": "Osiągnięcie zostało zaktualizowane."
+      "saved": "Wydarzenie zostało zapisane.",
+      "updated": "Wydarzenie zostało zaktualizowane."
     }
   },
   "journalModal": {
     "titles": {
-      "add": "Wpis w dzienniku"
+      "add": "Wpis w dzienniku",
+      "edit": "Edycja wpisu w dzienniku"
     },
     "labels": {
       "comment": "Komentarz"
@@ -193,6 +204,7 @@
       "saveJournal": "Zapisz w dzienniku"
     },
     "errors": {
+      "addContent": "Dodaj komentarz lub multimedia do wpisu.",
       "saveFailed": "Nie udało się zapisać wpisu do dziennika.",
       "updateFailed": "Nie udało się uaktualnić wpisu do dziennika."
     },
@@ -210,12 +222,18 @@
     "pasting": "Wklejanie...",
     "pasteHint": "Wklej ze schowka zrzut ekranu, zdjęcie lub klip.",
     "pasteTitle": {
+      "unavailable": "W tym środowisku nie można wklejać filmów ani obrazów ze schowka.",
       "empty": "W schowku nie znaleziono obsługiwanego obrazu ani filmu.",
       "default": "Wklej obraz lub film ze schowka"
     },
+    "drop": {
+      "title": "Przeciągnij multimedia, aby je przesłać",
+      "subtitle": "Obsługiwane są obrazy i filmy."
+    },
     "remoteUrl": {
       "label": "Zewnętrzny URL",
-      "placeholder": "https://.../klip.mp4 lub https://.../zdjecie.jpg"
+      "placeholder": "https://.../klip.mp4 lub https://.../zdjecie.jpg",
+      "invalid": "Użyj bezpośredniego linku do obrazu lub filmu, zakończonego rozszerzeniem."
     },
     "largeFile": {
       "title": "Ostrzeżenie o dużym rozmiarze pliku",
@@ -223,12 +241,19 @@
       "acknowledge": "Zrozumiałem i chcę zapisać plik."
     },
     "validity": {
-      "remoteMustPoint": "Adres URL musi wskazywać dokładnie na zdjęcie lub plik wideo."
+      "remoteMustPoint": "Adres URL musi wskazywać dokładnie na zdjęcie lub plik wideo.",
+      "largeFileAck": "Plik jest duży ({{size}}). Przed zapisaniem potwierdź zapoznanie się z ostrzeżeniem."
     },
     "errors": {
+      "readPath": "Nie udało się odczytać pliku ze wskazanej ścieżki.",
+      "unsupportedFile": "Nieobsługiwany format pliku.",
+      "clipboardNotMedia": "Zawartość schowka musi być obrazem lub filmem.",
+      "clipboardPasteFailed": "Nie udało się wkleić pliku multimedialnego ze schowka.",
+      "clipboardUnavailable": "W tym środowisku nie można wklejać filmów ani obrazów ze schowka.",
       "clipboardEmpty": "Schowek nie zawiera obsługiwanego obrazu ani filmu."
     },
-    "fromLink": "Z linku"
+    "fromLink": "Z linku",
+    "remove": "Usuń multimedia"
   },
   "logTime": {
     "label": "Godzina wpisu"

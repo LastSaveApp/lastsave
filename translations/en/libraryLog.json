@@ -43,7 +43,8 @@
       "started": "Started",
       "finished": "Finished",
       "impression": "Impression",
-      "comment": "Comment"
+      "comment": "Comment",
+      "completion": "Completion type"
     },
     "placeholders": {
       "hours": "e.g. 12.5",
@@ -74,6 +75,11 @@
     "success": {
       "saved": "Log saved!",
       "updated": "Log updated!"
+    },
+    "completion": {
+      "suggested_one": "Its only achievement is unlocked",
+      "suggested_other": "All {{count}} achievements unlocked",
+      "platinum": "Every trophy unlocked, the platinum too"
     }
   },
   "sessionModal": {

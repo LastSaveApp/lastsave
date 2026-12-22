@@ -16,6 +16,15 @@
     "title": "Update LastSave to open this library",
     "message": "This library was last opened by a newer version of LastSave, and older versions cannot read it safely.\n\nInstall the latest version of LastSave and try again. Your data has not been changed.\n\n(Library format {{databaseVersion}}; this version reads up to {{supportedVersion}}.)"
   },
+  "startupFailed": {
+    "message": "LastSave couldn't open",
+    "detailWithCopy": "Your library is still on this PC, and LastSave keeps a copy of it.\n\nRestart your PC and try again. If it happens again, install the latest version from lastsave.app, or ask for help on Discord.\n\n{{error}}",
+    "detail": "Your library has not been deleted: it is still on this PC.\n\nRestart your PC and try again. If it happens again, install the latest version from lastsave.app, or ask for help on Discord.\n\n{{error}}",
+    "help": "Get help on Discord",
+    "openCopies": "Show the copy",
+    "openFolder": "Open the data folder",
+    "close": "Close"
+  },
   "scanRoots": {
     "desktop": "Desktop",
     "oneDriveDesktop": "OneDrive Desktop",
@@ -64,7 +73,8 @@
         "memories": "Rewinding 💭",
         "backlog": "Backlog duty 📋",
         "saving": "Saving 💾",
-        "respawn": "Respawning ⏳"
+        "respawn": "Respawning ⏳",
+        "coffee": "Coffee break ☕"
       },
       "stats": {
         "games_one": "🎮 {{value}} game",
@@ -96,5 +106,9 @@
       "filter": "Achievement files",
       "all": "All files"
     }
+  },
+  "defaultShelves": {
+    "honor": "Shelf of honor",
+    "archive": "Archive"
   }
 }

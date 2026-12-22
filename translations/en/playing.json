@@ -22,11 +22,12 @@
     "launchOnlyFailed": "Could not launch this game: {{error}}",
     "detectOnlyEntry": "This game is set to never launch from LastSave. Tracking started — launch it yourself and LastSave will attach.",
     "launchDisabledGlobally": "Launching games from LastSave is turned off in Settings.",
-    "emulatorNoCore": "RetroArch opened without the game — no core is set for this system. Map one under Settings → Games scan → Emulators.",
+    "emulatorNoCore": "RetroArch opened without the game — no core is set for this system. Map one under Settings → Emulators.",
     "emulatorStillOpen": "{{emulator}} is still open. Close it, then press Play again.",
     "discTrackMissing": "This game's disc is incomplete: {{file}} isn't in its folder. Put it back next to the .cue and try again.",
     "entryNotFound": "This Library entry could not be found.",
-    "unknown": "Something unexpected happened while starting this session."
+    "unknown": "Something unexpected happened while starting this session.",
+    "practiceBusy": "Finish the session you are in first."
   },
   "sessionButton": {
     "play": "Play",
@@ -101,7 +102,6 @@
       "pause": "Pause",
       "resume": "Resume",
       "stop": "Stop",
-      "addLog": "Add log",
       "screenshot": "Screenshot",
       "clip": "Clip",
       "record": "Record",
@@ -122,11 +122,13 @@
         "focus": "Focus mode",
         "hide": "Hide / show overlay",
         "screenshot": "Screenshot",
-        "quickJournal": "Add note",
+        "quickJournal": "File the last capture",
         "pause": "Pause / resume",
         "stop": "End session",
         "clip": "Clip last seconds",
-        "record": "Record"
+        "record": "Record",
+        "notebook": "Notebook",
+        "noteHide": "Hide / show the pinned note"
       },
       "shortcutUnavailable": "In use by another app",
       "unavailable": "Unavailable while the game is in native fullscreen.",
@@ -226,13 +228,11 @@
     "resume": "Resume",
     "pause": "Pause",
     "stop": "Stop",
-    "log": "Log",
+    "notebook": "Note",
     "screenshot": "Shot",
     "dragHint": "Drag",
     "note": {
-      "placeholder": "Quick note…",
-      "hint": "Enter saves · Esc cancels",
-      "save": "Save"
+      "placeholder": "Quick note…"
     },
     "clip": "Clip",
     "record": "Record",
@@ -249,7 +249,8 @@
     "focusMode": "Focus",
     "minimizeHint": "{{shortcut}} to minimize",
     "hide": "Hide",
-    "file": "File",
+    "toNote": "To a note",
+    "toJournal": "To journal",
     "pad": {
       "compactHint": "<chord></chord> panel · hold for focus mode",
       "keepHolding": "Keep holding for focus mode",
@@ -309,12 +310,6 @@
       "problems": {
         "emptyJournal": "A journal entry needs a note."
       }
-    },
-    "note": {
-      "title": "Note for this session",
-      "placeholder": "What happened?",
-      "hint": "Saved with the session as a journal entry. Ctrl+Enter to save.",
-      "save": "Add note"
     }
   },
   "consolidation": {
@@ -383,7 +378,8 @@
       "fullscreenBlocked": "Exclusive fullscreen hides the overlay. Set this game to Borderless to see it.",
       "recorderUnavailable": "Your recorder is not answering right now.",
       "clipBecameScreenshot": "No recorder could take the clip, so a screenshot of the moment was kept.",
-      "clipKeptScreenshot": "The clip did not save. A screenshot of the moment was kept."
+      "clipKeptScreenshot": "The clip did not save. A screenshot of the moment was kept.",
+      "noNotePinned": "There is no note to show yet"
     },
     "changeRecorder": "Change",
     "recorderLabel": "Clips and recording:"

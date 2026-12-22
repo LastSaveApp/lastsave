@@ -1,8 +1,24 @@
 {
   "interrupted": {
+    "review": "Przejrzyj",
     "title": "Zakończyć dodawanie gier?",
+    "message_one": "LastSave został zamknięty w trakcie dodawania gier. {{count}} z {{total}} nie została dodana. Wznów proces by ją dodać lub odrzucić. Gry, które zostały dodane pozostaną w bibliotece.",
+    "message_few": "LastSave został zamknięty w trakcie dodawania gier. {{count}} z {{total}} nie zostały dodane. Wznów proces by je dodać lub odrzucić. Gry, które zostały dodane pozostaną w bibliotece.",
+    "message_many": "LastSave został zamknięty w trakcie dodawania gier. {{count}} z {{total}} nie zostało dodanych. Wznów proces by je dodać lub odrzucić. Gry, które zostały dodane pozostaną w bibliotece.",
+    "message_other": "LastSave został zamknięty w trakcie dodawania gier. {{count}} z {{total}} nie zostało dodanych. Wznów proces by je dodać lub odrzucić. Gry, które zostały dodane pozostaną w bibliotece.",
     "resume": "Wznów",
-    "discard": "Zniszcz"
+    "discard": "Odrzuć",
+    "discarded": "Import został odrzucony. Gry, które zostały dodane pozostaną w bibliotece."
+  },
+  "jobToast": {
+    "gamesAdded_one": "{{count}} gra została dodana",
+    "gamesAdded_few": "{{count}} gry zostały dodane",
+    "gamesAdded_many": "{{count}} gier zostało dodanych",
+    "gamesAdded_other": "{{count}} gry zostało dodanej",
+    "entriesUpdated_one": "{{count}} pozycja w bibliotece została uaktualniona",
+    "entriesUpdated_few": "{{count}} pozycje w bibliotece zostały uaktualnione",
+    "entriesUpdated_many": "{{count}} pozycji w bibliotece zostało uaktualnionych",
+    "entriesUpdated_other": "{{count}} pozycji w bibliotece zostało uaktualnionych"
   },
   "scanPanel": {
     "back": "Wróć"
@@ -20,16 +36,79 @@
   },
   "steam": {
     "prefs": {
+      "title": "Wybierz, co uwzględnić",
+      "description": "Te ustawienia określają, jakie pozycje skaner Steam uwzględni podczas tworzenia listy gier do sprawdzenia.",
       "nonPlayed": {
-        "title": "Uwzględnij niegrane gry"
+        "title": "Uwzględnij gry, w które nie grałeś",
+        "description": "Uwzględnij gry z biblioteki Steam, nawet jeśli nie mają jeszcze zarejestrowanego czasu gry."
+      },
+      "wishlist": {
+        "title": "Uwzględnij gry z listy życzeń",
+        "description": "Gry z listy życzeń Steam trafią do LastSave na listę życzeń, bez podawania ścieżki dostępu."
+      },
+      "autoSync": {
+        "title": "Automatyczna synchronizacja gier",
+        "description": "Zaimportowane gry własne i z grupy rodzinnej Steam będą synchronizować czas gry ze Steam."
       }
+    },
+    "disconnect": {
+      "title": "Rozłączyć ze Steam?",
+      "message": "Odłączenie usunie połączenie ze Steam z tego kreatora i wyczyści powiązaną sesję Steam w LastSave.",
+      "confirm": "Rozłącz",
+      "cancel": "Zachowaj połączenie"
     }
   },
   "epic": {
     "capabilities": {
       "unplayed": {
-        "title": "Uwzględnij niegrane gry"
+        "title": "Uwzględnij niegrane gry",
+        "description": "Uwzględnij gry z biblioteki Epic, nawet jeśli nie mają jeszcze zarejestrowanego czasu gry."
       }
+    },
+    "connect": {
+      "checking": "Sprawdzanie połączenia z Epic..."
+    },
+    "disconnect": {
+      "title": "Rozłączyć z Epic?",
+      "message": "Gry zaimportowane z Epic pozostaną w bibliotece wraz z godzinami i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+      "confirm": "Rozłącz",
+      "cancel": "Zachowaj połączenie"
+    }
+  },
+  "xbox": {
+    "connect": {
+      "checking": "Sprawdzanie połączenia z Xbox..."
+    },
+    "disconnect": {
+      "title": "Rozłączyć z Xbox?",
+      "message": "Gry zaimportowane z Xbox pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+      "confirm": "Rozłącz",
+      "cancel": "Zachowaj połączenie"
+    }
+  },
+  "gog": {
+    "capabilities": {
+      "title": "Co zaimportować z GOG",
+      "description": "Wszystkie gry przypisane do Twojego konta GOG wraz z czasem rozgrywki i datą ostatniej sesji zapisanymi przez GOG Galaxy. Zainstalowane gry zostaną dodane wraz ze ścieżką instalacji i będą uruchamiane przez Galaxy.",
+      "unplayed": {
+        "title": "Uwzględnij niegrane gry",
+        "description": "Gry, które posiadasz, ale nigdy nie grałeś poprzez GOG Galaxy."
+      },
+      "wishlist": {
+        "title": "Uwzględnij gry z listy życzeń",
+        "description": "Gry z listy życzeń GOG, będą dodane ze statusem Lista życzeń."
+      },
+      "autoSync": {
+        "title": "Automatyczna synchronizacja gier",
+        "description": "Synchronizacja czasu rozgrywki zgodnie z GOG Galaxy."
+      },
+      "galaxyNote": "GOG nalicza czas rozgrywki za pomocą GOG Galaxy. Jeżeli uruchomiłeś grę w inny sposób, czas nie będzie naliczany."
+    },
+    "disconnect": {
+      "title": "Rozłączyć z GOG?",
+      "message": "Gry zaimportowane z GOG pozostaną w bibliotece wraz z czasem i aktywnością. Przestanie działać jedynie synchronizacja. Możesz połączyć się ponownie w każdej chwili.",
+      "confirm": "Rozłącz",
+      "cancel": "Zachowaj połaczenie"
     }
   },
   "unified": {
@@ -71,9 +150,16 @@
         "name": "Xbox",
         "tagline": "Gry na PC, w Game Passie i na konsoli Xbox, z czasem gry."
       },
+      "gog": {
+        "name": "GOG",
+        "tagline": "Gry, które posiadasz w GOG, z czasem rozgrywki z GOG Galaxy."
+      },
       "emulators": {
         "name": "Emulatory",
         "tagline": "Gry emulowane z folderów emulatorów i ROM-ów."
+      },
+      "retroachievements": {
+        "name": "RetroAchievements"
       }
     },
     "state": {
@@ -84,10 +170,27 @@
       "defaultFolders": "Domyślne katalogi",
       "steamDisconnected": "Brak połączenia",
       "includeUnplayed": "Niegrane",
+      "includeWishlist": "Lista życzeń",
+      "includeAutoSync": "Synchronizacja",
+      "emulators": "{{emulators}} · {{roms}}",
+      "emulatorsCount_one": "{{count}} emulator",
+      "emulatorsCount_few": "{{count}} emulatory",
+      "emulatorsCount_many": "{{count}} emulatorów",
+      "emulatorsCount_other": "{{count}} emulatora",
+      "romPaths_one": "{{count}} ścieżka ROM",
+      "romPaths_few": "{{count}} ścieżki ROM",
+      "romPaths_many": "{{count}} ścieżek ROM",
+      "romPaths_other": "{{count}} ścieżki ROM",
       "emulatorsEmpty": "Wymaga ustawienia",
       "epicDisconnected": "Połącz z Epic, aby zaimportować bibliotekę",
       "epicIncludeUnplayed": "niegrane",
-      "xboxDisconnected": "Połącz z Xbox, aby zaimportować bibliotekę"
+      "xboxDisconnected": "Połącz z Xbox, aby zaimportować bibliotekę",
+      "gogDisconnected": "Połącz z GOG aby importować gry",
+      "gogIncludeOwned": "Twoja biblioteka",
+      "gogIncludeUnplayed": "niegrane",
+      "gogIncludeWishlist": "lista życzeń",
+      "retroachievementsDisconnected": "Połącz swoje konto",
+      "retroachievementsGames": "Twoje gry w RetroAchievements"
     },
     "pc": {
       "yourStuff": {
@@ -129,7 +232,8 @@
       },
       "origin": {
         "review": "Odrzucono podczas przeglądania",
-        "identify": "Pominięto podczas rozpoznania"
+        "identify": "Pominięto podczas rozpoznania",
+        "unidentified": "Nie zidentyfikowano"
       }
     },
     "emulators": {
@@ -143,16 +247,38 @@
         "add": "Dodaj przypisany rdzeń"
       },
       "retroarch": {
+        "coresSummary": "znalezione rdzenie: {{cores}} · dostępne systemy: {{systems}}",
         "needsExe": "Ustaw plik wykonywalny RetroArch, aby wykryć jego rdzenie.",
         "pickCoresDir": "Wybierz katalog z rdzeniami",
+        "systemLabel": "System",
+        "systemPlaceholder": "Wybierz system...",
+        "coreFor": "Rdzeń dla {{system}}",
+        "noCore": "Nie wybrano rdzenia",
+        "recommended": "rekomendowane",
         "coresFolderTitle": "Katalog rdzeni",
         "coresFolderUnknown": "Jeszcze nie wykryte",
         "coresFolderAutoHint": "Wykryto na podstawie pliku wykonywalnego RetroArch i pliku retroarch.cfg.",
+        "systemsTitle": "Rdzeń dla każdego systemu",
         "manualHint": "Ręcznie przypisz platformę do pliku rdzenia, jeśli automatyczne wykrywanie go nie znajduje.",
+        "addSystemPrompt": "Dodaj system, aby przypisać mu pliki ROM...",
+        "systemNone": "Bez systemu",
         "addWithoutSystem": "Dodaj pliki ROM nie przypisane do systemu...",
+        "suggestedTag": "Sugerowane",
+        "suggestedGroup": "Sugerowane dla tej gry",
+        "allSystemsGroup": "Inne systemy",
         "noSystemHint": "Pliki ROM bez przypisanego systemu zaimportują się poprawnie, ale nie będzie można ich uruchomić bezpośrednio w RetroArch. Foldery nazwane według systemu (n64, snes itd.) zostaną automatycznie przypisane.",
+        "groupNoSystem": "Bez przypisanego systemu",
+        "removeGroup": "Usuń grupę systemu {{system}}",
+        "removeGroupConfirm": {
+          "title": "Usunąć tę grupę systemową?",
+          "message_one": "System {{system}} i przypisana mu {{count}} ścieżka zostaną usunięte z listy. Żadne pliki nie są usuwane z dysku.",
+          "message_few": "System {{system}} i przypisane mu {{count}} ścieżki zostaną usunięte z listy. Żadne pliki nie są usuwane z dysku.",
+          "message_many": "System {{system}} i przypisanych mu {{count}} ścieżek zostaną usunięte z listy. Żadne pliki nie są usuwane z dysku.",
+          "message_other": "System {{system}} i jego {{count}} ścieżki zostaną usunięte z listy. Żadne pliki nie są usuwane z dysku.",
+          "confirm": "Usuń grupę"
+        },
         "coresTitle": "Rdzenie RetroArch",
-        "coresDescription": "Gdzie znajdują się rdzenie i który rdzeń uruchamia dany system. Wykrywanie uzupełnia te dane automatycznie — zmieniaj je tylko w razie potrzeby.",
+        "coresDescription": "Ścieżki do rdzeni oraz przypisanie rdzeni do poszczególnych systemów. LastSave uzupełnia te dane automatycznie — zmieniaj je tylko w razie potrzeby.",
         "manualTitle": "Ręczne przypisanie"
       },
       "pathPlaceholderNamed": "C:\\...\\{{exe}} - działają również skróty",
@@ -175,7 +301,9 @@
       "attribution": "LastSave nie jest powiązany z tymi projektami. Nazwy i logotypy należą do ich właścicieli.",
       "officialSite": "Odwiedź stronę oficjalną",
       "open": {
-        "action": "Uruchom"
+        "action": "Uruchom",
+        "hint": "Uruchom {{name}} bez gry, aby go skonfigurować.",
+        "failed": "Nie udało się uruchomić {{name}}. Sprawdź ścieżkę do niego."
       },
       "clearAll": "Wyczyść wszystko",
       "clearConfirm": {
@@ -183,6 +311,7 @@
         "message": "Wszystkie dodane tutaj emulatory — z katalogu, ręcznie lub zaimportowane z programu do zarządzania grami — zostaną usunięte z tego importu. Nie wpłynie to na emulatory zainstalowane na komputerze.",
         "confirm": "Wyczyść wszystko"
       },
+      "emptyState": "Nie dodano jeszcze źródeł emulatora. ",
       "needsExe": "Wymaga ścieżki do emulatora",
       "needsRoms": "Wymaga plików ROM",
       "untitledSource": "Nieznany emulator",
@@ -190,12 +319,15 @@
       "customName": "Nazwa",
       "customNamePlaceholder": "np. Mój własny emulator",
       "romsTitle": "Katalogi i pliki ROM",
+      "clearRoms": "Wyczyść ROMy",
+      "noRoms": "Nie dodano jeszcze folderów ani plików ROM.",
       "dropHint": "Przeciągnij tutaj pliki ROM lub katalogi z nimi",
       "addFiles": "Dodaj pliki",
       "addFolder": "Dodaj katalog",
       "removeSource": "Usuń ten emulator",
       "removeConfirm": {
         "title": "Usunąć emulator?",
+        "message": "{{name}} i foldery ROM, które do niego dodałeś będą usunięte z tego importu.",
         "confirm": "Usuń"
       },
       "launchOptions": {
@@ -213,6 +345,13 @@
             "description": "Wymusza uruchomienie gry w trybie pełnoekranowym, niezależnie od ustawień wyświetlania emulatora."
           }
         }
+      },
+      "gameLaunchOptions": {
+        "title": "Opcje uruchomienia dla tej gry",
+        "description": "Domyślnie uruchamia zgodnie z ustawieniami {{emulator}}. Zmiana tutaj dotyczy tylko tej gry.",
+        "following": "Według ustawień {{emulator}}",
+        "overridden": "Tylko dla tej gry",
+        "reset": "Użyj ustawień {{emulator}}"
       }
     },
     "continue": {
@@ -230,6 +369,16 @@
       },
       "epic": {
         "unplayed": "niegrane gry"
+      },
+      "gog": {
+        "library": "Twoja biblioteka GOG",
+        "unplayed": "niegrane gry",
+        "wishlist": "gry z listy życzeń",
+        "autoSync": "czas rozgrywki"
+      },
+      "failed": "Skanowanie nieudane.",
+      "retroachievements": {
+        "games": "Twoje gry z RetroAchievement, jako gry z emulatora bez pliku ROM"
       }
     },
     "review": {
@@ -239,6 +388,14 @@
       "foundCount_other": "{{count}} znalezionej gry",
       "scanningSource": "Skanuję {{source}}...",
       "percent": "{{percent}} %",
+      "identifyGate": {
+        "title_one": "{{count}} pozycja nadal wymaga identyfikacji",
+        "title_few": "{{count}} pozycje nadal wymagają identyfikacji",
+        "title_many": "{{count}} pozycji nadal wymaga identyfikacji",
+        "title_other": "{{count}} pozycji nadal wymaga identyfikacji",
+        "message": "Nie mogą być dodane póki każda nie zostanie przypisana do gry, dodana pod nazwą własną, lub pominięta.",
+        "skip": "Dodaj bez nich"
+      },
       "wishlistBlock_one": "{{count}} gra na liście życzeń",
       "wishlistBlock_few": "{{count}} gry na liście życzeń",
       "wishlistBlock_many": "{{count}} gier na liście życzeń",
@@ -271,10 +428,11 @@
       "card": {
         "edit": "Edytuj",
         "review": "Sprawdź",
-        "discard": "Zniszcz",
+        "discard": "Odrzuć",
         "restore": "Przywróć",
         "delete": "Usuń",
-        "select": "Wybierz tę grę"
+        "select": "Wybierz tę grę",
+        "deselect": "Odznacz tę grę"
       },
       "list": {
         "columns": {
@@ -295,7 +453,9 @@
         "selectAll_few": "Wybierz wszystkie {{count}}",
         "selectAll_many": "Wybierz wszystkie {{count}}",
         "selectAll_other": "Wybierz wszystkie {{count}}",
+        "unselectAll": "Odznacz wszystkie",
         "searchPlaceholder": "Znajdź grę",
+        "searchClear": "Wyczyść pole wyszukiwania",
         "sort": "Sortuj",
         "sortBy": {
           "arrival": "Kolejność znalezienia",
@@ -309,16 +469,31 @@
         }
       },
       "bulk": {
-        "noStatus": "Bez statusu"
+        "selectedCount_one": "{{count}} wybrana",
+        "selectedCount_few": "{{count}} wybrane",
+        "selectedCount_many": "{{count}} wybranych",
+        "selectedCount_other": "{{count}} wybranych",
+        "selectAll": "Zaznacz wszystkie",
+        "unselectAll": "Usuń zaznaczenie",
+        "clear": "Usuń zaznaczenie",
+        "status": "Status",
+        "changeStatus": "Ustaw status dla wybranych pozycji",
+        "noStatus": "Bez statusu",
+        "discard": "Odrzuć"
+      },
+      "contextMenu": {
+        "subtitle": "Podręczne opcje",
+        "status": "Ustaw status"
       },
       "provenance": {
         "steam": "ze Steam",
         "pcFrom": "Znaleziono na tym komputerze · {{source}}",
         "emulator": "Grano przez {{emulator}}",
-        "hours_one": "Importuj czas {{count}} godz.",
-        "hours_few": "Importuj czas {{count}} godz.",
-        "hours_many": "Importuj czas {{count}} godz.",
-        "hours_other": "Importuj czas {{count}} godz."
+        "hours_one": "Pobrano czas {{count}} godz.",
+        "hours_few": "Pobrano czas {{count}} godz.",
+        "hours_many": "Pobrano czas {{count}} godz.",
+        "hours_other": "Pobrano czas {{count}} godz.",
+        "gog": "Z bliblioteki GOG "
       },
       "modal": {
         "title": "Sprawdź tę grę",
@@ -330,9 +505,15 @@
           "notFound": "Nie znaleziono - możesz dodać później jeśli chcesz"
         },
         "duplicateTitle": "Jest w bibliotece",
+        "duplicateDiff": "Aktualizacja dodaje: {{changes}}",
+        "duplicateAdds": {
+          "gogLink": "powiązanie z GOG"
+        },
         "discard": {
           "title": "Wyjść bez zapisywania?",
-          "confirm": "Usuń zmiany"
+          "message": "Status, ścieżki, dodatkowa zawartość i źródła wprowadzone dla tej gry nie zostały zapisane. Wychodząc odrzucisz je.",
+          "confirm": "Usuń zmiany",
+          "cancel": "Kontynuuj edycję"
         },
         "duplicateWhatToDo": "Co zrobić?"
       },
@@ -345,27 +526,42 @@
       },
       "identify": {
         "title": "Gry których nie mogliśmy zidentyfikować",
-        "description": "Dla każdej pozycji wyszukaj właściwą grę i wybierz ją, dodaj ją pod jej własną nazwą albo odrzuć. Pozostałe gry zostaną zaimportowane niezależnie od twoich decyzji.",
+        "description": "Dla każdej pozycji przypisz właściwą grę. Dodaj ją pod własną nazwą albo odrzuć. Pozostałe gry zostaną zaimportowane niezależnie od twoich decyzji.",
+        "ready": {
+          "title_one": "Do dodania ({{count}})",
+          "title_few": "Do dodania ({{count}})",
+          "title_many": "Do dodania ({{count}})",
+          "title_other": "Do dodania ({{count}})",
+          "description": "Zidentyfikowane - zostaną dodane z resztą importu."
+        },
         "toSort": {
           "title_one": "Do sprawdzenia ({{count}})",
           "title_few": "Do sprawdzenia ({{count}})",
           "title_many": "Do sprawdzenia ({{count}})",
           "title_other": "Do sprawdzenia {{count}})"
         },
-        "searchedFor": "W katalogu nie znaleźliśmy gry {{query}}. Spróbuj wpisać krótszą nazwę lub pomiń edycję.",
-        "discardRest_one": "Zniszcz pozostałe ({{count}})",
-        "discardRest_few": "Zniszcz pozostałe ({{count}})",
-        "discardRest_many": "Zniszcz pozostałe ({{count}})",
-        "discardRest_other": "Zniszcz pozostałe ({{count}})",
+        "searchedFor": "W katalogu nie znaleźliśmy gry {{query}}. Wpisz inną nazwę.",
+        "discardRest_one": "Odrzuć pozostałe ({{count}})",
+        "discardRest_few": "Odrzuć pozostałe ({{count}})",
+        "discardRest_many": "Odrzuć pozostałe ({{count}})",
+        "discardRest_other": "Odrzuć pozostałe ({{count}})",
         "restoreAll_one": "Przywróć {{count}}",
-        "restoreAll_few": "Przywróć obie",
+        "restoreAll_few": "Przywróć wszystkie {{count}}",
         "restoreAll_many": "Przywróć wszystkie {{count}}",
         "restoreAll_other": "Przywróć wszystkie {{count}}",
-        "resolvedGoAlong": "Wszystko, co tu rozstrzygniesz, zostanie dodane razem z resztą.",
+        "resolvedGoAlong": "Wszystko, co zidentyfikujesz, zostanie dodane z resztą importu.",
+        "tools": {
+          "discardAll_one": "Odrzuć wszystkie ({{count}})",
+          "discardAll_few": "Odrzuć wszystkie ({{count}})",
+          "discardAll_many": "Odrzuć wszystkie ({{count}})",
+          "discardAll_other": "Odrzuć wszystkie ({{count}})"
+        },
+        "searchHint": "Zacznij pisać aby przeszukać katalog.",
         "noResults": "Nie znaleziono dopasowania",
-        "noneOfThese": "Nic z tego?",
-        "addAsNamed": "Mimo wszystko dodaj do biblioteki jako \"{{name}}\".",
-        "discard": "Zniszcz",
+        "noneOfThese": "Brak dopasowania?",
+        "addAsNamed": "Dodaj do biblioteki jako \"{{name}}\".",
+        "wasNamed": "była \"{{name}}\"",
+        "discard": "Odrzuć",
         "leftOut": "Nie zostanie dodana",
         "undo": "Cofnij",
         "remaining_one": "Pozostała jeszcze {{count}}",
@@ -377,6 +573,8 @@
       "scan": {
         "stop": "Zatrzymaj",
         "again": "Skanuj ponownie",
+        "retry": "Spróbuj ponownie",
+        "failed": "Nie udało się zeskanować {{source}}",
         "stoppedTitle": "Skanowanie zostało zatrzymane",
         "stoppedHint": "To rzeczywiste dane, ale obejmują tylko gry znalezione do tej pory. Ponów skanowanie, aby uzyskać pełną listę."
       },
@@ -403,8 +601,10 @@
     "entry": {
       "check": "Wykryj nowe gry",
       "checking": "Skanowanie...",
+      "preparing": "Przygotowywanie...",
       "checkedClear": "Stan aktualny",
       "checkedFound": "Nowe gry",
+      "menu": "Więcej opcji importu",
       "importGames": "Importuj gry",
       "startupTitle": "Przy uruchomieniu",
       "startupOff": "Nie skanuj",
@@ -435,22 +635,31 @@
       "newCount_one": "{{count}} nowa gra",
       "newCount_few": "{{count}} nowe gry",
       "newCount_many": "{{count}} nowych gier",
-      "newCount_other": "{{count}} nowej gry"
+      "newCount_other": "{{count}} nowej gry",
+      "add_one": "Dodaj {{count}} grę",
+      "add_few": "Dodaj {{count}} gry",
+      "add_many": "Dodaj {{count}} gier",
+      "add_other": "Dodaj {{count}} gry",
+      "addAndUpdate_one": "Dodaj {{count}} i zaktualizuj {{updates}}",
+      "addAndUpdate_few": "Dodaj {{count}} i zaktualizuj {{updates}}",
+      "addAndUpdate_many": "Dodaj {{count}} i zaktualizuj {{updates}}",
+      "addAndUpdate_other": "Dodaj {{count}} i zaktualizuj {{updates}}"
     },
     "updates": {
       "hint": "Gry, które już masz w bibliotece. Wybierz, co zrobić z każdą z nich — nic nie zmieni czasu gry ani nie przeniesie gry, jeśli sam tego nie wybierzesz.",
       "open": "Zobacz znalezioną pozycję",
       "nothingNew": "Nic nowego",
       "columns": {
-        "inLibrary": "W twojej bibliotece",
-        "found": "Znaleziono",
+        "inLibrary": "W bibliotece",
+        "found": "W GOG",
         "action": "Co zrobić?",
-        "hours": "Godziny"
+        "hours": "Będzie"
       },
       "homes": {
         "steam": "Steam",
         "gog": "GOG",
-        "pc": "Ten komputer"
+        "pc": "Ten komputer",
+        "manual": "Dodana przez ciebie"
       },
       "home": {
         "owned": "{{home}}",
@@ -461,17 +670,20 @@
         "leave": "Nic nie zmieniaj",
         "apply": {
           "ownership": "Oznacz, jako \"Mam ją\" na {{store}};",
-          "launchPath": "Dodaj znalezioną instalację"
+          "syncHours": "Synchronizuj godz. z {{store}}",
+          "launchPath": "Dodaj znalezioną instalację",
+          "romPath": "Dodaj znaleziony plik ROM"
         },
         "applyMore_one": "{{first}} i {{count}} więcej",
         "applyMore_few": "{{first}} i {{count}} więcej",
         "applyMore_many": "{{first}} i {{count}} więcej",
         "applyMore_other": "{{first}} i {{count}} więcej",
-        "move": "Przenieś do {{store}}",
-        "result": "({{result}})"
+        "move": "Przenieś do {{store}}"
       },
       "explain": {
-        "leave": "Brak zmian dla tej gry"
+        "leave": "Brak zmian dla tej gry",
+        "apply": "Dodaje zeskanowane dane. Historia i statusy pozostają bez zmian.",
+        "applyTarget": "Zostanie przypisana do {{store}} i zniknie z listy życzeń. Czas rozgrywki będzie pobrany z {{store}}."
       },
       "leaveAll": "Pozostaw wszystkie bez zmian",
       "useSuggested": "Użyj sugestii",
@@ -479,6 +691,41 @@
         "withHours": "{{place}} · {{hours}}",
         "noHours": "{{place}} - bez godzin"
       }
+    },
+    "missing": {
+      "title_one": "{{count}} gry nie ma już na komputerze",
+      "title_few": "{{count}} gier nie ma już na komputerze",
+      "title_many": "{{count}} gier nie ma już na komputerze",
+      "title_other": "{{count}} gier nie ma już na komputerze",
+      "notFound": "Nie znaleziono plików",
+      "findAgain": "Wyszukaj ponownie",
+      "markUninstalled": "Oznacz jako odinstalowaną",
+      "markAll": "Oznacz wszystkie jako odinstalowane"
+    },
+    "toast": {
+      "found_one": "Znaleziono {{count}} nową grę",
+      "found_few": "Znaleziono {{count}} nowe gry",
+      "found_many": "Znaleziono {{count}} nowych gier",
+      "found_other": "Znaleziono {{count}} nowych gier",
+      "imported_one": "{{count}} gra została dodana",
+      "imported_few": "{{count}} gry zostały dodane",
+      "imported_many": "{{count}} gier zostało dodanych",
+      "imported_other": "{{count}} gry zostało dodane",
+      "review": "Przejrzyj",
+      "caughtUp": "Nie znaleziono nowych gier.",
+      "sourceBreakdown": "{{source}}: {{count}}",
+      "open": "Otwórz",
+      "issues": {
+        "titleOne": "Skanowanie niekompletne: {{source}}",
+        "titleMany_one": "Skanowanie niekompletne: {{count}} źródło",
+        "titleMany_few": "Skanowanie niekompletne: {{count}} źródła",
+        "titleMany_many": "Skanowanie niekompletne: {{count}} źródeł",
+        "titleMany_other": "Skanowanie niekompletne: {{count}} źródeł",
+        "failed": "Nie udało się odczytać danych. Spróbuj przeskanować ponownie."
+      }
+    },
+    "errors": {
+      "add": "Nie udało się rozpocząć importu."
     }
   },
   "lookupFolders": {
@@ -494,9 +741,21 @@
     "defaultCount_other": "{{count}} lokacji",
     "extraTitle": "Dodatkowe foldery do skanowania",
     "dropHint": "Przeciągnij foldery tutaj, lub wciśnij przycisk poniżej",
+    "remove": "Usuń",
     "empty": "Nie skonfigurowano dodatkowych folderów.",
     "addFolder": "Dodaj folder",
     "restoreDefaults": "Przywróć domyślne",
     "save": "Zapisz foldery"
+  },
+  "retroachievements": {
+    "connect": {
+      "action": "Połącz"
+    },
+    "disconnect": {
+      "title": "Rozłączyć z RetroAchievements?",
+      "message": "Zaimportowane gry i osiągnięcia pozostaną w bibliotece. LastSave przestanie pobierać nowe i usunie zapisany klucz.",
+      "confirm": "Rozłącz",
+      "cancel": "Zachowaj połączenie"
+    }
   }
 }

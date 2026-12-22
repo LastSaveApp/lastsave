@@ -1,0 +1,70 @@
+{
+  "title": "Rotação",
+  "lanes": {
+    "active": {
+      "name": "Ativos",
+      "description": "O que está em jogo agora. As vagas livres recebem os Jogando mais recentes."
+    },
+    "mains": {
+      "name": "Principais",
+      "description": "Os de sempre. As vagas livres recebem os Sem fim mais recentes."
+    },
+    "next": {
+      "name": "Próximos",
+      "description": "O que vem depois. As vagas recebem os Para jogar e Desejados recentes."
+    },
+    "countOf": "{{count}} de {{total}}",
+    "empty": "Vazio"
+  },
+  "actions": {
+    "manage": "Editar",
+    "remove": "Remover {{title}} da rotação",
+    "chooseGame": {
+      "active": "Escolher um jogo para Ativos",
+      "mains": "Escolher um jogo para Principais",
+      "next": "Escolher um jogo para Próximos"
+    },
+    "add": "Adicionar jogos"
+  },
+  "slots": {
+    "free": "Vaga livre",
+    "auto": "Automática",
+    "picked": "Escolhida"
+  },
+  "menu": {
+    "title": "Rotação",
+    "full": "Sem vagas",
+    "remove": "Remover"
+  },
+  "manage": {
+    "title": "Rotação",
+    "subtitle": "As escolhas vêm primeiro. Cada vaga livre recebe os jogos mais recentes.",
+    "pickedCount": "{{count}} de {{total}} escolhidos",
+    "pickerHint": "{{count}} de {{total}} escolhidos · guardado ao escolher"
+  },
+  "gaming": {
+    "manage": "Editar a rotação",
+    "pickerHint": "{{count}} de {{total}} escolhidos · o resto é automático",
+    "manageSubtitle": "Abra uma faixa para escolher os jogos.",
+    "chooseGames": "Escolher jogos",
+    "emptyHint": "Aqui aparecem os jogos em curso, aqueles a que sempre se volta e os próximos. Com Menu, escolha à mão."
+  },
+  "toasts": {
+    "picked": {
+      "active": "{{title}} está em Ativos",
+      "mains": "{{title}} está em Principais",
+      "next": "{{title}} está em Próximos"
+    },
+    "removed": "{{title}} saiu da rotação",
+    "full": {
+      "active": "Sem vagas em Ativos. Remova um jogo primeiro.",
+      "mains": "Sem vagas em Principais. Remova um jogo primeiro.",
+      "next": "Sem vagas em Próximos. Remova um jogo primeiro."
+    },
+    "failed": "Não foi possível atualizar a rotação."
+  },
+  "emptyState": {
+    "title": "A rotação está vazia",
+    "description": "Os jogos em Jogando, Sem fim, Para jogar ou Desejado aparecem aqui sozinhos. Clique com o botão direito em qualquer jogo para adicionar à mão."
+  }
+}

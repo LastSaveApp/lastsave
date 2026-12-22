@@ -44,7 +44,8 @@
       "started": "Empezado",
       "finished": "Terminado",
       "impression": "Impresión",
-      "comment": "Comentario"
+      "comment": "Comentario",
+      "completion": "Tipo de completado"
     },
     "placeholders": {
       "hours": "p. ej. 12,5",
@@ -75,6 +76,12 @@
     "success": {
       "saved": "¡Entrada guardada!",
       "updated": "¡Entrada actualizada!"
+    },
+    "completion": {
+      "suggested_one": "Tienes su único logro",
+      "suggested_many": "Los {{count}} logros desbloqueados",
+      "suggested_other": "Los {{count}} logros desbloqueados",
+      "platinum": "Todos los trofeos, el platino incluido"
     }
   },
   "sessionModal": {

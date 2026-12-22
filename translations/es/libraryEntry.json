@@ -47,7 +47,6 @@
     "available_one": "{{count}} disponible",
     "available_many": "{{count}} disponibles",
     "available_other": "{{count}} disponibles",
-    "selectedOfTotal": "{{selected}} de {{total}} seleccionados",
     "allDlcs": "Todos los DLC",
     "allExpansions": "Todas las expansiones",
     "hide": "Ocultar",
@@ -56,7 +55,9 @@
     "showMore_many": "Mostrar más (+{{count}} elementos)",
     "showMore_other": "Mostrar más (+{{count}} elementos)",
     "showLess": "Mostrar menos",
-    "alreadyAttached": "Ya está vinculado a este juego"
+    "alreadyAttached": "Ya está vinculado a este juego",
+    "addedOfTotal": "{{selected}} de {{total}} añadidos",
+    "appliedOnSave": "{{selected}} de {{total}} seleccionados · se aplica al guardar"
   },
   "add": {
     "title": "Añadir a la biblioteca",
@@ -100,7 +101,7 @@
   "attachedContentFallback": "Contenido adicional",
   "lookup": {
     "searchTooltip": "Busca en los accesos directos y las carpetas de instalación habituales de este PC para rellenar los datos del juego.",
-    "searchGame": "Buscar juego",
+    "searchGame": "Buscar",
     "stopAria": "Detener la búsqueda en Windows",
     "stop": "Detener",
     "configureFolders": "Configurar las carpetas de búsqueda de Windows",
@@ -329,6 +330,92 @@
       "browseCount_one": "Ver {{count, number}} mod",
       "browseCount_many": "Ver {{count, number}} mods",
       "browseCount_other": "Ver {{count, number}} mods"
+    },
+    "kept_one": "{{count}} guardado",
+    "kept_many": "{{count}} guardados",
+    "kept_other": "{{count}} guardados",
+    "keptOfAvailable_one": "{{count}} guardado · {{available, number}} disponibles",
+    "keptOfAvailable_many": "{{count}} guardados · {{available, number}} disponibles",
+    "keptOfAvailable_other": "{{count}} guardados · {{available, number}} disponibles",
+    "noneKept": "Esta entrada todavía no guarda mods."
+  },
+  "stores": {
+    "finding": "Buscando…",
+    "achievements": "{{unlocked}}/{{total}}",
+    "nothingFound": "No está en tus tiendas.",
+    "misses": {
+      "disconnected": "{{store}} sin conectar",
+      "expired": "{{store}}: vuelve a conectar",
+      "failed": "{{store}} no respondió"
+    },
+    "errors": {
+      "lookupFailed": "No se pudo buscar en tus tiendas.",
+      "linkFailed": "El juego se guardó, pero no se pudieron vincular sus tiendas."
+    },
+    "metrics": {
+      "hours": "Horas",
+      "achievements": "Logros",
+      "lastPlayed": "Última vez jugado"
+    },
+    "sync": {
+      "open": "Sincronizar",
+      "dialogTitle": "Sincronizar con tus tiendas",
+      "from": "Sincronizar desde",
+      "refresh": "Buscar de nuevo en tus tiendas",
+      "totalChange": "Total {{from}} → {{to}}"
+    },
+    "accounts": {
+      "title": "Tus cuentas de tiendas",
+      "expired": "Sesión caducada"
+    },
+    "settings": {
+      "title": "Ajustes de búsqueda y sincronización",
+      "description": "Dónde busca LastSave este juego: carpetas extra en este PC y tus cuentas de tiendas."
+    },
+    "line": {
+      "playthrough": "Las {{hours}} de {{store}} · guardadas como su propia partida",
+      "add": "Las {{hours}} de {{store}} · sumadas a las de {{home}}",
+      "ignore": "Las {{hours}} de {{store}} · sin contar"
+    },
+    "hint": {
+      "disconnected": "{{store}} no está conectada: sus horas y logros no se sincronizan.",
+      "expired": "Tu sesión de {{store}} caducó: sus horas y logros no se sincronizan.",
+      "settings": "Ajustes"
+    },
+    "launcher": {
+      "inYourStores": "En tus tiendas",
+      "other": "Otros launchers",
+      "inLibrary": "· en tu biblioteca de {{store}}",
+      "inLibraryHours": "· en tu biblioteca de {{store}} · {{hours}}",
+      "placeholder": "Elige un launcher"
+    },
+    "hours": {
+      "playthrough": "Guardar las horas de {{store}} como su propia partida",
+      "add": "Sumar las horas de {{store}} a las de {{home}}",
+      "ignore": "Contar solo las horas de {{home}}",
+      "theGame": "este juego",
+      "manyPlaythrough": "Guardar las horas de cada tienda como su propia partida",
+      "manyAdd": "Sumar las horas de las otras tiendas a las de {{home}}"
     }
+  },
+  "storeHours": {
+    "now": "Ahora",
+    "headingOne": "Horas en {{store}}",
+    "headingMany": "Horas en las otras tiendas",
+    "formula": {
+      "part": "{{store}} <b>{{hours}}</b>",
+      "runPart": "Partida de {{store}} <b>{{hours}}</b>",
+      "inAll": "{{hours}} en total",
+      "leftOut": "{{store}} {{hours}} sin contar",
+      "leftOutNoHours": "{{store}} sin contar"
+    }
+  },
+  "connections": {
+    "connected": "Conectado",
+    "expired": "Caducada",
+    "disconnected": "Sin conectar",
+    "unavailable": "No en esta versión",
+    "connect": "Conectar",
+    "reconnect": "Reconectar"
   }
 }

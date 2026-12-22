@@ -3,7 +3,7 @@
   "lanes": {
     "active": {
       "name": "Na bieżąco",
-      "description": "To, w co teraz grasz. Wolne miejsca zajmą ostatnio grane gry ze statusem „W trakcie”."
+      "description": "To, w co teraz grasz. Wolne miejsca zajmą ostatnie gry ze statusem „W trakcie”."
     },
     "mains": {
       "name": "Nieśmiertelne",
@@ -19,6 +19,11 @@
   "actions": {
     "manage": "Zarządzaj",
     "remove": "Usuń {{title}} z obiegu",
+    "chooseGame": {
+      "active": "Wybierz grą do \"Na bieżąco\"",
+      "mains": "Wybierz grę do \"Nieśmiertelne\"",
+      "next": "Wybierz grę do \"Następne\""
+    },
     "add": "Dodaj gry"
   },
   "slots": {

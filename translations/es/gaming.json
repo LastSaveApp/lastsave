@@ -32,7 +32,7 @@
   },
   "memories": {
     "title": "Recuerdos",
-    "empty": "Aquí aparecen las capturas, clips y notas que anotas mientras juegas.",
+    "empty": "Aquí aparecen las capturas, clips y entradas que anotas mientras juegas.",
     "video": "Video"
   },
   "library": {
@@ -203,7 +203,9 @@
     "done": "Listo",
     "clear": "Borrar todo",
     "shift": "Shift",
-    "save": "Guardar"
+    "save": "Guardar",
+    "newLine": "Línea nueva",
+    "caret": "Mover cursor"
   },
   "notices": {
     "updated": "LastSave {{version}} está instalado",
@@ -234,6 +236,14 @@
     "moreJourneys_one": "y {{count}} misión más",
     "moreJourneys_many": "y {{count}} misiones más",
     "moreJourneys_other": "y {{count}} misiones más",
+    "playthroughs": "Partidas",
+    "morePlaythroughs_one": "y {{count}} partida más",
+    "morePlaythroughs_many": "y {{count}} partidas más",
+    "morePlaythroughs_other": "y {{count}} partidas más",
+    "moreMilestones": "+{{count}}",
+    "moreMilestonesLabel_one": "{{count}} tipo de hito más",
+    "moreMilestonesLabel_many": "{{count}} tipos de hito más",
+    "moreMilestonesLabel_other": "{{count}} tipos de hito más",
     "none": "—",
     "never": "Nunca",
     "stats": {
@@ -267,7 +277,7 @@
     },
     "actions": {
       "status": "Estado",
-      "note": "Diario",
+      "note": "Anotar",
       "shelves": "Estanterías",
       "more": "Más"
     },
@@ -288,7 +298,8 @@
     "clearImpression": "Quitar impresión",
     "saved": "Estado cambiado a {{status}}",
     "failed": "No se pudo guardar el estado",
-    "discardTitle": "¿Descartar estos cambios?"
+    "discardTitle": "¿Descartar estos cambios?",
+    "completion": "Tipo de completado"
   },
   "shelvesSheet": {
     "toggle": "Añadir o quitar",
@@ -317,8 +328,38 @@
     "title": "Nueva entrada de diario",
     "context": "{{game}} · Hoy",
     "placeholder": "¿Qué pasó?",
+    "entry": "Entrada",
+    "save": "Guardar entrada",
     "saved": "Entrada de diario guardada",
     "failed": "No se pudo guardar la entrada de diario"
+  },
+  "logSheet": {
+    "title": "Anotar",
+    "milestone": "Hito",
+    "milestoneHint": "Un jefe, un final, algo que vale la pena marcar",
+    "journal": "Entrada de diario",
+    "journalHint": "Escribe lo que pasó",
+    "session": "Sesión",
+    "sessionHint": "Tiempo que jugaste sin el cronómetro"
+  },
+  "milestoneSheet": {
+    "title": "Nuevo hito",
+    "type": "Tipo",
+    "typePicker": "Tipo de hito",
+    "titleField": "Título",
+    "titlePlaceholder": "¿Qué lograste?",
+    "description": "Descripción",
+    "addDescription": "Añade una descripción…",
+    "descriptionPlaceholder": "¿Por qué vale la pena recordarlo?",
+    "save": "Guardar hito",
+    "saved": "Hito guardado",
+    "failed": "No se pudo guardar el hito"
+  },
+  "sessionLog": {
+    "title": "Nueva sesión",
+    "save": "Guardar sesión",
+    "saved": "Sesión guardada",
+    "failed": "No se pudo guardar la sesión"
   },
   "chord": {
     "hold": "Mantén"
@@ -372,7 +413,6 @@
     "clipsChange": "Cambiar",
     "clipsSetUp": "Configurar",
     "log": "Anotar",
-    "newLog": "Nueva entrada",
     "backToGame": "Volver al juego",
     "keepPlaying": "Seguir jugando",
     "thisSession_one": "Esta sesión · {{count}}",
@@ -440,18 +480,31 @@
     "shelves": "Estanterías",
     "shelvesHint": "Añádelo a una estantería o quítalo de una",
     "journeys": "Misiones",
-    "journeysHint": "Añádelo a una misión o quítalo de una"
+    "journeysHint": "Añádelo a una misión o quítalo de una",
+    "playthroughs": "Partidas",
+    "playthroughsHint": "Muestra una, empieza otra, renombra o borra"
   },
   "reviewSheet": {
     "title": "Reseña",
     "rating": "Puntaje",
     "outOf": "/ 10",
-    "stepHint": "← → de a 0,1",
+    "stepTenthDown": "−0,1",
+    "stepTenthUp": "+0,1",
     "stepDown": "−1",
     "stepUp": "+1",
     "body": "Reseña",
     "addBody": "Escribe unas palabras",
     "optional": "Opcional",
+    "pros": "Pros",
+    "cons": "Contras",
+    "addPro": "Añade un pro",
+    "addCon": "Añade una contra",
+    "writeOwn": "Escribe el tuyo",
+    "keyboard": "Teclado",
+    "quickPicks": "Rápidos",
+    "editPoint": "Editar",
+    "removePoint": "Quitar",
+    "pointPlaceholder": "Una línea corta",
     "bodyPlaceholder": "¿Qué se te quedó?",
     "save": "Guardar reseña",
     "saved": "Reseña guardada",
@@ -489,5 +542,33 @@
     "pickHint_many": "{{count}} juegos en el camino · los cambios se guardan al momento",
     "pickHint_other": "{{count}} juegos en el camino · los cambios se guardan al momento",
     "pickFailed": "No se pudo guardar. Inténtalo otra vez."
+  },
+  "playthroughs": {
+    "created": "Empezaste {{name}}",
+    "filter": {
+      "all": "Partidas"
+    },
+    "picker": {
+      "newHint": "Le pones nombre después"
+    },
+    "statusRow": {
+      "replay": "¿Nueva partida?"
+    },
+    "sheet": {
+      "show": "Mostrar",
+      "showName": "Mostrar {{name}}"
+    },
+    "manage": {
+      "pick": "¿Qué partida?",
+      "rename": "Renombrar",
+      "delete": "Borrar",
+      "renameTitle": "Renombrar partida",
+      "renamed": "Ahora se llama {{name}}",
+      "deleted": "{{name}} borrada",
+      "madeCurrent": "Las entradas nuevas van a {{name}}"
+    },
+    "newRun": {
+      "ideas": "Ideas: modo difícil, New Game+, 100%, speedrun, otro final"
+    }
   }
 }

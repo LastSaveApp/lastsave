@@ -22,28 +22,40 @@
     "paused": "Wstrzymana",
     "playing": "W trakcie",
     "resume": "Wznów sesję",
+    "queued": "Gra {{title}} zostanie uruchomiona gry zakończysz obsługę aktualnej sesji.",
     "starting": "Uruchamianie...",
+    "startingSession": "Uruchamianie sesji",
     "yourGame": "twoja gra",
     "menu": "Ustawienia sesji",
-    "playAndTrack": "Graj (uruchom i śledź)",
+    "playAndTrack": "Graj (uruchom grę i śledź)",
     "launchOnly": "Graj (bez śledzenia czasu)",
-    "timerOnly": "Uruchom tylko stoper",
+    "timerOnly": "Start (uruchom tylko stoper)",
     "launchGame": "Uruchom grę",
-    "launchGameHintOn": "Uruchamia i śledzi czas",
+    "launchGameHintOn": "Uruchamia grę i śledzi sesję.",
     "launchGameHintOnUntracked": "Tylko uruchamia",
     "launchGameHintOff": "Tylko stoper",
     "launchGameHintUnavailable": "Nie wskazano pliku",
     "launchGameHintNotOwned": "Nie masz jej.",
     "launchGameHintNotInstalled": "Nie zainstalowana",
     "launchGameHintMissing": "Nie znaleziono pliku",
+    "filesMissing": "Nie znaleziono na komputerze",
     "launchGameHintGloballyOff": "Wyłączone w ustawieniach",
     "trackGame": "Śledź czas gry",
-    "trackGameHintOn": "Mierzy czas sesji w grze",
+    "trackGameHintOn": "Mierzy czas sesji w grze.",
     "trackGameHintOff": "Bez mierzenia czasu",
     "trackGameHintUnavailable": "Nie wskazano pliku.",
-    "trackGameHintGloballyOff": "Wyłączone w ustawieniach"
+    "trackGameHintGloballyOff": "Wyłączone w ustawieniach",
+    "fullscreenHint": {
+      "title": "{{title}} ostatnio działała w trybie pełnoekranowym na wyłączność",
+      "description": "Nakładka nie była widoczna. Aby móc z niej korzystać, zmień tryb wyświetlania gry na bez ramek lub pełnoekranowy w oknie. LastSave śledzi sesję niezależnie od wybranego trybu.",
+      "dismiss": "Nie przypominaj dla tej gry"
+    },
+    "startFailed": "Nie udało się rozpocząć sesji."
   },
   "confirm": {
+    "replaceActive": {
+      "message": "LastSave śledzi {{active}}. Zakończ aktualną sesję, zapisz i rozpocznij {{next}}."
+    },
     "closeEmulator": {
       "title": "{{emulator}} jest obecnie otwarty",
       "message": "Aby uruchomić {{next}}, LastSave zamknie {{emulator}} i otworzy go ponownie z tą grą. Jeśli są w nim niezapisane zmiany, najpierw zapyta Cię o zgodę.",
@@ -54,33 +66,36 @@
     "playingMode": "Tryb gry",
     "trackingLine": "Śledzenie <target> {{title}} </target> · {{source}}",
     "source": {
+      "detected": "wykryta",
       "manual": "uruchomione ręcznie"
     },
     "liveSession": "Na żywo",
     "paused": "Wstrzymana",
+    "borderlessTitle": "Nakładka nie może być wyświetlona na obrazie z gry.",
+    "borderlessBody": "Gra działa w natywnym trybie pełnoekranowym. LastSave nadal śledzi sesję w tle. Aby korzystać z nakładki, zmień tryb wyświetlania gry na bez ramek lub pełnoekranowy w oknie. Skróty klawiszowe i to okno nadal działają.",
     "actions": {
       "pause": "Wstrzymaj",
       "resume": "Wznów",
       "stop": "Zakończ",
-      "addLog": "Dodaj wpis",
       "screenshot": "Zrzut ekranu",
       "clip": "Klip",
       "record": "Nagraj",
       "stopRecording": "Zatrzymaj nagrywanie"
     },
     "thisSession": {
+      "title": "Aktualna sesja",
       "empty": "Wpisy i zrzuty ekranu, które wykonasz podczas grania, pokażą się tutaj."
     },
     "overlay": {
-      "title": "Interfejs",
+      "title": "Nakładka",
       "compact": "Kompaktowy",
       "expanded": "Rozszerzony",
       "hidden": "Ukryty",
       "resetPosition": "Zresetuj pozycję",
       "shortcuts": {
-        "overlay": "Pokaż / minimalizuj interfejs",
+        "overlay": "Pokaż / minimalizuj nakładkę",
         "focus": "Tryb skupienia",
-        "hide": "Ukryj / pokaż interfejs",
+        "hide": "Ukryj / pokaż nakładkę",
         "screenshot": "Zrzut ekranu",
         "quickJournal": "Dodaj wpis",
         "pause": "Wstrzymaj / wznów",
@@ -120,7 +135,7 @@
     },
     "clipNoFileNvidia": {
       "title": "Nie zapisano żadnego klipu",
-      "body": "Nakładka NVIDIA nie zapisała pliku. Włącz funkcję «Natychmiastowa powtórka» w nakładce NVIDIA (Alt+Z), a następnie spróbuj ponownie."
+      "body": "Nakładka NVIDIA nie zapisała pliku. Włącz funkcję «Natychmiastowa powtórka» w nakładce NVIDIA [Alt+Z], a następnie spróbuj ponownie."
     }
   },
   "modeHost": {
@@ -138,7 +153,7 @@
     "note": "Notatka",
     "noteOptional": "(opcjonalnie)",
     "notePlaceholder": "Było coś wartego zapamiętanie podczas tej sesji?",
-    "discard": "Zniszcz",
+    "discard": "Odrzuć",
     "saving": "Zapisywanie...",
     "saveSession": "Zapisz sesję",
     "durationError": "Czas trwania sesji musi być wyższy niż zero.",
@@ -146,10 +161,11 @@
     "selectGameError": "Przed zapisaniem wybierz grę której dotyczy sesja.",
     "saveFailed": "Nie udało się zapisać sesji.",
     "saved": "Sesja zapisana.",
-    "confirmDiscardTitle": "Zniszczyć tą sesję?",
-    "confirmDiscardConfirm": "Zniszcz sesję",
+    "confirmDiscardTitle": "Odrzucić tę sesję?",
+    "confirmDiscardConfirm": "Odrzuć sesję",
     "confirmDiscardCancel": "Zachowaj",
     "helper": {
+      "fullscreenSilent": "Gra działała w trybie pełnoekranowym na wyłączność, dlatego nakładka nie mogła się wyświetlić. LastSave śledził sesję w tle.\n\nAby następnym razem korzystać z nakładki, wybierz w ustawieniach obrazu gry tryb bez ramek lub pełnoekranowy w oknie.",
       "editionOptions": "Wybierz grę lub dodatek z tej edycji, do którego przypisać tę sesję."
     }
   },
@@ -158,8 +174,8 @@
     "logged": "Zapisano {{duration}} sesji",
     "updateStatus": "Zaktualizuj status",
     "updateStatusHint": "Dostosuj status do postępu",
-    "achievement": "Osiągnięcie",
-    "achievementHint": "Zanotuj osiągnięcie podczas tej sesji",
+    "achievement": "Wydarzenie",
+    "achievementHint": "Zanotuj wydarzenie podczas tej sesji",
     "addJournal": "Dodaj wpis do dziennika",
     "addJournalHint": "Zapisz wspomnienie lub notatkę z tej sesji.",
     "noThanks": "Nie, dziękuję"
@@ -171,18 +187,16 @@
     "resume": "Wznów",
     "pause": "Wstrzymaj",
     "stop": "Stop",
-    "log": "Wpis",
     "screenshot": "Zrzut",
     "dragHint": "Przeciągnij",
     "note": {
-      "placeholder": "Krótka notatka...",
-      "hint": "Enter zapisuje · Esc anuluje",
-      "save": "Zapisz"
+      "placeholder": "Krótka notatka..."
     },
     "clip": "Klip",
     "record": "Nagraj",
     "stopRecording": "Zatrzymaj nagrywanie",
-    "hideOverlay": "Ukryj interfejs",
+    "compactHint": "Otwórz nakładkę za pomocą <shortcut> {{shortcut}} </shortcut>",
+    "hideOverlay": "Ukryj nakładkę",
     "recording": "Nagraj",
     "screenshotLong": "Zrzut ekranu",
     "clipLong": "Zapisz ostatnie 30 sek.",
@@ -202,6 +216,7 @@
   "captures": {
     "toast": {
       "screenshot": "Zrzut ekranu zapisany",
+      "clip": "Klip został zapisany",
       "note": "Notatka zapisana"
     },
     "strip": {
@@ -210,14 +225,16 @@
       "count_many": "{{count}} elementów",
       "count_other": "{{count}} elementu",
       "edit": "Edytuj",
-      "discard": "Zniszcz",
-      "discardConfirmTitle": "Zniszczyć ten zrzut?",
+      "discard": "Odrzuć",
+      "discardConfirmTitle": "Odrzucić ten materiał?",
       "discardConfirmMessage": "Znika teraz z tej listy i zostaje usunięty po zapisaniu sesji.",
-      "discardConfirm": "Zniszcz",
+      "discardConfirm": "Odrzuć",
       "view": "Otwórz"
     },
+    "discarded": "Materiał został odrzucony.",
     "chip": {
-      "journal": "Dziennik"
+      "journal": "Dziennik",
+      "achievement": "Wydarzenie"
     },
     "plan": {
       "title": {
@@ -227,21 +244,16 @@
       },
       "choices": {
         "journal": "Dziennik",
-        "achievement": "Osiągnięcie"
+        "achievement": "Wydarzenie"
       },
       "save": "Zachowaj",
-      "discard": "Zniszcz",
+      "discard": "Odrzuć",
       "achievementTitle": "Tytuł *"
-    },
-    "note": {
-      "title": "Notatka do tej sesji",
-      "placeholder": "Co się wydarzyło?",
-      "hint": "Zapisze w sesji jako wpis do dziennika.",
-      "save": "Dodaj wpis"
     }
   },
   "consolidation": {
     "kicker": "Sesja zakończona",
+    "nextUp": "W kolejce: {{title}}. Jej sesja rozpocznie się gdy zapiszesz lub odrzucisz aktualną sesję.",
     "items": {
       "title": "Zebrane podczas sesji",
       "empty": "Podczas tej sesji nic nie zostało zarejestrowane.",
@@ -253,8 +265,9 @@
     "saved_few": "Sesja została zapisana z {{count}} elementami.",
     "saved_many": "Sesja została zapisana z {{count}} elementami.",
     "saved_other": "Sesja została zapisana z {{count}} elementami.",
-    "confirmDiscardMessage": "Czas gry będzie usunięty. Wszystko zebrane podczas tej sesji pozostaje na dysku, ale nie będzie nigdzie przypisane.",
+    "confirmDiscardMessage": "Czas i wpisy z tej sesji zostaną usunięte. Materiały (zrzuty, klipy, nagrania) zrobione podczas tej sesji pozostaną na dysku, ale nie będą nigdzie przypisane.",
     "toBeLogged": "do zapisania",
+    "close": "Zamknij i zapisz",
     "tally": {
       "screenshots_one": "{{count}} zrzut ekranu",
       "screenshots_few": "{{count}} zrzuty ekranu",
@@ -268,10 +281,15 @@
       "notes_few": "{{count}} notatki",
       "notes_many": "{{count}} notatek",
       "notes_other": "{{count}} notatki",
+      "achievementBadge": "{{label}} : {{count}}",
       "journals_one": "{{count}} wpis do dziennika",
       "journals_few": "{{count}} wpisy do dziennika",
       "journals_many": "{{count}} wpisów do dziennika",
-      "journals_other": "{{count}} wpisu do dziennika"
+      "journals_other": "{{count}} wpisu do dziennika",
+      "achievements_one": "{{count}} wydarzenie",
+      "achievements_few": "{{count}} wydarzenia",
+      "achievements_many": "{{count}} wydarzeń",
+      "achievements_other": "{{count}} wydarzenia"
     }
   },
   "clips": {
@@ -283,7 +301,27 @@
     "unavailable": {
       "noRecorder": "Nie znaleziono rejestratora klipów. Włącz Pasek gry Xbox lub nakładkę NVIDIA, żeby nagrywać stąd."
     },
+    "failed": {
+      "clip": "W klipie nic się nie zapisało. Twój rejestrator może wymagać włączenia odpowiedniej opcji",
+      "record": "Rejestrator nie zapisał nagrania. Sprawdź czy rejestrator jest włączony.",
+      "both": "Nie zapisał się klip ani nagranie. Sprawdź czy rejestrator jest włączony.",
+      "check": "Sprawdź"
+    },
     "setUp": "Ustaw",
+    "pending": {
+      "clip": "Zapisywanie ostatnich sekund...",
+      "record": "Rozpoczynanie nagrywania...",
+      "test-clip": "Sprawdzanie klipu...",
+      "test-record": "Sprawdzanie nagrania..."
+    },
+    "notice": {
+      "recorderNoFile": "Rejestrator nie zapisał klipu. Sprawdź to w nakładce.",
+      "recorderNoRecording": "Rejestrator niczego nie nagrał. Sprawdź to w nakładce.",
+      "fullscreenBlocked": "Tryb pełnoekranowy na wyłączność przysłania nakładkę LastSave. Ustaw grę na tryb bez ramek żeby była widoczna.",
+      "recorderUnavailable": "Rejestrator nie odpowiada w tej chwili.",
+      "clipBecameScreenshot": "Żaden rejestrator nie zapisał klipu, dlatego zapisano zrzut ekranu z tej chwili.",
+      "clipKeptScreenshot": "Klip nie został zapisany. Zamiast niego zrobiono zrzut ekranu. "
+    },
     "changeRecorder": "Zmień",
     "recorderLabel": "Rejestrowanie klipów:"
   },
@@ -297,6 +335,7 @@
     },
     "detection": {
       "checking": "Wyszukiwanie rejestratora...",
+      "found": "Gotowy do użytku {{recorder}}.",
       "none": "Nie znaleziono rejestratorów na tym komputerze"
     },
     "howTo": {
@@ -306,7 +345,7 @@
         "record": "Nagranie: po włączeniu nagrywania przez Game Bar"
       },
       "nvidia": {
-        "clip": "Klip: otwórz nakładkę NVIDIA (Alt+Z) i włącz «Natychmiastową powtórkę»."
+        "clip": "Klip: otwórz nakładkę NVIDIA [Alt+Z] i włącz «Natychmiastową powtórkę»."
       }
     },
     "testStep": "Sprawdź, czy działa",
@@ -317,6 +356,7 @@
     "testsCleanUpInGame": "Gra zostanie wyświetlona na pierwszym planie na kilka sekund, aby umożliwić rejestratorowi nagranie obrazu. Następnie powrócisz do tego panelu. Plik zostanie od razu usunięty.",
     "testsNeedGame": "Test wymaga uruchomionej gry, dlatego odbywa się podczas rozgrywki. Naciśnij «Klip» lub «Nagrywaj» na nakładce - pierwsze naciśnięcie będzie testem. Jeśli nic się nie zapisze, nakładka poinformuje cię o tym i wrócisz tutaj.",
     "fix": {
+      "folder": "Sprawdź czy katalog na ujęcia został dodany w «Ustawienia» -> «Zrzuty ekranu i klipy».",
       "openWindows": "Otwórz ustawienia Ujęć systemu Windows",
       "openRecorder": "Otwórz {{recorder}}"
     },
@@ -333,6 +373,13 @@
       "previousSessions": "Poprzednie sesje"
     },
     "searchPlaceholder": "Wyszukaj",
-    "empty": "Brak poprzednich sesji. Ta która trwa teraz będzie widoczna tutaj następnym razem."
+    "found_one": "{{count}} znaleziona",
+    "found_few": "{{count}} znalezione",
+    "found_many": "{{count}} znalezionych",
+    "found_other": "{{count}} znalezione",
+    "nothingFound": "Nic z twoich poprzednich sesji nie odpowiada \"{{query}}\".",
+    "empty": "Brak poprzednich sesji. Ta która trwa teraz będzie widoczna tutaj następnym razem.",
+    "session": "Sesja",
+    "searchQuery": "\"{{query}}\""
   }
 }

@@ -1,0 +1,890 @@
+{
+  "button": {
+    "open": "Ajuda",
+    "guideProgress": "Ajuda · Primeiros passos, {{current}} de {{total}} feitos",
+    "openNew": "Ajuda · há novidades para ver"
+  },
+  "dialog": {
+    "title": "Ajuda",
+    "search": {
+      "placeholder": "Pesquisar na ajuda",
+      "clear": "Limpar pesquisa",
+      "results": "Resultados",
+      "empty": "Ainda nada sobre “{{query}}”."
+    },
+    "sectionCount": "{{learned}}/{{total}}",
+    "sectionLearned": "{{learned}} de {{total}} aprendidos",
+    "tipsSwitch": "Mostrar dicas automaticamente",
+    "newTag": "Novo"
+  },
+  "sections": {
+    "guide": "Primeiros passos",
+    "library": "A biblioteca",
+    "organize": "Estados e quadro",
+    "shelves": "Estantes",
+    "journeys": "Missões",
+    "rotation": "A rotação",
+    "art": "Arte dos jogos",
+    "logs": "Anotações e memórias",
+    "notebook": "Caderno",
+    "achievements": "Conquistas",
+    "playing": "Jogar",
+    "captures": "Clipes e atalhos",
+    "gameMode": "Modo Jogo",
+    "explore": "Explorar",
+    "emulators": "Emuladores",
+    "data": "Dados e suporte"
+  },
+  "kinds": {
+    "clip": "Clipe",
+    "showMe": "Mostrar",
+    "read": "Ler",
+    "practice": "Experimentar"
+  },
+  "status": {
+    "done": "Aprendido",
+    "known": "Marcado como conhecido",
+    "todo": "Ainda não"
+  },
+  "actions": {
+    "showMe": "Mostrar no LastSave",
+    "doIt": "Mostrar",
+    "markKnown": "Marcar como conhecido",
+    "practice": "Experimentar num jogo",
+    "tryIt": "Experimentar"
+  },
+  "guide": {
+    "progress": "{{current}} de {{total}} feitos",
+    "complete": "Tudo feito",
+    "subtitle": "O básico, na ordem em que aparece.",
+    "tagline": "Uns dez minutos, quando quiser",
+    "fraction": "{{current}}/{{total}}",
+    "fold": "Recolher",
+    "hide": "Ocultar o guia",
+    "show": "Mostrar o guia",
+    "openHelp": "Abrir a Ajuda",
+    "completeTitle": "Já sabe o básico",
+    "completeBody": "O resto mora na Ajuda, o ? ao lado das notificações.",
+    "objectives": {
+      "bringGames": "Importe os jogos deste PC, ou da Steam, Epic, Xbox e GOG. Tudo acontece em segundo plano.",
+      "buildShelf": "Enquanto os jogos chegam, crie uma estante e junte alguns que combinam: com quem joga, ou o clima de cada um.",
+      "whatPlaying": "Abra o quadro da estante e mova para Jogando um jogo destes dias.",
+      "story": "Abra um jogo e escreva uma linha no diário. A mudança no quadro já está lá.",
+      "pressStart": "Inicie um jogo pelo LastSave. O overlay mostra o resto.",
+      "saveSession": "Feche o jogo no fim e guarde a sessão.",
+      "meetLibrary": "Encontre os jogos e depois conheça o Quadro e o Painel."
+    }
+  },
+  "welcome": {
+    "kicker": "Boas-vindas ao LastSave",
+    "title": "Que bom que chegou",
+    "titleNamed": "Que bom que chegou, {{name}}",
+    "points": {
+      "import": {
+        "title": "Todas as bibliotecas num só lugar",
+        "body": "Este PC, Steam, Epic, Xbox e GOG, juntos."
+      },
+      "track": {
+        "title": "Saber o que está jogando",
+        "body": "Jogando, em pausa e o que vem a seguir, num só quadro."
+      },
+      "remember": {
+        "title": "Lembrar cada partida",
+        "body": "Sessões, diários e capturas."
+      }
+    },
+    "getStarted": "Começar",
+    "hint": "Um guia curto espera no canto inferior esquerdo.",
+    "close": "Fechar"
+  },
+  "coach": {
+    "chapter": "Primeiros passos · {{current}} de {{total}}",
+    "showMe": "Mostrar",
+    "firstTime": "Primeira vez aqui",
+    "notNow": "Agora não",
+    "stop": "Parar",
+    "close": "Fechar",
+    "ack": "Entendi",
+    "skip": "Pular",
+    "waiting": "Em espera",
+    "pressHint": "Clique no botão destacado para continuar",
+    "shortcut": {
+      "open": "Abrir",
+      "switch": "Mudar para lá"
+    },
+    "missingTitle": "Isto não está à vista agora",
+    "missingBody": "Há algo por cima, ou ainda não está disponível. Tente de novo pela Ajuda quando quiser.",
+    "stepOf": "Passo {{current}} de {{total}}",
+    "done": "Pronto. Muito bem.",
+    "whatsNew": "Novidades"
+  },
+  "quest": {
+    "fraction": "{{current}}/{{total}}",
+    "title": "Primeira sessão · {{current}} de {{total}}",
+    "close": "Fechar",
+    "footer": "No fim, é só fechar o jogo. O LastSave guarda a sessão sozinho.",
+    "complete": {
+      "kicker": "Primeira sessão · 3 de 3",
+      "title": "Tudo pronto",
+      "body": "Jogue como sempre: notas, capturas e clipes ficam a um atalho de distância, e fechar o jogo encerra a sessão.",
+      "play": "Vamos jogar"
+    },
+    "steps": {
+      "overlay": "Abrir o overlay",
+      "screenshot": "Fazer uma captura",
+      "focus": "Testar o modo foco"
+    }
+  },
+  "tours": {
+    "importGames": {
+      "open": {
+        "title": "Traga os jogos",
+        "body": "Importar jogos encontra o que está neste PC e nas bibliotecas da Steam, Epic, Xbox e GOG. Escolha as fontes e o LastSave faz o resto em segundo plano."
+      }
+    },
+    "addGame": {
+      "open": {
+        "title": "Adicionar um jogo",
+        "body": "Para um jogo que não está instalado, ou que uma importação deixou passar. Clique em Adicionar jogo."
+      },
+      "search": {
+        "title": "Pesquise e escolha um estado",
+        "body": "Escreva o nome, escolha o resultado certo, decida onde fica (Jogando, Para jogar…) e adicione."
+      }
+    },
+    "moveToPlaying": {
+      "shelf": {
+        "title": "Abra a estante",
+        "body": "Abra a que acabou de criar: na barra lateral, em Estantes, ou pelo cartão dela na página Estantes."
+      },
+      "view": {
+        "title": "Abra o quadro",
+        "body": "Clique em Vista para mudar a forma como estes jogos aparecem."
+      },
+      "board": {
+        "title": "Mude para Quadro",
+        "body": "O quadro mostra os jogos em colunas por estado, como um backlog que dá para arrastar."
+      },
+      "drag": {
+        "title": "O que anda jogando?",
+        "body": "Arraste para Jogando um jogo destes dias. Em pausa é para jogos parados, Jogado para os que jogou sem terminar, e Sem fim para os que nunca acabam de verdade, como Valorant ou WoW."
+      }
+    },
+    "createShelf": {
+      "nav": {
+        "title": "As estantes moram aqui",
+        "body": "As estantes têm o próprio lugar na barra lateral. Clique em Estantes."
+      },
+      "open": {
+        "title": "Crie uma estante",
+        "body": "As estantes são coleções próprias, e uma boa forma de passar o tempo enquanto os jogos chegam. Clique em Adicionar estante."
+      },
+      "ideas": {
+        "title": "Do jeito que quiser",
+        "body": "Comece por uma ideia, ou escolha nome, ícone e cor."
+      },
+      "games": {
+        "title": "Adicione os jogos",
+        "body": "Escolha os jogos que fazem parte dela. Alguns bastam; dá para adicionar mais quando quiser."
+      },
+      "create": {
+        "title": "É só criar",
+        "body": "Clique em Criar estante e pronto."
+      }
+    },
+    "writeJournal": {
+      "game": {
+        "title": "Abra um jogo",
+        "body": "Clique num jogo para abrir a página dele, com a história inteira."
+      },
+      "launcher": {
+        "title": "Ou vá direto",
+        "body": "De qualquer página, Ctrl+K ou esta barra levam a qualquer jogo: escreva o nome e Enter abre o jogo."
+      },
+      "activity": {
+        "title": "Cada jogo guarda uma história",
+        "body": "Esta é a atividade do jogo. Mudanças de estado, sessões e notas chegam aqui, da mais nova à mais antiga."
+      },
+      "addLog": {
+        "title": "Acrescente algo",
+        "body": "Clique em Anotar para escrever alguma coisa."
+      },
+      "journal": {
+        "title": "Escreva uma entrada de diário",
+        "body": "Escolha Entrada de diário e escreva uma ou duas linhas: onde está, o que acabou de acontecer. Depois guarde."
+      }
+    },
+    "launchGame": {
+      "game": {
+        "title": "Escolha um jogo",
+        "body": "Os jogos começam na própria página, para o LastSave saber o que está jogando. Clique neste para abri-lo."
+      },
+      "play": {
+        "title": "Clique em Jogar",
+        "body": "Inicie o jogo daqui e o LastSave acompanha a sessão sozinho. Deixe o jogo em tela cheia sem bordas ou em janela para o overlay aparecer."
+      }
+    },
+    "wrapUp": {
+      "captures": {
+        "title": "A sessão, resumida",
+        "body": "Tudo o que capturou enquanto jogava está aqui. Clique numa captura para guardá-la como entrada de diário ou marco."
+      },
+      "save": {
+        "title": "Guarde",
+        "body": "Confira o tempo e a nota, depois guarde. A sessão vai para a atividade do jogo."
+      }
+    },
+    "explore": {
+      "nav": {
+        "title": "Explorar",
+        "body": "Lançamentos, o que vem por aí e os melhores jogos por gênero e ano."
+      }
+    },
+    "helpButton": {
+      "button": {
+        "title": "A Ajuda está sempre aqui",
+        "body": "Guias curtos para cada parte do LastSave, com um botão que mostra onde fica cada coisa."
+      }
+    },
+    "changeArt": {
+      "manage": {
+        "title": "Mudar a arte de um jogo",
+        "body": "Abra Opções, a engrenagem ao lado de Anotar."
+      },
+      "art": {
+        "title": "Escolha Arte",
+        "body": "A arte é o banner atrás do jogo e o logo no lugar do nome."
+      },
+      "choose": {
+        "title": "Banner e logo, cada um por si",
+        "body": "Padrão segue os Ajustes. Escolha SteamGridDB, a arte do catálogo ou o nome em texto, ou clique em Escolher… para ver todas as imagens que existem. Guardar fixa a escolha para este jogo."
+      }
+    },
+    "gameModeButton": {
+      "button": {
+        "title": "Modo Jogo",
+        "body": "A biblioteca para o sofá, feita para o controle. Clique aqui, ou use o atalho de qualquer lugar, mesmo com um jogo aberto. Ao conectar um controle, ele acende."
+      }
+    },
+    "createJourney": {
+      "nav": {
+        "title": "As missões moram aqui",
+        "body": "As missões têm o próprio lugar na barra lateral. Clique em Missões."
+      },
+      "open": {
+        "title": "Comece uma missão",
+        "body": "Uma missão é um punhado de jogos com um propósito e um fim: todos os Zelda, os GOTY, o que ficou por terminar. Clique em Nova missão."
+      },
+      "name": {
+        "title": "Dê um nome",
+        "body": "Dê um nome e, se quiser, um porquê. O objetivo diz quando um jogo conta: Concluir todos ou Jogar todos."
+      },
+      "games": {
+        "title": "Escolha os jogos",
+        "body": "Traga os jogos de uma estante, de uma saga ou dos GOTY, ou adicione um por um. Também podem entrar jogos que ainda não tem."
+      },
+      "create": {
+        "title": "É só criar",
+        "body": "Clique em Criar missão. Ela avança sozinha conforme joga: nada para marcar."
+      }
+    },
+    "libraryNew": {
+      "toolbar": {
+        "title": "Filtrar, Agrupar e Ordenar agora moram aqui",
+        "body": "Dentro da barra de pesquisa. Agrupar mostra o agrupamento em uso e Ordenar a ordem, e Filtrar também escolhe estantes."
+      },
+      "panel": {
+        "title": "Novo: a vista Painel",
+        "body": "Os jogos numa lista à esquerda e a página do jogo à direita, como um launcher. Mude para ela e dê uma olhada: Grade, Lista e Quadro continuam a um clique."
+      },
+      "panelView": {
+        "title": "Este é o Painel",
+        "body": "Escolha um jogo à esquerda e a página dele abre aqui mesmo. Gostou? Fique. Grade, Lista e Quadro continuam nestes ícones."
+      },
+      "launcher": {
+        "title": "Qualquer jogo, de qualquer lugar",
+        "body": "Use Ctrl+K e escreva umas letras. Enter abre a página do jogo, Ctrl+Enter inicia o jogo."
+      }
+    },
+    "meetLibrary": {
+      "toolbar": {
+        "title": "Encontre tudo",
+        "body": "Pesquise por nome, gênero ou estúdio, ou use Ctrl+K em qualquer página. Filtrar reduz a lista, Agrupar divide em seções e Ordenar põe tudo em ordem."
+      },
+      "board": {
+        "title": "Quadro: os estados em colunas",
+        "body": "Os jogos em colunas por estado, de Para jogar a Concluído, e é só arrastá-los de uma para outra. Mude para ele."
+      },
+      "panel": {
+        "title": "E o Painel, como um launcher",
+        "body": "Uma lista à esquerda e a página do jogo à direita. Mude para ele: Grade, Lista e Quadro ficam nestes ícones."
+      },
+      "panelView": {
+        "title": "Este é o Painel",
+        "body": "Escolha um jogo à esquerda e a página dele abre aqui mesmo. Grade, Lista e Quadro estão nestes ícones sempre que quiser."
+      }
+    },
+    "notebookGame": {
+      "card": {
+        "title": "Cada jogo tem um caderno",
+        "body": "Códigos, builds, a lista do que falta fazer antes de seguir. Abra uma nota aqui, ou escreva a primeira."
+      },
+      "page": {
+        "title": "Escreva como quiser",
+        "body": "Tudo se guarda enquanto se escreve. [] no início de uma linha cria uma tarefa, e # um título. Para pôr uma imagem, cole, arraste para cá ou use o botão de imagem da barra."
+      },
+      "list": {
+        "title": "Todas as notas",
+        "body": "Escolha aqui outra nota. O ⋯ de cada uma fixa-a no topo da lista. A nota que ficar aberta é a que aparece sobre o jogo."
+      },
+      "overGame": {
+        "title": "Agora, sobre o jogo",
+        "body": "É durante o jogo que ele faz diferença. Experimente com este jogo: três passos na tela, e nada fica guardado."
+      }
+    },
+    "playthroughsGame": {
+      "filter": {
+        "title": "As campanhas",
+        "body": "Todo jogo começa na primeira campanha, e tudo o que se anota vai para lá. Abra aqui para ver qual é a atual."
+      },
+      "menu": {
+        "title": "Um jogo, mais de uma vez",
+        "body": "Escolha uma para ver só as anotações dela, ou Todas as campanhas para ver tudo. Nova campanha começa outra: a partir daí, as sessões e as anotações vão para ela. Mudar o nome ou apagar… serve para o resto."
+      },
+      "panel": {
+        "title": "As campanhas num relance",
+        "body": "Quando há mais de uma, aparecem aqui com o estado e as horas. Clique numa para ver só as anotações dela."
+      }
+    }
+  },
+  "articles": {
+    "guide": {
+      "bringGames": {
+        "title": "Traga os jogos",
+        "body": "Comece importando os jogos deste PC e das bibliotecas da Steam, Epic, Xbox e GOG. Os jogos emulados podem vir depois. A importação continua em segundo plano, então dá para continuar enquanto ela trabalha."
+      },
+      "whatPlaying": {
+        "title": "O que anda jogando?",
+        "body": "O quadro mostra uma lista de jogos em colunas por estado. Abra o quadro na estante, onde a lista é curta, mova para Jogando os jogos destes dias, e o LastSave começa a parecer a semana de verdade."
+      },
+      "buildShelf": {
+        "title": "Monte uma estante",
+        "body": "As estantes são coleções próprias, como a estante de casa: com quem joga, quando, ou o clima de cada jogo. Crie uma enquanto os jogos chegam e junte alguns. Assim o próximo passo fica curto."
+      },
+      "story": {
+        "title": "Cada jogo tem uma história",
+        "body": "Cada jogo guarda a própria atividade: mudanças de estado, sessões, entradas de diário e marcos. Escreva uma linha e ela estará lá da próxima vez."
+      },
+      "pressStart": {
+        "title": "Hora do start",
+        "body": "Inicie um jogo pelo LastSave e a sessão é acompanhada sozinha. Durante o jogo, o overlay faz capturas e abre o caderno do jogo, sem sair dele."
+      },
+      "saveSession": {
+        "title": "Guarde a sessão",
+        "body": "Ao fechar o jogo, o LastSave resume a sessão: o tempo, as capturas e uma nota. Guarde e ela entra na atividade do jogo, pronto."
+      },
+      "meetLibrary": {
+        "title": "Conheça a biblioteca",
+        "body": "Os jogos em grade, em lista, num quadro por estado, ou num painel ao lado da página de cada jogo. Pesquise, filtre, agrupe e ordene numa só barra."
+      }
+    },
+    "library": {
+      "import": {
+        "title": "Importar os jogos",
+        "body": "Importar jogos procura jogos neste PC e nas bibliotecas da Steam, Epic, Xbox e GOG, e mostra a lista para rever antes de adicionar qualquer coisa.",
+        "step1": "Clique em Importar jogos na Biblioteca.",
+        "step2": "Escolha as fontes. Steam, Epic, Xbox e GOG pedem para iniciar sessão uma vez.",
+        "step3": "Reveja a lista e adicione. O resto continua em segundo plano."
+      },
+      "addGame": {
+        "title": "Adicionar um jogo à mão",
+        "body": "Qualquer jogo que exista no IGDB, instalado ou não. Pesquise, escolha e defina um estado. Se estiver neste PC, o LastSave pode associar o executável para o jogo iniciar daqui.",
+        "step1": "Clique em Adicionar jogo na Biblioteca.",
+        "step2": "Pesquise e escolha o resultado certo.",
+        "step3": "Escolha um estado e adicione."
+      },
+      "xbox": {
+        "title": "Trazer os jogos do Xbox",
+        "body": "Inicie sessão com a conta Microsoft e o LastSave traz os jogos jogados no Xbox, no PC, pelo Game Pass ou num console, com as horas. Jogos comprados mas nunca abertos não aparecem, porque o Xbox só compartilha o que foi jogado. Os jogos de console ficam como histórico: dá para anotá-los e cronometrá-los, mas iniciam no console.",
+        "step1": "Em Importar jogos, escolha Xbox em Mais fontes, ou conecte-o no perfil, em Contas conectadas.",
+        "step2": "Inicie sessão na página da própria Microsoft. As credenciais ficam só com a Microsoft.",
+        "step3": "Decida se inclui os jogos de console e a lista de desejos do Xbox, depois reveja e adicione."
+      },
+      "identify": {
+        "title": "Corrigir um jogo não reconhecido",
+        "body": "Às vezes uma importação não sabe que jogo é uma pasta. Esses ficam em espera na revisão, em vez de serem adivinhados.",
+        "step1": "Na revisão da importação, abra os jogos marcados como não identificados.",
+        "step2": "Pesquise o jogo certo, ou deixe-o de fora."
+      },
+      "checkNew": {
+        "title": "Procurar jogos novos",
+        "body": "Instalou algo novo? Procurar jogos novos olha outra vez e lista só o que mudou: jogos novos e jogos que já não estão neste PC. Também pode procurar sozinho uma vez por dia."
+      },
+      "views": {
+        "title": "Pesquisa, filtros e vistas",
+        "body": "A pesquisa encontra jogos por nome, gênero ou estúdio. Filtrar, Agrupar e Ordenar ficam dentro da barra de pesquisa: Filtrar reduz por estado, origem, estante e mais, Agrupar divide os jogos em seções que dá para recolher, e Ordenar põe tudo em ordem. Instalados, no início da linha de baixo, mostra só o que está neste PC. Defina alguns filtros e clique em Guardar filtro para mantê-los com um nome, na Biblioteca e em todas as estantes.",
+        "step1": "Grade mostra as capas, Lista os detalhes e Quadro os estados em colunas.",
+        "step2": "Painel lista os jogos à esquerda e abre a página de cada um à direita, como um launcher.",
+        "step3": "Os quatro ícones no fim da barra alternam entre elas. Cada estante lembra a própria vista."
+      },
+      "dlc": {
+        "title": "DLC e expansões",
+        "body": "As expansões ficam dentro do jogo base, e não como jogos à parte. As horas e as anotações delas contam para o jogo a que pertencem."
+      },
+      "whatsNew": {
+        "title": "Novidades na Biblioteca",
+        "body": "Filtrar, Agrupar e Ordenar passaram para dentro da barra de pesquisa, e Filtrar também escolhe estantes. Painel é uma vista nova: uma lista ao lado da página do jogo, como um launcher. E Ctrl+K encontra qualquer jogo de qualquer lugar."
+      },
+      "quickLauncher": {
+        "title": "Pesquisar ou jogar com Ctrl+K",
+        "body": "De qualquer página, Ctrl+K (ou a barra no topo da janela) encontra um jogo da biblioteca pelo nome ou pelas iniciais. Os jogos do catálogo do LastSave também aparecem, e o IGDB só é pesquisado quando se pede.",
+        "step1": "Use Ctrl+K e escreva umas letras.",
+        "step2": "Enter abre a página do jogo. Ctrl+Enter inicia o jogo."
+      }
+    },
+    "organize": {
+      "statuses": {
+        "title": "Estados",
+        "body": "Para jogar é o que vem a seguir, Jogando é agora, Em pausa é o que está parado, Concluído é o que acabou e Abandonado também vale. Jogado é para um jogo que se jogou e se largou sem terminar, e Sem fim para jogos que se jogam em vez de se terminarem, como MMOs, MOBAs ou Minecraft."
+      },
+      "board": {
+        "title": "O quadro",
+        "body": "O quadro mostra a biblioteca em colunas por estado. Arraste um jogo para outra coluna e o LastSave anota a mudança, com as horas.",
+        "step1": "Na Biblioteca, encontre os ícones de vista ao lado de Ordenar.",
+        "step2": "Escolha Quadro, o último.",
+        "step3": "Arraste um jogo para outra coluna."
+      },
+      "shelves": {
+        "title": "Criar uma estante",
+        "body": "Coleções próprias, como a estante de casa: quantas quiser, e um jogo pode estar em várias, até um que ainda não tem.",
+        "step1": "Vá a Estantes e clique em Adicionar estante.",
+        "step2": "Escolha uma ideia tirada da biblioteca, ou dê um nome à mão.",
+        "step3": "Adicione jogos, da biblioteca ou de qualquer lugar, e crie-a."
+      },
+      "bulk": {
+        "title": "Mudar muitos jogos de uma vez",
+        "body": "Selecione vários jogos na Biblioteca para mudar o estado, adicioná-los a uma estante ou marcá-los como desinstalados de uma só vez."
+      }
+    },
+    "shelves": {
+      "page": {
+        "title": "A página de uma estante",
+        "body": "Uma estante abre pela fachada: o que diz, os jogos e as horas, e uma barra com os estados deles. Por baixo está a Biblioteca de sempre, com pesquisa, filtros, vistas e o quadro, só para essa estante."
+      },
+      "pin": {
+        "title": "Fixar uma estante na barra lateral",
+        "body": "As estantes fixadas ficam na barra lateral, em Estantes, até seis. Também aparecem primeiro na página Estantes e no Modo Jogo.",
+        "step1": "Vá a Estantes.",
+        "step2": "Clique no alfinete no canto de uma estante. Clique de novo para desafixar."
+      },
+      "order": {
+        "title": "Pôr uma estante em ordem",
+        "body": "Uma estante mantém a ordem que lhe for dada: a página ordena por ela, e a colagem e a imagem seguem essa ordem. Na grade, clique com o botão direito num jogo para Subir ou Mandar para o topo.",
+        "step1": "Abra a estante e clique em Editar.",
+        "step2": "Arraste os jogos pelas alças.",
+        "step3": "Guarde."
+      },
+      "filters": {
+        "title": "Filtros guardados",
+        "body": "Um filtro muito usado pode ficar guardado. Aparece em Os meus filtros, na Biblioteca e em todas as estantes, e o que mudar enquanto ele estiver ativo fica guardado nele.",
+        "step1": "Defina alguns filtros na Biblioteca ou numa estante.",
+        "step2": "Clique em Guardar filtro, ao lado de Limpar tudo, e dê um nome."
+      },
+      "share": {
+        "title": "Compartilhar uma estante",
+        "body": "Compartilhar cria uma imagem da estante, com as capas na ordem escolhida, como a de verdade. Dá para guardar ou copiar; nada é enviado para a internet.",
+        "step1": "Abra a estante.",
+        "step2": "Clique em Compartilhar.",
+        "step3": "Guarde ou copie a imagem."
+      }
+    },
+    "journeys": {
+      "create": {
+        "title": "Criar uma missão",
+        "body": "Uma missão é um conjunto de jogos com um propósito e um fim — todos os Zelda pela ordem de lançamento, os Jogos do Ano, os que começou e nunca terminou. Ela avança sozinha, conforme os jogos são concluídos.",
+        "step1": "Vá a Missões e clique em Nova missão.",
+        "step2": "Dê um nome e escolha o objetivo: Concluir todos ou Jogar todos.",
+        "step3": "Adicione os jogos de uma estante, de uma saga, dos GOTY ou um por um, e crie-a."
+      },
+      "ideas": {
+        "title": "Ideias tiradas da biblioteca",
+        "body": "O topo de Missões sugere missões que já se escondem na biblioteca: uma saga com vários jogos comprados, o que está jogando, jogos com muitas horas e nunca terminados, expansões de jogos concluídos. Clique numa para começar por ela. Ocultar guarda as sugestões; Ver sugestões traz de volta."
+      },
+      "progress": {
+        "title": "Como uma missão avança",
+        "body": "Uma missão lê a biblioteca: mude o estado de um jogo em qualquer lugar e todas as missões em que ele está avançam. Pule um jogo para tirá-lo da conta, ponha uma missão Em espera para deixá-la de lado, e arraste as missões para ordená-las — a primeira vai à frente na barra lateral e no Início. Quando o último jogo termina, a missão comemora e pode ser compartilhada."
+      }
+    },
+    "rotation": {
+      "lanes": {
+        "title": "A rotação",
+        "body": "O punhado de jogos nas mãos agora mesmo: Ativos, o que está jogando; Principais, aqueles a que sempre se volta; Próximos, o que vem depois. É preenchida sozinha a partir dos estados, e os jogos escolhidos vêm primeiro. Fica no Início, ao lado de Jogos recentes."
+      },
+      "pick": {
+        "title": "Escolher jogos para a rotação",
+        "body": "Um jogo escolhido fica na faixa até ser terminado, abandonado, ou até começar um dos Próximos.",
+        "step1": "Clique com o botão direito num jogo, em qualquer lugar do LastSave.",
+        "step2": "Aponte para Rotação e escolha Ativos, Principais ou Próximos.",
+        "step3": "Ou abra a Rotação no Início e clique em Editar."
+      }
+    },
+    "art": {
+      "change": {
+        "title": "Mudar o banner ou o logo de um jogo",
+        "body": "Cada jogo tem um banner largo e um logo na página dele, no Início e no Modo Jogo. Se o que o LastSave encontrou não agradar, escolha outro só para esse jogo.",
+        "step1": "Abra o jogo e clique em Opções, a engrenagem ao lado de Anotar.",
+        "step2": "Escolha Arte.",
+        "step3": "Para o banner ou o logo, escolha uma opção ou clique em Escolher… para ver as imagens, depois guarde."
+      },
+      "sources": {
+        "title": "De onde vem a arte",
+        "body": "Os banners vêm primeiro da página do jogo na Steam, depois do SteamGridDB, uma comunidade de artistas, e depois do catálogo. Os logos vêm primeiro do SteamGridDB, depois da Steam. Quando não há logo, aparece o nome escrito. Cada imagem do SteamGridDB dá o crédito ao artista."
+      },
+      "settings": {
+        "title": "Desligar banners ou logos",
+        "body": "Em Ajustes, Arte há dois interruptores: Banners do SteamGridDB e Logos dos jogos. Desligar um volta à arte do catálogo ou ao nome em texto em todo o LastSave. Um jogo em que algo foi escolhido à mão mantém essa escolha."
+      }
+    },
+    "logs": {
+      "journal": {
+        "title": "Escrever uma entrada de diário",
+        "body": "Uma linha sobre onde está ou o que acabou de acontecer basta. É o que vai dar gosto encontrar ao voltar a um jogo meses depois.",
+        "step1": "Abra um jogo.",
+        "step2": "Clique em Anotar.",
+        "step3": "Escolha Entrada de diário, escreva e guarde."
+      },
+      "achievements": {
+        "title": "Marcos",
+        "body": "Anote os momentos que importaram: um chefe, um objetivo cumprido, uma zona alcançada, um item, um final, uma grande escolha. Cada tipo tem a própria medalha na página do jogo; passe o cursor sobre um tipo e, debaixo da grade, aparece para que serve."
+      },
+      "activity": {
+        "title": "A atividade de um jogo",
+        "body": "Tudo o que aconteceu com um jogo, do mais novo ao mais antigo: sessões, mudanças de estado, entradas de diário e marcos, com as capturas e os clipes. O que foi feito durante o jogo fica dentro da sessão."
+      },
+      "memories": {
+        "title": "Memórias",
+        "body": "O Início traz de volta capturas, clipes, notas do diário e análises, para os jogos queridos não se apagarem. Clique numa para vê-la em grande: a faixa de baixo ou a roda do mouse percorrem o resto, e um clique duplo enche a janela."
+      },
+      "reviews": {
+        "title": "Analisar um jogo",
+        "body": "Dê a um jogo uma nota de 0 a 10 e, se quiser, os prós e contras e umas palavras. A análise fica no topo da página do jogo, e cada DLC ou expansão tem a própria. Ao marcar um jogo como Concluído, Jogado ou Abandonado, o LastSave propõe analisá-lo, e uma análise pode ser compartilhada como cartão ou copiada como texto.",
+        "step1": "Abra um jogo.",
+        "step2": "Em A minha análise, clique em Dar nota e analisar.",
+        "step3": "Leve o cursor às estrelas e clique onde estiver a nota (enchem um décimo de cada vez), adicione prós e contras se quiser, escreva e guarde."
+      },
+      "share": {
+        "title": "Compartilhar uma anotação, um jogo ou o perfil",
+        "body": "Qualquer anotação, jogo, análise ou o perfil pode virar um cartão pronto para colar no Discord, no X ou no WhatsApp — um clipe vira um vídeo curto. Comprimido é leve para qualquer chat; Sem perdas mantém cada pixel. Ative Mostrar o meu perfil para pôr o avatar e o nome nele.",
+        "step1": "Clique em Compartilhar numa anotação, no ícone de compartilhar ao lado dos detalhes de um jogo, ou em Compartilhar perfil no perfil.",
+        "step2": "Escolha o fundo ou a qualidade.",
+        "step3": "Copie, ou arraste direto para um chat."
+      },
+      "playthroughs": {
+        "title": "Jogar um jogo mais de uma vez",
+        "body": "Um New Game+, um modo difícil, um regresso anos depois: cada campanha guarda as próprias sessões, anotações, estado e horas, e Todas as campanhas soma tudo. Enquanto não houver outra, tudo vai para a primeira. Ao começar uma campanha nova, as sessões e anotações novas vão para ela; o que já estava anotado fica onde estava.",
+        "step1": "Abra um jogo.",
+        "step2": "Acima das anotações, abra Campanhas.",
+        "step3": "Escolha Nova campanha…, dê um nome e crie."
+      },
+      "time": {
+        "title": "O dia e a hora de uma anotação",
+        "body": "Cada anotação tem um dia e uma hora, no fundo da janela dela. Sem mexer, é agora. Mude o dia e a hora para pôr as anotações de um dia na ordem em que aconteceram, ou para escrever sobre ontem. Passe o cursor sobre a data de uma anotação na página do jogo para ver a hora."
+      },
+      "notebook": {
+        "title": "Notas no caderno de um jogo",
+        "body": "Cada jogo tem um caderno para o que não vale a pena guardar de cabeça: um código, uma build, uma lista de tarefas, os comandos de um mod. As notas aceitam títulos, listas, tarefas para riscar, blocos de código com botão Copiar, links e imagens; cole uma imagem, arraste-a ou use o botão de imagem, ou traga uma das memórias com Adicionar a uma nota, no menu ⋯ de uma anotação. As notas são para usar, não são memórias: nunca aparecem no diário.",
+        "step1": "Abra um jogo.",
+        "step2": "No painel lateral, em Caderno, clique em Abrir caderno.",
+        "step3": "Escreva. Tudo se guarda enquanto se escreve; [] no início de uma linha cria uma tarefa."
+      }
+    },
+    "achievements": {
+      "overview": {
+        "title": "O que são as conquistas",
+        "body": "As conquistas são as que uma plataforma dá: Steam, Epic, Xbox, GOG, RetroAchievements, os troféus que RPCS3, shadPS4, Xenia e Vita3K guardam no PC, e as conquistas locais de um jogo de PC sem nenhuma dessas fontes. Aparecem na página do jogo, em Conquistas, com uma barra do progresso e as últimas desbloqueadas. Cada jogo lê as conquistas de um só lugar, aquele de onde vem. Não são marcos: os marcos são os momentos que cada pessoa anota, e as duas coisas nunca se misturam."
+      },
+      "stores": {
+        "title": "Da Steam, Epic, Xbox e GOG",
+        "body": "Com uma loja conectada, os jogos dela trazem as conquistas em cada sincronização: ao iniciar o LastSave, depois de cada sessão e ao clicar em Sincronizar. A Steam costuma responder em segundos; Xbox e Epic podem demorar uns minutos depois de jogar. As conquistas da GOG só existem para quem jogou com o GOG Galaxy aberto e a sessão iniciada.",
+        "step1": "Conecte a loja em Importar jogos, ou no perfil, em Contas conectadas.",
+        "step2": "Abra um jogo dessa loja: depois da primeira sincronização, o cartão Conquistas está na página dele.",
+        "step3": "Na Steam, torne públicos os detalhes dos jogos nas configurações de privacidade. Enquanto forem privados, o LastSave só mostra o total."
+      },
+      "retro": {
+        "title": "RetroAchievements",
+        "body": "O RetroAchievements é uma comunidade que cria conquistas para jogos clássicos. Conecte a conta e os jogos emulados mostram as deles ao lado das outras: o LastSave associa cada jogo aos que foram jogados lá, pelo console e pelo título. É também uma fonte em Importar jogos, que traz os jogos jogados lá mesmo sem a ROM.",
+        "step1": "Em retroachievements.org, abra as configurações e copie a Web API key.",
+        "step2": "Em Ajustes → Emuladores, conecte o RetroAchievements com o nome da conta e a chave. O LastSave guarda a chave cifrada neste PC.",
+        "step3": "Se um jogo mostrar as conquistas erradas ou nenhuma, clique em Escolher jogo no cartão, ou em Jogo errado? em Opções → Conquistas, e escolha-o entre os jogos do RetroAchievements."
+      },
+      "emulators": {
+        "title": "Troféus dos emuladores",
+        "body": "RPCS3, shadPS4, Xenia Canary e Vita3K guardam no PC os troféus ganhos, e o LastSave lê-os aí: a lista completa, a data de cada um, o grau de cada troféu (bronze, prata, ouro ou platina) e o gamerscore do Xenia. Não há nenhuma conta para conectar.",
+        "step1": "Adicione o jogo com esse emulador, em Importar jogos → Emuladores.",
+        "step2": "Abra-o uma vez no emulador, para que os troféus sejam criados no PC.",
+        "step3": "Jogue: o LastSave volta a lê-los depois de cada sessão e ao clicar em Sincronizar."
+      },
+      "local": {
+        "title": "Conquistas locais",
+        "body": "Um jogo de PC sem loja também pode guardar as conquistas num arquivo no PC. Quando pedido, o LastSave procura esse arquivo, mostra o que encontrou e, depois de adicionado, lê-o em cada sincronização como qualquer outra fonte. O que o LastSave já leu fica, mesmo que o arquivo seja apagado depois.",
+        "step1": "Na página do jogo, clique em Procurar conquistas locais no cartão Conquistas, ou abra Opções → Conquistas.",
+        "step2": "Confira o jogo e o número de conquistas, depois clique em Adicionar estas conquistas.",
+        "step3": "Ainda nada? Jogue um pouco ou desbloqueie a primeira conquista e tente de novo. Escolher arquivo… permite indicar o arquivo à mão."
+      },
+      "view": {
+        "title": "Ver todas",
+        "body": "Ver todas, no cartão, abre todas as conquistas do jogo. As ocultas guardam o nome e a descrição até serem reveladas, uma a uma, para não estragar nenhuma surpresa. O X do cartão oculta-o nesse jogo; Opções → Conquistas volta a mostrá-lo.",
+        "step1": "Mostrar alterna entre Todas, Desbloqueadas e Bloqueadas; Ordem põe primeiro as recentes, as mais raras ou a ordem do próprio jogo.",
+        "step2": "Alterne entre Lista e Grade no topo. Sincronizar volta a lê-las da fonte.",
+        "step3": "Passe o cursor sobre uma conquista e clique em Compartilhar para transformá-la num cartão. Uma oculta tem de ser revelada antes."
+      },
+      "sessions": {
+        "title": "Conquistas nas sessões",
+        "body": "Nada é verificado enquanto se joga. Quando uma sessão termina, o LastSave pergunta logo à fonte do jogo, e a página da sessão mostra o que foi desbloqueado nela, também no Modo Jogo. Depois ficam com a sessão, na atividade do jogo e no cartão para compartilhar. Se Xbox ou Epic ainda não responderam, aparecem na sessão quando chegarem."
+      }
+    },
+    "playing": {
+      "launch": {
+        "title": "Iniciar um jogo",
+        "body": "Clique em Jogar num jogo e o LastSave inicia o jogo e acompanha a sessão sozinho. Os jogos abertos por outro lado também são detectados.",
+        "step1": "Abra um jogo instalado.",
+        "step2": "Clique em Jogar.",
+        "step3": "Jogue. O LastSave conta o tempo em segundo plano."
+      },
+      "overlay": {
+        "title": "O overlay",
+        "body": "Um painel pequeno por cima do jogo: capturas, notas, clipes e o relógio da sessão, sem sair do jogo.",
+        "step1": "Num jogo, Shift+F10 abre o overlay.",
+        "step2": "O mesmo atalho recolhe o overlay na pílula pequena.",
+        "step3": "Mude os atalhos em Ajustes, Atalhos."
+      },
+      "screenshots": {
+        "title": "Capturas",
+        "body": "Num jogo, use Shift+F11. A captura entra na sessão e, no fim, é possível escolher se vira entrada de diário ou marco."
+      },
+      "focus": {
+        "title": "Modo foco",
+        "body": "Shift+F9 sai do jogo sem alt-tab: o overlay cobre o jogo para organizar as capturas ou escrever uma nota. Sessões anteriores, ao lado de Esta sessão, traz de volta o que foi anotado e capturado da última vez. Escape volta ao jogo."
+      },
+      "fullscreen": {
+        "title": "Tela cheia exclusiva e o overlay",
+        "body": "O Windows não deixa nada desenhar por cima de um jogo em tela cheia exclusiva, por isso o overlay não aparece aí. O LastSave continua acompanhando a sessão. Sem bordas tem o mesmo aspecto e mantém o overlay.",
+        "step1": "Abra as opções de vídeo ou de imagem do jogo.",
+        "step2": "Ponha o modo de exibição em Sem bordas (Borderless) ou Tela cheia em janela.",
+        "step3": "Aplique. O overlay aparece da próxima vez."
+      },
+      "wrapUp": {
+        "title": "O resumo da sessão",
+        "body": "Ao fechar o jogo aparece uma só página: o tempo jogado, o que foi capturado e uma nota. Guarde e a sessão entra na atividade do jogo."
+      },
+      "notebook": {
+        "title": "Notas durante o jogo",
+        "body": "Shift+F3 abre o caderno sobre o jogo, como se a nota crescesse: a página é a própria nota, no lugar onde está, com a lista e a barra à volta. Mover ou redimensionar o caderno é mover ou redimensionar a nota. Esc, ou um clique fora, leva de volta ao jogo. A nota que ficar aberta continua sobre o jogo sem receber os cliques, tão transparente quanto se escolher nos ajustes dela, com ou sem pauta. Está atrapalhando? Shift+F4 oculta-a e volta a mostrá-la.",
+        "step1": "Inicie um jogo e use Shift+F3.",
+        "step2": "Escreva, ou escolha outra nota na lista.",
+        "step3": "Use Esc: a nota que ficou aberta continua sobre o jogo."
+      }
+    },
+    "captures": {
+      "clips": {
+        "title": "Clipes e gravação",
+        "body": "O LastSave usa o gravador que já existe no PC, Xbox Game Bar, NVIDIA App ou AMD Adrenalin, e arquiva o clipe na sessão.",
+        "step1": "Ative o gravador que costuma usar.",
+        "step2": "Num jogo, Shift+F6 faz um clipe e Shift+F7 grava.",
+        "step3": "Se nada for guardado, o overlay mostra qual interruptor conferir."
+      },
+      "shortcuts": {
+        "title": "Os atalhos",
+        "body": "Qualquer atalho dentro do jogo pode ser mudado em Ajustes, Atalhos, com as teclas desejadas. Se outro programa já usar um deles, o LastSave avisa."
+      }
+    },
+    "gaming": {
+      "enter": {
+        "title": "Entrar e sair do Modo Jogo",
+        "body": "O Modo Jogo é o LastSave para o sofá: arte grande, os jogos e os botões para jogá-los, tudo com um controle. Dá para entrar e sair a qualquer momento, mesmo com um jogo aberto.",
+        "step1": "Clique em Modo Jogo na barra de título, ou use o atalho no teclado.",
+        "step2": "Com um controle, use a combinação (View + Y, se não a mudou).",
+        "step3": "Saia pelo menu, ou com o mesmo atalho."
+      },
+      "getAround": {
+        "title": "Como navegar",
+        "body": "Cada página diz no rodapé o que faz cada botão. Os botões de ombro mudam de aba, o botão de menu abre o menu do LastSave, e o botão de voltar volta sempre."
+      },
+      "library": {
+        "title": "Biblioteca, pesquisa e filtros",
+        "body": "Os gatilhos agrupam os jogos por estado, origem ou estante. Pesquisar abre um teclado virtual, e Filtros ordena e reduz a lista. Só instalados, no fim de Filtros, vem ativado: desative para ver o resto da biblioteca, esmaecido."
+      },
+      "hub": {
+        "title": "A página de um jogo",
+        "body": "Abrir um jogo leva a Jogar. Ao lado: Estado; Anotar, para adicionar um marco, uma entrada de diário ou uma sessão; e Mais, com a análise, as estantes, as missões, as campanhas e as notas do jogo. Os botões de ombro alternam entre todas as anotações, marcos, diários e sessões."
+      },
+      "shelves": {
+        "title": "Estantes no sofá",
+        "body": "Todas as estantes criadas estão aqui, com os jogos na ordem escolhida. Dá para adicionar ou remover jogos de uma estante; criar estantes novas fica para o desktop."
+      },
+      "inGame": {
+        "title": "O controle durante o jogo",
+        "body": "Com um jogo aberto, segure View e junte um segundo botão: captura, clipe, gravação, o caderno ou o overlay. O jogo também recebe o segundo botão, então escolha combinações que os jogos não usem."
+      },
+      "settings": {
+        "title": "Ajustes do Modo Jogo",
+        "body": "Ícones dos botões, sons, tela cheia, o idioma e cada combinação dentro do jogo. Abra os Ajustes pelo menu do Modo Jogo."
+      },
+      "rotation": {
+        "title": "A rotação no sofá",
+        "body": "No Início, RT muda a fila para a Rotação. A linha acima do jogo selecionado diz a faixa dele, e Menu escolhe os jogos de cada faixa."
+      },
+      "controllers": {
+        "title": "Que controles funcionam",
+        "body": "Controles do Xbox, controles de Switch com fio (PDP, Hori, PowerA) e controles de PlayStation 4 e 5 por USB funcionam como estão, no Modo Jogo e por cima dos jogos. O Pro Controller e os Joy-Con da própria Nintendo, e o DualShock 3, precisam por enquanto de um auxiliar como BetterJoy, DsHidMini ou Steam. O LastSave desenha os botões do controle que estiver nas mãos."
+      },
+      "notebook": {
+        "title": "Notas no sofá",
+        "body": "O caderno de cada jogo também funciona com um controle. Na página de um jogo está em Mais e, durante o jogo, na aba Notas, ao lado de Esta sessão. Escreve-se dentro da nota, com o teclado por baixo: Enter passa à linha seguinte, e a fila de cima transforma uma linha em tarefa, item ou título, ou põe em negrito o que se escreve. O botão de menu muda o tipo de uma linha, move-a, e fixa a nota no topo da lista, muda o nome dela ou apaga-a. Aberto sobre um jogo, ocupa metade da imagem, do lado onde a nota fica; Posicionar, no mesmo menu, liberta a vista para mover a nota com o direcional, mudar o tamanho e escolher a opacidade."
+      }
+    },
+    "explore": {
+      "discover": {
+        "title": "Explorar",
+        "body": "Descubra o que é novo e o que vem por aí, veja os melhores jogos por gênero e ano, e adicione qualquer um à biblioteca ou à lista de desejos."
+      },
+      "calendar": {
+        "title": "O calendário de lançamentos",
+        "body": "Calendário, abaixo de Explorar, mostra quando saem os jogos da biblioteca, ao lado dos lançamentos mais aguardados e das apresentações onde se anunciam datas. Os jogos em Desejado ou Para jogar avisam na véspera e no dia, e quando a data muda.",
+        "step1": "Escolha Mês, Cronologia ou Agenda, e Todos, Meus ou Destaques, na barra de cima. Eventos mostra ou oculta as apresentações.",
+        "step2": "Pare o cursor sobre um dia para uma olhada rápida, ou clique nele para ver tudo desse dia. Clique num jogo para vê-lo e adicioná-lo.",
+        "step3": "Clique no sino de um jogo ou de uma apresentação, ou em Avisar na página de um jogo em Explorar, para receber o aviso também. Os jogos ainda sem data ficam em A anunciar."
+      }
+    },
+    "emulators": {
+      "setup": {
+        "title": "Jogos emulados",
+        "body": "Os clássicos retrô recebem o mesmo tratamento que todo o resto: capas, horas e sessões.",
+        "step1": "Em Importar jogos, escolha Emuladores.",
+        "step2": "Indique ao LastSave o emulador e as ROMs.",
+        "step3": "Reveja os jogos e adicione."
+      },
+      "options": {
+        "title": "Opções de início dos emuladores",
+        "body": "Tela cheia, BIOS e outras opções de início podem ser definidas para um emulador, ou para um só jogo na seção Execução e acompanhamento avançados dele."
+      },
+      "launch": {
+        "title": "Abrir um emulador sozinho",
+        "body": "Ajustes, Emuladores lista os emuladores que o LastSave encontrou. Abrir inicia um sem jogo, para mudar os ajustes dele. Se um emulador já estiver aberto ao clicar em Jogar, o LastSave pergunta antes de fechá-lo e iniciar o jogo."
+      },
+      "discs": {
+        "title": "Jogos em disco",
+        "body": "Para um jogo em disco, servem um .cue, um .bin ao lado do .cue ou um .chd. Um jogo em vários discos fica junto, como um só, para os emuladores que trocam de disco o fazerem dentro do jogo. Se faltar uma faixa a um disco, a verificação diz qual."
+      }
+    },
+    "data": {
+      "backups": {
+        "title": "Cópias de segurança",
+        "body": "O LastSave guarda uma cópia da biblioteca antes de cada atualização e uma vez por dia. Ajustes, Dados, Restaurar uma cópia repõe tudo se houver algum problema."
+      },
+      "updates": {
+        "title": "Atualizações",
+        "body": "O LastSave faz o download das atualizações em segundo plano e mostra o progresso na notificação e em Ajustes, Sobre e ajuda. Fechar o LastSave pausa o download, que depois continua de onde parou. Reinicie quando avisar que a atualização está pronta, e Novidades conta o que mudou."
+      },
+      "feedback": {
+        "title": "Relatar um bug ou dar uma ideia",
+        "body": "O ícone de inseto no fundo da barra lateral manda um relato direto para o criador do LastSave. O que vai nele é escolha de quem envia."
+      },
+      "mediaFolder": {
+        "title": "Guardar as capturas em outro disco",
+        "body": "Capturas, clipes, imagens das anotações e o que se compartilha ficam guardados na pasta de capturas. Para mantê-los em outro lugar, escolha uma pasta nova: o que já existe pode ficar onde está, ou ir junto — a mudança mostra o progresso, pode ser pausada e continua se o LastSave fechar.",
+        "step1": "Abra os Ajustes, depois Dados.",
+        "step2": "Em Pasta de capturas, clique em Mudar… e escolha uma pasta.",
+        "step3": "Escolha Só as novas ou Mover tudo para cá."
+      },
+      "offline": {
+        "title": "Usar o LastSave offline",
+        "body": "Sem internet, tudo o que foi guardado continua funcionando: a biblioteca, as anotações, as sessões, o Modo Jogo e as capturas. Explorar mostra o que se viu por último, as sincronizações das lojas esperam pela conexão, e as imagens que o LastSave ainda não viu chegam quando houver internet."
+      }
+    },
+    "notebook": {
+      "screenshots": {
+        "title": "Capturas direto para uma nota",
+        "body": "Com o caderno aberto sobre o jogo, a câmera dele ou Shift+F11 põe a captura onde se está escrevendo, e dá para recortá-la ali. A captura foi feita há um instante? Use Shift+F3 logo a seguir e ela vai para a nota em vez de ir para as memórias. Com um controle, View + LT logo depois de uma captura faz o mesmo.",
+        "step1": "Faça uma captura durante o jogo.",
+        "step2": "Use Shift+F3 nos segundos seguintes: ela fica no fim da nota."
+      }
+    }
+  },
+  "gaming": {
+    "menuItem": "Ajuda",
+    "newTag": "Novo",
+    "page": {
+      "title": "Ajuda",
+      "subtitle": "Modo Jogo",
+      "takeMeThere": "Ir para lá",
+      "back": "Voltar",
+      "desktopOnly": "Há mais guias na Ajuda do desktop."
+    },
+    "rows": {
+      "enter": "Entrar ou sair do Modo Jogo, de qualquer lugar",
+      "tabs": "Alternar entre Início, Biblioteca e Estantes",
+      "open": "Abrir um jogo ou uma estante",
+      "back": "Voltar",
+      "menu": "Abrir o menu: Ajuda, Ajustes e a saída",
+      "playNow": "Jogar já o jogo selecionado",
+      "group": "Agrupar por estado, origem ou estante",
+      "search": "Pesquisar, com um teclado virtual",
+      "filters": "Ordenar e filtrar",
+      "play": "Jogar",
+      "logTabs": "Alternar entre as anotações do jogo",
+      "hubActions": "Estado, Diário e Mais ficam ao lado de Jogar",
+      "shelfGames": "Adicionar ou remover jogos da estante",
+      "makeShelves": "Criar estantes fica para o desktop",
+      "overlay": "Abrir o overlay",
+      "focus": "Modo foco",
+      "screenshot": "Captura",
+      "clip": "Clipe dos últimos segundos",
+      "record": "Iniciar ou parar a gravação",
+      "journal": "Arquivar a última captura",
+      "settings": "Mudar qualquer combinação nos Ajustes",
+      "notebookOpen": "Abrir o caderno do jogo",
+      "notebookLines": "Numa nota: escrever, nova linha, riscar tarefa",
+      "notebookNotes": "Mudar de nota"
+    },
+    "controls": {
+      "kicker": "Modo Jogo",
+      "title": "A biblioteca, do sofá",
+      "body": "Tudo o que dá para fazer numa página está sempre escrito no rodapé. Estes são os mais usados.",
+      "gotIt": "Vamos",
+      "again": "Para ver isto de novo: menu, Ajuda."
+    },
+    "hints": {
+      "tag": "Novidade",
+      "anyButton": "Qualquer botão fecha isto",
+      "home": "Alternar entre Início, Biblioteca e Estantes",
+      "library": "Agrupar os jogos por estado, origem ou estante",
+      "shelves": "Abrir uma estante para ver os jogos na ordem escolhida",
+      "hub": "Estado, Diário e Mais estão logo ao lado de Jogar",
+      "hubStatus": "Isto é Estado: onde o jogo fica no quadro",
+      "libraryHere": "A biblioteca: os gatilhos mudam o agrupamento",
+      "shelvesHere": "As estantes, como foram criadas no desktop",
+      "homeHere": "Início: o último jogado e as memórias",
+      "settingsHere": "Ajustes do Modo Jogo: ícones, sons e combinações"
+    }
+  },
+  "practice": {
+    "fraction": "{{current}}/{{total}}",
+    "title": "Prática do caderno",
+    "steps": {
+      "opened": "Abra o caderno: Nota, ou",
+      "wrote": "Escreva uma linha",
+      "toggled": "Oculte a nota: Ocultar, ou",
+      "showAgain": "Mostre-a de novo: Mostrar, ou"
+    },
+    "footer": "Uma prática: acaba sozinha depois do último passo, ou com Parar. A sessão não fica guardada; o que se escreve fica na nota.",
+    "done": "É isso! A prática acaba num instante e abre a nota. A sessão não fica guardada; a nota continua no caderno.",
+    "doneShort": "É isso! Abrindo a nota…",
+    "newKicker": "Novo",
+    "newHint": "O caderno deste jogo",
+    "busy": "Termine primeiro a sessão em curso. A prática precisa de uma só para ela.",
+    "noGame": "Adicione primeiro um jogo. A prática usa um dos jogos da biblioteca.",
+    "failed": "Não foi possível começar a prática.",
+    "ended": "Fim da prática. Nada entrou no histórico, e a nota está aqui, no caderno de {{game}}."
+  }
+}

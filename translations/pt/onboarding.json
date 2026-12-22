@@ -1,0 +1,70 @@
+{
+  "stepCounter": "Passo {{current}} de {{total}}",
+  "nav": {
+    "saving": "Guardando…",
+    "finish": "Concluir"
+  },
+  "steam": {
+    "optional": "Opcional",
+    "title": "Conectar com a Steam",
+    "description": "Conecte a Steam para preencher o avatar e o nome de jogador, e importar a biblioteca da Steam depois.",
+    "skipNote": "Pode pular este passo e usar o LastSave normalmente. A Steam não é necessária para concluir a configuração."
+  },
+  "identity": {
+    "title": "Identidade",
+    "subtitle": "Escolha um nome de jogador e, se quiser, um avatar.",
+    "nickname": "Nome de jogador",
+    "nicknamePlaceholder": "ex.: Gamer42",
+    "nicknameRequired": "O nome de jogador é obrigatório"
+  },
+  "pcBuild": {
+    "title": "O PC",
+    "subtitle": "Opcional: o LastSave pode tentar identificar as peças sozinho.",
+    "scanning": "Analisando o PC…",
+    "scan": "Analisar o PC",
+    "cpu": "CPU",
+    "cpuPlaceholder": "ex.: AMD Ryzen 5 5600X",
+    "gpu": "GPU",
+    "gpuPlaceholder": "ex.: NVIDIA GeForce RTX 3070",
+    "ram": "RAM (GB)",
+    "ramPlaceholder": "ex.: 16",
+    "os": "Sistema",
+    "osPlaceholder": "ex.: Windows 11 Pro"
+  },
+  "genres": {
+    "title": "Gêneros favoritos",
+    "subtitle": "Escolha os gêneros de que mais gosta. Pode mudar isto depois.",
+    "choose": "Escolher gêneros ({{count}})"
+  },
+  "favoriteGames": {
+    "title": "Jogos favoritos",
+    "subtitle": "Escolha até {{max}} jogos do catálogo. Pode pular isto por agora.",
+    "choose": "Escolher jogos ({{count}}/{{max}})"
+  },
+  "summary": {
+    "title": "Tudo pronto!",
+    "subtitle": "Este é o resumo do perfil. Pode editar tudo depois.",
+    "avatarAlt": "Avatar",
+    "localProfile": "Perfil local",
+    "pcBuild": "PC",
+    "ram": "{{gb}} GB",
+    "favoriteGenres": "Gêneros favoritos",
+    "favoriteGames": "Jogos favoritos"
+  },
+  "handoff": {
+    "title": "Preparando tudo",
+    "message": "Guardando o perfil e montando o Início. Isto só acontece uma vez."
+  },
+  "disconnect": {
+    "title": "Desconectar a Steam?",
+    "message": "Isto remove a conexão atual com a Steam, apaga a sessão guardada e limpa os dados de identidade que a Steam preencheu neste passo.",
+    "confirm": "Desconectar",
+    "cancel": "Manter conectado"
+  },
+  "errors": {
+    "hardware": "Não foi possível identificar o hardware do PC agora.",
+    "connectSteam": "Não foi possível conectar a conta Steam agora.",
+    "disconnectSteam": "Não foi possível desconectar a conta Steam agora.",
+    "save": "Houve um erro. Tente de novo."
+  }
+}

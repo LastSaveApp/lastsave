@@ -21,12 +21,10 @@
     "entriesUpdated_one": "{{count}} juego actualizado",
     "entriesUpdated_many": "{{count}} juegos actualizados",
     "entriesUpdated_other": "{{count}} juegos actualizados",
-    "attachedContent_one": "{{count}} contenido adicional",
-    "attachedContent_many": "{{count}} contenidos adicionales",
-    "attachedContent_other": "{{count}} contenidos adicionales",
+    "attachedAdded_one": "{{count}} contenido adicional añadido",
+    "attachedAdded_many": "{{count}} contenidos adicionales añadidos",
+    "attachedAdded_other": "{{count}} contenidos adicionales añadidos",
     "completed": "Importación completada.",
-    "completedBare": "Importación completada",
-    "withAttached": "{{summary}} con {{attached}}",
     "cancelled_one": "Importación cancelada después de {{count}} juego.",
     "cancelled_many": "Importación cancelada después de {{count}} juegos.",
     "cancelled_other": "Importación cancelada después de {{count}} juegos.",
@@ -405,6 +403,7 @@
       },
       "pathPlaceholderNamed": "C:\\...\\{{exe}} (también sirve un acceso directo)",
       "emulatorPathKinds": "(.exe o acceso directo)",
+      "alsoWorksWith": "También funciona con {{build}}.",
       "addManually": "Añadir a mano",
       "browse": "Buscar el ejecutable",
       "search": {
@@ -495,7 +494,7 @@
       }
     },
     "continue": {
-      "setUp": "Configurarlas",
+      "setUp": "Configurar",
       "scan": "Buscar mis juegos",
       "reasonNoSelection": "Elige al menos una fuente para seguir.",
       "reasonNoneReady": "Termina de configurar una fuente para seguir."
@@ -696,9 +695,6 @@
           "wishlist": "Deseado",
           "familyShared": "Compartido en familia",
           "playedOnConsole": "Jugado en consola",
-          "hours_one": "{{count}} h",
-          "hours_many": "{{count}} h",
-          "hours_other": "{{count}} h",
           "useThisHint": "Usa esta fuente para el launcher y las rutas. El id de la otra tienda se guarda igual.",
           "separate": "No es este juego: separarlo",
           "achievements": "{{unlocked}}/{{total}} logros"
@@ -733,8 +729,6 @@
           "confirm": "Descartar cambios",
           "cancel": "Seguir editando"
         },
-        "addOtherStoreHours": "Sumar las {{hours}} que jugaste en {{source}}",
-        "addOtherStoreHoursHint": "Se suman una vez a las horas de este juego, al importar. No se siguen sincronizando.",
         "duplicateWhatToDo": "Qué hacer"
       },
       "alerts": {
@@ -943,22 +937,27 @@
         "applyMore_one": "{{first}} y {{count}} más",
         "applyMore_many": "{{first}} y {{count}} más",
         "applyMore_other": "{{first}} y {{count}} más",
-        "addHoursKeep": "Dejar en {{home}}, sumar {{hours}} de {{sources}}",
-        "addHours": "Sumar {{hours}} de {{sources}}",
+        "addHoursKeep": "Dejar en {{home}}, sumar las horas de {{sources}}",
+        "addHours": "Sumar las horas de {{sources}}",
+        "addHoursAsPlaythrough": "Guardar las horas de {{store}} como su propia partida",
         "move": "Mover a {{store}}",
-        "moveKeepHours": "Mover a {{store}}, sumar {{hours}} de {{home}}",
-        "moveKeepHoursLocal": "Mover a {{store}}, conservar tus {{hours}}",
-        "result": "({{result}})",
-        "applyAdd": "{{first}}, sumar {{hours}} de {{sources}}",
-        "moveKeepHoursLocalPlus": "Mover a {{store}}, conservar tus {{kept}} y sumar {{hours}} de {{sources}}"
+        "moveKeepHours": "Mover a {{store}}, sumar las horas de {{home}}",
+        "moveKeepHoursLocal": "Mover a {{store}}, conservar tus horas",
+        "applyAdd": "{{first}}, sumar las horas de {{sources}}",
+        "moveKeepHoursLocalPlus": "Mover a {{store}}, conservar tus horas y sumar las de {{sources}}",
+        "eachStoreAsPlaythrough": "Una partida por cada tienda",
+        "moveKeepHoursAsPlaythrough": "Mover a {{store}}, {{home}} como su propia partida"
       },
       "explain": {
         "leave": "Nada cambia para este juego.",
         "apply": "Añade lo que encontró esta búsqueda. Tu historial y tu estado no cambian.",
         "applyKeep": "Se queda en {{home}}. Gana el vínculo con {{store}} y lo que encontró esta búsqueda.",
         "addHours": "Suma {{hours}} a este juego, una vez. No se siguen sincronizando.",
+        "addHoursAsPlaythrough": "Suma {{hours}} a este juego, una vez, y las guarda como una partida llamada «{{name}}». No se siguen sincronizando.",
         "move": "El juego ahora vive en {{store}}: se abre y sincroniza sus horas desde ahí.",
-        "applyTarget": "Pasa a ser tu juego de {{store}} y sale de los deseados. Sus horas vienen de {{store}}."
+        "applyTarget": "Pasa a ser tu juego de {{store}} y sale de los deseados. Sus horas vienen de {{store}}.",
+        "eachStoreAsPlaythrough": "Suma {{hours}} a este juego, una vez, como una partida por tienda; la tienda donde vive sigue siendo la primera, la actual, y sigue sincronizando.",
+        "moveKeepHoursAsPlaythrough": "El juego ahora vive en {{store}}: se abre y sincroniza desde ahí. Las horas que tenía en {{home}} pasan a ser una partida propia."
       },
       "leaveAll": "Dejar todo igual",
       "useSuggested": "Usar sugerencias",
